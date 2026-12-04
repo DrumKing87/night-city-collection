@@ -14,9 +14,9 @@
       "mit_preis": 20
     },
     "embracing-demo": {
-      "kein_trend": 5,
+      "kein_trend": 3,
       "kein_trend-foil": 3,
-      "mit_preis": 6
+      "mit_preis": 8
     },
     "embracing-retail": {
       "mit_preis": 20
@@ -59,10 +59,10 @@
       "mit_preis": 172
     }
   },
-  "generatedAt": "2026-12-04T04:48:37+00:00",
-  "newOrUpdatedPrices": 0,
-  "savedPriceRecordsAfterUpdate": 506,
-  "sourceAsOf": "2026-12-02",
+  "generatedAt": "2026-12-04T23:56:46+00:00",
+  "newOrUpdatedPrices": 508,
+  "savedPriceRecordsAfterUpdate": 508,
+  "sourceAsOf": "2026-12-05",
   "total": 591,
   "unresolved": [
     {
@@ -751,16 +751,6 @@
     },
     {
       "candidateProductIds": [
-        905005
-      ],
-      "finish": "Normal",
-      "idProduct": 905005,
-      "key": "embracing-demo:006",
-      "name": "Industrial Assembly",
-      "reason": "kein_trend"
-    },
-    {
-      "candidateProductIds": [
         905006
       ],
       "finish": "Normal",
@@ -798,18 +788,8 @@
       "key": "embracing-demo:010",
       "name": "Corpo Security",
       "reason": "kein_trend"
-    },
-    {
-      "candidateProductIds": [
-        905013
-      ],
-      "finish": "Normal",
-      "idProduct": 905013,
-      "key": "embracing-demo:014",
-      "name": "Corporate Surveillance",
-      "reason": "kein_trend"
     }
   ],
   "withConfirmedProductMatch": 527,
-  "withValidCardmarketPrice": 506
+  "withValidCardmarketPrice": 508
 }
