@@ -1,6 +1,6 @@
 # Cardmarket: Edgerunner Open S1 – automatische Ueberwachung
 
-**Pruefdatum (UTC):** 2026-12-13T20:02:05+00:00
+**Pruefdatum (UTC):** 2026-12-14T22:54:07+00:00
 
 **Ergebnis:** Noch keine exakt passende Cardmarket-Expansion im offiziellen Produktkatalog.
 
@@ -8,6 +8,7 @@ Bedingung: **53 offizielle Produkte, dieselben 53 Kartennamen inklusive Mehrfach
 
 | Cardmarket-Expansion | Produkte | Passende Drucke | Passende Namen | Exakter Set-Treffer |
 |---:|---:|---:|---:|---|
+| 6955 | 55 | 53 | 33 | Nein |
 | 6714 | 172 | 32 | 27 | Nein |
 | 6761 | 172 | 32 | 27 | Nein |
 | 6718 | 11 | 10 | 10 | Nein |
@@ -17,7 +18,6 @@ Bedingung: **53 offizielle Produkte, dieselben 53 Kartennamen inklusive Mehrfach
 | 6764 | 6 | 6 | 6 | Nein |
 | 6721 | 14 | 5 | 5 | Nein |
 | 6716 | 20 | 5 | 5 | Nein |
-| 6763 | 20 | 5 | 5 | Nein |
 
 **Neue gespeicherte Preise in diesem Lauf:** 0
 
