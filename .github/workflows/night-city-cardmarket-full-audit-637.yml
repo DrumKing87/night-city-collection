@@ -1,0 +1,371 @@
+name: Cardmarket - Vollpruefung aller 637 Karten und Rebecca 005 korrigieren
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: night-city-price-updates
+  cancel-in-progress: false
+
+jobs:
+  cardmarket-full-audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - name: Repository auschecken
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Python 3.12 einrichten
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Vollstaendigen Import und 637-Karten-Pruefbericht erstellen
+        shell: bash
+        run: |
+          set -euo pipefail
+          cat > /tmp/night_city_full_cardmarket_audit.py <<'PY_CARDMARKET_AUDIT'
+          #!/usr/bin/env python3
+          """Night City Collection: full Cardmarket prices + printing-ID mapping audit.
+
+          This script runs in the user's GitHub Actions runner, where official price data
+          is downloaded live. It imports official Cardmarket data only. It fixes a single
+          verified duplicate-name printing (Rebecca #005) and leaves all other ambiguous
+          mappings unresolved. The 637-row audit is retained in the repository.
+          """
+          from __future__ import annotations
+
+          from collections import Counter, defaultdict
+          from datetime import datetime, timezone
+          from decimal import Decimal, InvalidOperation, ROUND_HALF_UP
+          from pathlib import Path
+          from urllib.request import Request, urlopen
+          import importlib.util
+          import json
+          import re
+          import subprocess
+          import sys
+
+          ROOT = Path.cwd()
+          DATA = ROOT / 'data'
+          BASE = 'https://downloads.s3.cardmarket.com/productCatalog'
+          REPORT_JSON = DATA / 'cardmarket-full-audit-637.json'
+          REPORT_MD = DATA / 'cardmarket-full-audit-637.md'
+          REPORT_CSV = DATA / 'cardmarket-full-audit-637.csv'
+          VERIFIED_FIX = {'set1-promos:005': 904772}
+
+
+          def load_url(url: str) -> dict:
+              request = Request(url, headers={
+                  'User-Agent': 'NightCityCollection/2026-12 FullCatalogAudit',
+                  'Accept': 'application/json',
+              })
+              with urlopen(request, timeout=90) as response:
+                  raw = response.read(25_000_001)
+                  if response.status != 200 or len(raw) > 25_000_000:
+                      raise ValueError(f'Cardmarket data incomplete: {url}')
+              result = json.loads(raw)
+              if not isinstance(result, dict) or result.get('version') != 1:
+                  raise ValueError('Unexpected Cardmarket source format')
+              return result
+
+
+          def read_json(path: Path) -> dict:
+              return json.loads(path.read_text(encoding='utf-8'))
+
+
+          def norm(value: str) -> str:
+              import unicodedata
+              s = unicodedata.normalize('NFKD', str(value or ''))
+              s = ''.join(c for c in s if not unicodedata.combining(c))
+              s = re.sub(r'\(\s*v\.?\s*[12]\s*\)', '', s.lower().replace('&', 'and'), flags=re.I)
+              return ' '.join(re.sub(r'[^a-z0-9]+', ' ', s).split())
+
+
+          def valid_price(v):
+              try:
+                  d = Decimal(str(v))
+                  if not d.is_finite() or not (0 < d <= 1_000_000):
+                      return None
+                  return float(d.quantize(Decimal('0.01'), rounding=ROUND_HALF_UP))
+              except (InvalidOperation, ValueError, TypeError):
+                  return None
+
+
+          def official_match(product: dict, card: dict, expansion: int) -> bool:
+              return (str(product.get('idExpansion')) == str(expansion)
+                      and norm(product.get('name')) == norm(card['name'])
+                      and product.get('categoryName') == 'Cyberpunk Single')
+
+
+          def main():
+              html = (ROOT / 'index.html').read_text(encoding='utf-8')
+              m = re.search(r'const DB\s*=\s*(\{.*?\})\s*;\s*const CARDS', html, re.S)
+              if not m:
+                  raise ValueError('Current card catalog missing')
+              db = json.loads(m.group(1))
+              cards = db['cards']
+              if len(cards) != 637 or len({c['key'] for c in cards}) != 637 or len(db['sets']) != 20:
+                  raise ValueError('Expected exactly 637 existing card keys and 20 set entries')
+              cards_by_key = {c['key']: c for c in cards}
+              target = cards_by_key.get('set1-promos:005')
+              if not target or target['no'] != '005' or target['setId'] != 'set1-promos' or norm(target['name']) != norm('Rebecca: Having a Moment') or target['finish'] != 'Holo':
+                  raise ValueError('Rebecca 005 catalog printing changed; manual evidence no longer applies')
+              original_keys = sorted(cards_by_key)
+              old_prices = read_json(DATA / 'prices.json')
+              if old_prices.get('total') != 637 or len(old_prices.get('prices', {})) < 500:
+                  raise ValueError('Unexpected existing catalog price records; stop safely')
+              old_override = read_json(DATA / 'cardmarket-product-overrides.json')
+              if not isinstance(old_override, dict):
+                  raise ValueError('Override data corrupted')
+              for key, pid in VERIFIED_FIX.items():
+                  if key in old_override and int(old_override[key]) != pid:
+                      raise ValueError(f'Conflicting product ID for {key}; manual review required')
+
+              products_doc = load_url(BASE + '/productList/products_singles_23.json')
+              prices_doc = load_url(BASE + '/priceGuide/price_guide_23.json')
+              products = products_doc.get('products', [])
+              guides = prices_doc.get('priceGuides', [])
+              if not isinstance(products, list) or not isinstance(guides, list) or len(products) < 550 or len(guides) < 550:
+                  raise ValueError('Official Cardmarket exports missing product/price records')
+              if any(p.get('categoryName') != 'Cyberpunk Single' for p in products):
+                  raise ValueError('Official product list includes unexpected category')
+              p_by_id = {int(p['idProduct']): p for p in products}
+              g_by_id = {int(g['idProduct']): g for g in guides}
+              if len(p_by_id) != len(products) or len(g_by_id) != len(guides):
+                  raise ValueError('Duplicate Cardmarket product IDs in official files')
+              product = p_by_id.get(904772)
+              if not product or not official_match(product, target, 6719):
+                  raise ValueError('Official product 904772 no longer matches Set 1 Promos Rebecca')
+              price_row = g_by_id.get(904772)
+              expected = valid_price((price_row or {}).get('trend-foil'))
+              if not price_row or str(price_row.get('idCategory')) != str(product.get('idCategory')) or expected is None:
+                  raise ValueError('Rebecca #005 has no valid official foil trend price in current Cardmarket export')
+
+              # The canonical importer reads this file; no pricing source is added.
+              old_override['set1-promos:005'] = 904772
+              (DATA / 'cardmarket-product-overrides.json').write_text(
+                  json.dumps(old_override, ensure_ascii=False, indent=2, sort_keys=True) + '\n', encoding='utf-8')
+              subprocess.run([sys.executable, 'scripts/update_prices.py'], cwd=ROOT, check=True)
+              new_prices = read_json(DATA / 'prices.json')
+              new_records = new_prices.get('prices', {})
+              diagnostics = read_json(DATA / 'cardmarket-diagnostics.json')
+              if new_prices.get('total') != 637 or diagnostics.get('total') != 637 or len(new_records) < 500:
+                  raise ValueError('Official import did not cover entire catalog')
+              rebecca = new_records.get('set1-promos:005')
+              if (not rebecca or rebecca.get('idProduct') != 904772 or rebecca.get('finish') != 'foil'
+                      or rebecca.get('source') != 'Cardmarket (Direkt)' or rebecca.get('amount') != expected):
+                  raise ValueError('Rebecca 005 fix failed price/finish validation')
+              if 'set1-promos:007' in new_records and new_records['set1-promos:007']['idProduct'] == 904772:
+                  raise ValueError('Rebecca 007 incorrectly inherited Rebecca 005 price')
+              if sorted(cards_by_key) != original_keys:
+                  raise ValueError('Card catalog keys changed unexpectedly')
+
+              # Build full audit from the authoritative Cardmarket lists and the current
+              # stored prices. Never infer identity from price, product order or shared art.
+              importer_text = (ROOT / 'scripts/update_prices.py').read_text(encoding='utf-8')
+              exp_src = re.search(r'CARD_EXPANSION\s*=\s*(\{[\s\S]*?\n\})', importer_text)
+              if not exp_src:
+                  raise ValueError('Cardmarket expansion registry missing')
+              import ast
+              expansions = ast.literal_eval(exp_src.group(1))
+              by_exp_name = defaultdict(list)
+              for prod in products:
+                  by_exp_name[(str(prod.get('idExpansion')), norm(prod.get('name')))].append(prod)
+              overall = Counter()
+              by_set = defaultdict(Counter)
+              used_ids = set()
+              audit_rows = []
+              available_missing_prices = []
+              mismatches = []
+              for card in cards:
+                  key = card['key']
+                  sid = card['setId']
+                  exp = expansions.get(sid)
+                  finish = str(card.get('finish', '')).lower()
+                  want = 'trend-foil' if ('holo' in finish or 'foil' in finish) else 'trend'
+                  counterpart = 'trend' if want == 'trend-foil' else 'trend-foil'
+                  candidates = by_exp_name[(str(exp), norm(card['name']))] if exp is not None else []
+                  candidate_rows = []
+                  for p in candidates:
+                      pid = int(p['idProduct'])
+                      guide = g_by_id.get(pid, {})
+                      candidate_rows.append({
+                          'idProduct': pid,
+                          'name': p['name'],
+                          'idExpansion': p.get('idExpansion'),
+                          'dateAdded': p.get('dateAdded'),
+                          'trendNormal': valid_price(guide.get('trend')),
+                          'trendFoil': valid_price(guide.get('trend-foil')),
+                          'expectedTrend': valid_price(guide.get(want)),
+                          'oppositeFinishTrend': valid_price(guide.get(counterpart)),
+                      })
+                  candidate_rows.sort(key=lambda x:x['idProduct'])
+                  saved = new_records.get(key)
+                  if saved:
+                      pid = int(saved['idProduct'])
+                      match = p_by_id.get(pid)
+                      row = g_by_id.get(pid)
+                      correct = (match is not None and row is not None
+                                 and exp is not None and official_match(match, card, exp)
+                                 and str(row.get('idCategory')) == str(match.get('idCategory'))
+                                 and saved.get('source') == 'Cardmarket (Direkt)'
+                                 and saved.get('currency') == 'EUR'
+                                 and saved.get('finish') == ('foil' if want == 'trend-foil' else 'normal')
+                                 and saved.get('date') == new_prices.get('sourceAsOf')
+                                 and saved.get('priceAsOf') == new_prices.get('sourceAsOf')
+                                 and saved.get('amount') == valid_price(row.get(want)))
+                      if not correct:
+                          mismatches.append({'key':key,'idProduct':pid,'stored':saved,'expectedField':want})
+                          status = 'INVALID_STORED_RECORD'
+                      elif pid in used_ids:
+                          mismatches.append({'key':key,'idProduct':pid,'error':'duplicate product ID'})
+                          status = 'INVALID_DUPLICATE_PRODUCT_ID'
+                      else:
+                          used_ids.add(pid)
+                          status = 'OFFICIAL_TREND_VALIDATED'
+                  elif exp is None:
+                      status = 'NO_VERIFIED_CARDMARKET_EXPANSION'
+                  elif not candidates:
+                      status = 'NO_PRODUCT_NAME_MATCH'
+                  elif len(candidates) > 1:
+                      status = 'AMBIGUOUS_PRODUCT_VARIANT'
+                  elif valid_price(g_by_id.get(int(candidates[0]['idProduct']),{}).get(want)) is None:
+                      if valid_price(g_by_id.get(int(candidates[0]['idProduct']),{}).get(counterpart)) is not None:
+                          status = 'TREND_ONLY_ON_OPPOSITE_FINISH'
+                      else:
+                          status = 'NO_TREND_FOR_REQUIRED_FINISH'
+                  else:
+                      status = 'PRICE_AVAILABLE_BUT_NOT_IMPORTED'
+                      available_missing_prices.append(key)
+                  overall[status] += 1
+                  by_set[sid][status] += 1
+                  audit_rows.append({
+                      'key':key,'setId':sid,'number':card['no'],'name':card['name'],
+                      'finish':card['finish'],'officialExpansion':exp,'expectedCardmarketField':want,
+                      'status':status,
+                      'savedProductId':saved.get('idProduct') if saved else None,
+                      'savedPrice':saved.get('amount') if saved else None,
+                      'candidates':candidate_rows,
+                      'explicitOverride':old_override.get(key),
+                      'overrideIsIndependentlyVerified':key in VERIFIED_FIX,
+                  })
+              if len(audit_rows) != 637 or sum(overall.values()) != 637 or mismatches or available_missing_prices:
+                  raise ValueError(f'Audit found price-mapping errors: invalid={len(mismatches)} available-not-imported={len(available_missing_prices)}; first={mismatches[:3]} / {available_missing_prices[:3]}')
+              if len([r for r in audit_rows if r['status']=='OFFICIAL_TREND_VALIDATED']) != len(new_records):
+                  raise ValueError('Audit price count is inconsistent')
+
+              # Baseline labels: Brawl/Special existing overrides may be user-accepted
+              # inferences; do not pretend they are collector-ID-proven.
+              report = {
+                  'schema':1,'generatedAt':datetime.now(timezone.utc).isoformat(timespec='seconds'),
+                  'cardmarketProductAsOf':products_doc.get('createdAt'),
+                  'cardmarketGuideAsOf':prices_doc.get('createdAt'),
+                  'priceAsOf':new_prices['sourceAsOf'],
+                  'catalogPrintings':637,'setCount':20,
+                  'storedPricesBefore':len(old_prices['prices']),
+                  'storedPricesAfter':len(new_records),
+                  'rebecca005':rebecca,
+                  'rebecca005OfficialId':904772,
+                  'rebecca005VerifiedSource':'https://cardometer.com/cyberpunk/cards/cyberpunk-rebecca-having-a-moment-904772/',
+                  'summary':dict(overall),
+                  'bySet':{sid:dict(count) for sid,count in by_set.items()},
+                  'missingDespiteAvailablePrice':available_missing_prices,
+                  'invalidStoredPrices':mismatches,
+                  'notes':[
+                      'ALL 637 printings checked against the official Cyberpunk Cardmarket product and price exports.',
+                      'Only exact Cardmarket trend or trend-foil matches enter data/prices.json; opposite-finish prices are diagnostic only.',
+                      'Same-name printings remain unpriced without independent printing-to-product evidence.',
+                      'Previously user-approved inferred Brawl product overrides remain in place; their identity is not independently proven by this audit.',
+                      'Listed prices and 1-, 7-, 30-day averages are not inserted as substitutes for trend.',
+                      'Cardmarket product photos reused for multiple printings are not identification proof.',
+                  ],
+                  'cards':audit_rows,
+              }
+              REPORT_JSON.write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+
+              summary = [
+                  '# Night City Collection – vollstaendige Cardmarket-Zuordnungspruefung', '',
+                  f"Stand des Cardmarket-Preisexports: **{report['priceAsOf']}**",
+                  f"Katalog: **{report['catalogPrintings']} Kartendrucke** in **{report['setCount']} Set-Kategorien**.",
+                  f"Preise vorher: **{report['storedPricesBefore']}**, danach: **{report['storedPricesAfter']}**.",
+                  f"Rebecca 005: **{rebecca['amount']:.2f} EUR**, Cardmarket-ID **904772**, Feld `trend-foil`.", '',
+                  '## Ergebnis pro Status', '', '| Status | Karten |', '|---|---:|',
+              ]
+              for state,amount in overall.most_common():
+                  summary.append(f'| `{state}` | {amount} |')
+              summary += ['', '## Alle Kartendrucke ohne gueltigen Trendpreis', '',
+                          'Die Kandidaten sind **keine freigegebenen Zuordnungen**. Gleichnamige Varianten werden nicht automatisch zusammengelegt.', '',
+                          '| Karte | Version | Grund | Cardmarket-Kandidaten mit Normal/Foil-Trend |',
+                          '|---|---|---|---|']
+              for entry in audit_rows:
+                  if entry['status']=='OFFICIAL_TREND_VALIDATED':
+                      continue
+                  def fnum(n):
+                      return f'{n:.2f} €' if n is not None else '–'
+                  ids = ', '.join(f"{q['idProduct']} (N {fnum(q['trendNormal'])}, F {fnum(q['trendFoil'])})" for q in entry['candidates'])
+                  summary.append(f"| `{entry['key']}` | {entry['name'].replace('|','/')} | `{entry['status']}` | {ids or '–'} |")
+              summary += ['', '## Pruefmethodik', '',
+                          'Quelle: Offizielle Cardmarket-Singles-Produktliste und Cardmarket-Price-Guide, Spiel `23`.',
+                          'Nur echte Cardmarket-Trendfelder. Bei normal/foil ist die passende Druckvariante erforderlich.',
+                          'Kartenbesitz und vorhandene Kartenkennungen wurden nicht veraendert.',
+                          'Vollstaendige, maschinenlesbare Ergebnistabelle: `data/cardmarket-full-audit-637.json`.', '']
+              REPORT_MD.write_text('\n'.join(summary),encoding='utf-8')
+
+              # CSV for a card-by-card comparison, including the 525 already priced ones.
+              import csv
+              with REPORT_CSV.open('w',newline='',encoding='utf-8-sig') as file:
+                  writer=csv.writer(file,delimiter=';')
+                  writer.writerow(['Kartenkey','Set','Nummer','Name','Finish','Status','Cardmarket-Feld','Preis EUR','Produkt-ID','Kandidaten (ID: Trend normal / foil)'])
+                  for entry in audit_rows:
+                      candidates = ' | '.join(f"{q['idProduct']}: {q['trendNormal']} / {q['trendFoil']}" for q in entry['candidates'])
+                      writer.writerow([entry['key'],entry['setId'],entry['number'],entry['name'],entry['finish'],entry['status'],
+                                       entry['expectedCardmarketField'],entry['savedPrice'],entry['savedProductId'],candidates])
+
+              print('VOLLPRUEFUNG:',json.dumps({
+                  'totalCards':len(audit_rows),'validPrices':len(new_records),
+                  'before':len(old_prices['prices']),'rebecca005':rebecca,
+                  'statuses':dict(overall)},ensure_ascii=False))
+              output=__import__('os').environ.get('GITHUB_STEP_SUMMARY')
+              if output:
+                  with open(output,'a',encoding='utf-8') as fp:
+                      fp.write('\n'.join(summary[:14])+'\n')
+
+
+          if __name__ == '__main__':
+              try:
+                  main()
+              except Exception as e:
+                  print('Cardmarket full audit aborted without publishing:',type(e).__name__,str(e),file=sys.stderr)
+                  raise
+          PY_CARDMARKET_AUDIT
+          python -m py_compile /tmp/night_city_full_cardmarket_audit.py
+          python /tmp/night_city_full_cardmarket_audit.py
+      - name: Nur bestaetigte Cardmarket-Preise und Pruefberichte speichern
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add data/cardmarket-product-overrides.json data/prices.json data/cardmarket-diagnostics.json data/cardmarket-full-audit-637.json data/cardmarket-full-audit-637.md data/cardmarket-full-audit-637.csv
+          git diff --cached --check
+          if git diff --cached --quiet; then
+            echo 'Keine Aenderungen erforderlich.'
+            exit 0
+          fi
+          git commit -m 'Verify every Cardmarket card mapping and fix Rebecca promo 005 [skip ci]'
+          for attempt in 1 2 3 4 5; do
+            if git push origin HEAD:main; then
+              echo 'Cardmarket-Preise und Vollpruefbericht veroeffentlicht.'
+              exit 0
+            fi
+            if [ "$attempt" -eq 5 ]; then
+              echo 'GitHub Push nach 5 Versuchen fehlgeschlagen.' >&2
+              exit 1
+            fi
+            git fetch origin main
+            if ! git rebase origin/main; then git rebase --abort || true; exit 1; fi
+          done
