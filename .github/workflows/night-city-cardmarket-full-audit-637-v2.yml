@@ -1,0 +1,139 @@
+name: Cardmarket - Vollpruefung 637 Karten V2 (Rebecca 005)
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: night-city-price-updates
+  cancel-in-progress: false
+
+jobs:
+  cardmarket-full-audit-v2:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - name: Repository auschecken
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Python 3.12 einrichten
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Korrigierten Vollpruefer aus V1 vorbereiten
+        shell: bash
+        run: |
+          set -euo pipefail
+          python - <<'PY_PATCH'
+          from pathlib import Path
+          import ast
+          import re
+          import textwrap
+
+          source = Path('.github/workflows/night-city-cardmarket-full-audit-637.yml')
+          if not source.is_file():
+              raise SystemExit('Sicherheitsstopp: V1-Pruefworkflow fehlt.')
+          content = source.read_text(encoding='utf-8')
+          pattern = (r"^          cat > /tmp/night_city_full_cardmarket_audit\.py <<'PY_CARDMARKET_AUDIT'\n"
+                     r"(?P<script>.*?)^          PY_CARDMARKET_AUDIT\s*$")
+          match = re.search(pattern, content, re.M | re.S)
+          if not match:
+              raise SystemExit('Sicherheitsstopp: V1-Pruefskript nicht eindeutig gefunden.')
+          script = textwrap.dedent(match.group('script'))
+          old = 'elif len(candidates) > 1:'
+          # Mehrere lokale Nummern duerfen nicht denselben Cardmarket-Produktpreis
+          # erhalten. Ihre Kandidaten bleiben offen, auch wenn Cardmarket nur eine
+          # gleichnamige Produkt-ID anbietet (Rebecca 001 / 007).
+          new = ("elif len(candidates) > 1 or sum("
+                 "1 for other in cards "
+                 "if other['setId'] == sid and norm(other['name']) == norm(card['name'])"
+                 ") > 1:")
+          if script.count(old) != 1:
+              raise SystemExit('Sicherheitsstopp: Erwartete V1-Pruefbedingung fehlt oder ist doppelt.')
+          if "VERIFIED_FIX = {'set1-promos:005': 904772}" not in script:
+              raise SystemExit('Sicherheitsstopp: Rebecca-005-Freigabe fehlt im V1-Pruefer.')
+          script = script.replace(old, new, 1)
+          ast.parse(script)
+          target = Path('/tmp/night_city_full_cardmarket_audit_fixed.py')
+          target.write_text(script, encoding='utf-8')
+          print('Pruefer korrigiert: lokal doppelte Karten bleiben ohne unbewiesene Produkt-ID.')
+          print('GitHub-Workflowdateien werden nicht veraendert.')
+          PY_PATCH
+
+      - name: Alle 637 Karten gegen offizielle Cardmarket-Preise pruefen
+        shell: bash
+        run: |
+          set -euo pipefail
+          python /tmp/night_city_full_cardmarket_audit_fixed.py
+
+      - name: Korrektheit der Preise und Berichte kontrollieren
+        shell: bash
+        run: |
+          set -euo pipefail
+          python - <<'PY_VERIFY'
+          import json
+          from pathlib import Path
+          data = Path('data')
+          prices = json.loads((data/'prices.json').read_text('utf-8'))
+          audit = json.loads((data/'cardmarket-full-audit-637.json').read_text('utf-8'))
+          report = json.loads((data/'cardmarket-diagnostics.json').read_text('utf-8'))
+          overrides = json.loads((data/'cardmarket-product-overrides.json').read_text('utf-8'))
+          records = prices['prices']
+          if prices['total'] != 637 or audit['catalogPrintings'] != 637 or len(audit['cards']) != 637:
+              raise SystemExit('Sicherheitsstopp: Nicht alle 637 Karten geprueft.')
+          if len(records) < 525 or prices['sourceAsOf'] != audit['priceAsOf']:
+              raise SystemExit('Sicherheitsstopp: Preise unvollstaendig oder Datenstand abweichend.')
+          r = records.get('set1-promos:005')
+          if not r or r['idProduct'] != 904772 or r['finish'] != 'foil' or r['source'] != 'Cardmarket (Direkt)':
+              raise SystemExit('Sicherheitsstopp: Rebecca 005 ist nicht korrekt mit Cardmarket verknuepft.')
+          if overrides.get('set1-promos:005') != 904772:
+              raise SystemExit('Sicherheitsstopp: Rebecca 005 hat keine dauerhafte Produkt-ID.')
+          if any(x.get('source') != 'Cardmarket (Direkt)' or x.get('date') != prices['sourceAsOf'] for x in records.values()):
+              raise SystemExit('Sicherheitsstopp: Fremde oder veraltete Preise gefunden.')
+          by_key = {x['key']: x for x in audit['cards']}
+          for key in ('set1-promos:001', 'set1-promos:007'):
+              if key in records or by_key.get(key, {}).get('status') != 'AMBIGUOUS_PRODUCT_VARIANT':
+                  raise SystemExit('Sicherheitsstopp: Rebecca-Druckvariante falsch zugeordnet: '+key)
+          if report['withValidCardmarketPrice'] != len(records):
+              raise SystemExit('Sicherheitsstopp: Pruefbericht und Preisliste weichen ab.')
+          for f in ('cardmarket-full-audit-637.md','cardmarket-full-audit-637.csv'):
+              if not (data/f).is_file() or (data/f).stat().st_size < 500:
+                  raise SystemExit('Sicherheitsstopp: Bericht fehlt: '+f)
+          print('ALLE 637 KARTEN GEPRUEFT')
+          print('Cardmarket-Preise:',len(records),'/',prices['total'])
+          print('Rebecca 005:',r['amount'],'EUR; idProduct:',r['idProduct'])
+          print('Rebecca 001 / 007: mangels sicherer Produkt-ID weiterhin unbepreist.')
+          PY_VERIFY
+
+      - name: Verifizierte Cardmarket-Daten und Vollpruefung veroeffentlichen
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add data/cardmarket-product-overrides.json data/prices.json data/cardmarket-diagnostics.json data/cardmarket-full-audit-637.json data/cardmarket-full-audit-637.md data/cardmarket-full-audit-637.csv
+          git diff --cached --check
+          if git diff --cached --quiet; then
+            echo 'Bereits aktualisiert, keine Aenderungen erforderlich.'
+            exit 0
+          fi
+          git commit -m 'Verify all 637 Cardmarket mappings and fix Rebecca promo 005 [skip ci]'
+          for attempt in 1 2 3 4 5; do
+            if git push origin HEAD:main; then
+              echo 'Cardmarket-Vollpruefung erfolgreich gespeichert.'
+              exit 0
+            fi
+            if [ "$attempt" -eq 5 ]; then
+              echo 'GitHub-Push nach 5 Versuchen fehlgeschlagen.' >&2
+              exit 1
+            fi
+            git fetch origin main
+            if ! git rebase origin/main; then
+              git rebase --abort || true
+              echo 'Rebase-Konflikt: Keine Daten ueberschrieben.' >&2
+              exit 1
+            fi
+          done
