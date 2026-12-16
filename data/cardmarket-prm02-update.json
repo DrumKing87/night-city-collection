@@ -1,0 +1,83 @@
+{
+  "catalogPrintings": 640,
+  "sets": 20,
+  "sourceAsOf": "2026-12-16",
+  "cardsAdded": [
+    "set2-promos:001",
+    "set2-promos:002",
+    "set2-promos:003"
+  ],
+  "source": "https://cyberpunktcg.com/blog/eor-chicago-wtd",
+  "prm02Cards": [
+    {
+      "no": "001",
+      "name": "Rebecca: Guns and Giggles",
+      "rarity": "Promo",
+      "finish": "Holo",
+      "image": "https://images.ctfassets.net/udihssg1zwbu/4Km3W19k0htUI7zSpavzzN/635e70256f91081d8f731f2c3a09777c/REBECCA__GoodSmile_.png",
+      "edition": "special",
+      "setId": "set2-promos",
+      "key": "set2-promos:001",
+      "artworkReference": "https://cyberpunktcg.com/blog/eor-chicago-wtd"
+    },
+    {
+      "no": "002",
+      "name": "Lucyna Kushinada: Girl on Fire",
+      "rarity": "Promo",
+      "finish": "Unbestätigt",
+      "image": "https://images.ctfassets.net/udihssg1zwbu/7MNUnMcsOcb0C0CHlGmpyc/b1bc0fe12f392aea7479e6bcf65bf659/LUCYNA_KUSHINADA__GoodSmile_.png",
+      "edition": "special",
+      "setId": "set2-promos",
+      "key": "set2-promos:002",
+      "artworkReference": "https://cyberpunktcg.com/blog/eor-chicago-wtd"
+    },
+    {
+      "no": "003",
+      "name": "David Martinez: Into the Fire",
+      "rarity": "Promo",
+      "finish": "Holo",
+      "image": "https://images.ctfassets.net/udihssg1zwbu/XV6S7qlYRCLse6ZKDC9Nv/17700168022dc691cb518cf2693dcd1a/DAVID_MARTINEZ__GoodSmile___1_.png",
+      "edition": "special",
+      "setId": "set2-promos",
+      "key": "set2-promos:003",
+      "artworkReference": "https://cyberpunktcg.com/blog/eor-chicago-wtd"
+    }
+  ],
+  "prm02Prices": {},
+  "prm02Unresolved": [
+    {
+      "candidateProductIds": [],
+      "finish": "Holo",
+      "idProduct": null,
+      "key": "set2-promos:001",
+      "name": "Rebecca: Guns and Giggles",
+      "reason": "kein_Produkt_match"
+    },
+    {
+      "candidateProductIds": [],
+      "finish": "Unbestätigt",
+      "idProduct": null,
+      "key": "set2-promos:002",
+      "name": "Lucyna Kushinada: Girl on Fire",
+      "reason": "kein_Produkt_match"
+    },
+    {
+      "candidateProductIds": [],
+      "finish": "Holo",
+      "idProduct": null,
+      "key": "set2-promos:003",
+      "name": "David Martinez: Into the Fire",
+      "reason": "kein_Produkt_match"
+    }
+  ],
+  "priceCoverage": 526,
+  "reverseSummary": {
+    "MATCHED_WITHOUT_VALID_PRICE": 52,
+    "MATCHED_WITH_TREND": 526,
+    "NO_EXACT_LOCAL_MATCH": 3,
+    "UNREGISTERED_EXPANSION": 3,
+    "UNRESOLVED_VARIANT": 45
+  },
+  "promo2ExpansionIds": [],
+  "note": "Cardmarket-Angebotspreise werden nicht importiert; unbestaetigte Oberflaechen bleiben unbepreist; fehlende Produktzuordnungen sind Pruefkandidaten."
+}

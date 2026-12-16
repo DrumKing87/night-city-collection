@@ -37,6 +37,13 @@ CARD_EXPANSION = {
     'brawl-s1': 6953, 'showdown-s1': 6954, 'judge-promos': 6952, 'set1-promos': 6719,
     'edgerunner-s1': 6955, 'alpha': 6722,
 }
+# Independently identified Good Smile PRM02 printings. The Cardmarket
+# listing includes the PRM02 prefix; never confuse them with MS02-BUR cards.
+PRM02_KEYS = {
+    'set2-promos:001': ('001', 'Rebecca: Guns and Giggles'),
+    'set2-promos:002': ('002', 'Lucyna Kushinada: Girl on Fire'),
+    'set2-promos:003': ('003', 'David Martinez: Into the Fire'),
+}
 DATA = ROOT / 'data'
 NOW = datetime.now(timezone.utc)
 
@@ -76,6 +83,13 @@ def norm(value: str) -> str:
     text = ''.join(c for c in text if not unicodedata.combining(c))
     text = re.sub(r'\(\s*v\.?\s*[12]\s*\)', '', text.lower().replace('&', 'and'), flags=re.I)
     return ' '.join(re.sub(r'[^a-z0-9]+', ' ', text).split())
+
+
+def prm02_candidates(product):
+    """Match only the explicit PRM02 prefix and complete verified name."""
+    n = norm(product.get('name'))
+    return [key for key, (no, name) in PRM02_KEYS.items()
+            if n in ('prm02 ' + norm(name), 'prm02 ' + no + ' ' + norm(name))]
 
 
 def local_cards() -> list[dict]:
@@ -140,6 +154,19 @@ def main() -> int:
     for card in cards:
         if card['setId'] in CARD_EXPANSION:
             local_groups[(CARD_EXPANSION[card['setId']], norm(card['name']))].append(card)
+    # Promo products are matched by the explicit PRM02 identifier, independent
+    # of whether Cardmarket has published a dedicated expansion ID yet.
+    promo_groups = defaultdict(list)
+    promo_expansions = set()
+    for product in products:
+        for key in prm02_candidates(product):
+            promo_groups[key].append(product)
+            promo_expansions.add(str(product.get('idExpansion')))
+    promo_cards = {c['key']: c for c in cards if c['setId'] == 'set2-promos'}
+    for key, c in promo_cards.items():
+        expected = PRM02_KEYS.get(key)
+        if expected and (c['no'] != expected[0] or norm(c['name']) != norm(expected[1])):
+            raise ValueError('PRM02-Druck stimmt nicht mit bestaetigter Kartennummer ueberein: ' + key)
     overrides = read_json(DATA / 'cardmarket-product-overrides.json', {})
     if not isinstance(overrides, dict):
         raise ValueError('data/cardmarket-product-overrides.json muss ein JSON-Objekt sein')
@@ -159,34 +186,52 @@ def main() -> int:
     for c in cards:
         checked += 1
         key, sid = c['key'], c['setId']
-        if sid not in CARD_EXPANSION:
-            statistics[sid]['set_ohne_verifizierte_Cardmarket_Expansion'] += 1
-            diagnostics.append({'key': key, 'name': c['name'], 'finish': c['finish'],
-                                'reason': 'set_ohne_verifizierte_Cardmarket_Expansion',
-                                'candidateProductIds': [], 'idProduct': None})
-            continue
-        pair = CARD_EXPANSION[sid], norm(c['name'])
-        local_dupes = local_groups[pair]
-        possible = grouped.get(pair, [])
         reason = None
         product = None
-        if key in overrides:
-            product = products_by_id.get(str(overrides[key]))
-            if not product or str(product.get('idExpansion')) != str(pair[0]) or norm(product.get('name')) != pair[1]:
-                raise ValueError('Ungültige oder nicht passende bestätigte Cardmarket-ID für ' + key)
-        elif len(local_dupes) == 1 and len(possible) == 1:
-            product = possible[0]
-        elif not possible:
-            reason = 'kein_Produkt_match'
+        if sid == 'set2-promos':
+            possible = promo_groups.get(key, [])
+            if key not in PRM02_KEYS:
+                reason = 'PRM02_Druck_nicht_verifiziert'
+            elif key in overrides:
+                selected = products_by_id.get(str(overrides[key]))
+                if not selected or selected not in possible:
+                    raise ValueError('Ungueltige bestaetigte PRM02-Produkt-ID: ' + key)
+                product = selected
+            elif len(possible) == 1:
+                product = possible[0]
+            elif not possible:
+                reason = 'kein_Produkt_match'
+            else:
+                reason = 'mehrdeutiger_Sonderdruck'
         else:
-            reason = 'mehrdeutiger_Sonderdruck'
+            if sid not in CARD_EXPANSION:
+                statistics[sid]['set_ohne_verifizierte_Cardmarket_Expansion'] += 1
+                diagnostics.append({'key': key, 'name': c['name'], 'finish': c['finish'],
+                                    'reason': 'set_ohne_verifizierte_Cardmarket_Expansion',
+                                    'candidateProductIds': [], 'idProduct': None})
+                continue
+            pair = CARD_EXPANSION[sid], norm(c['name'])
+            local_dupes = local_groups[pair]
+            possible = grouped.get(pair, [])
+            if key in overrides:
+                product = products_by_id.get(str(overrides[key]))
+                if not product or str(product.get('idExpansion')) != str(pair[0]) or norm(product.get('name')) != pair[1]:
+                    raise ValueError('Ungültige oder nicht passende bestätigte Cardmarket-ID für ' + key)
+            elif len(local_dupes) == 1 and len(possible) == 1:
+                product = possible[0]
+            elif not possible:
+                reason = 'kein_Produkt_match'
+            else:
+                reason = 'mehrdeutiger_Sonderdruck'
         if product is not None:
             pid = str(product['idProduct'])
             if pid in product_to_card:
                 raise ValueError(f'Cardmarket-Produkt {pid} wurde doppelt zugeordnet: {key} / {product_to_card[pid]}')
             product_to_card[pid] = key
             guide_row = guides_by_id.get(pid)
-            if not guide_row:
+            if sid == 'set2-promos' and c.get('finish') not in ('Normal', 'Holo', 'Foil'):
+                reason = 'finish_unbestaetigt'
+            elif not guide_row:
                 reason = 'keine_Preiszeile'
             elif str(guide_row.get('idCategory')) != str(product.get('idCategory')):
                 reason = 'Kategorie_abweichend'
@@ -222,12 +267,11 @@ def main() -> int:
                     result[key] = rec
         if reason:
             statistics[sid][reason] += 1
-            if len(diagnostics) < 458:
-                diagnostics.append({
-                    'key': key, 'name': c['name'], 'finish': c['finish'], 'reason': reason,
-                    'candidateProductIds': [p.get('idProduct') for p in possible][:8],
-                    'idProduct': product.get('idProduct') if product else None,
-                })
+            diagnostics.append({
+                'key': key, 'name': c['name'], 'finish': c['finish'], 'reason': reason,
+                'candidateProductIds': [p.get('idProduct') for p in possible],
+                'idProduct': product.get('idProduct') if product else None,
+            })
     # Fail closed if an unexpected catalog structure destroys all matches.
     if sum(x['mit_preis'] for x in statistics.values()) < 250:
         raise ValueError('Weniger als 250 gültige Cardmarket-Preise: Kein Schreibzugriff')
@@ -239,13 +283,55 @@ def main() -> int:
         'updatedThisRun': new_values, 'noPriceThisRun': checked - sum(x['mit_preis'] for x in statistics.values()),
         'prices': result,
     }
+    # Reverse reconciliation: do not infer missing printings from the names
+    # alone. Keep every official product, including unregistered expansions
+    # and additional same-name variants, for a human identity check.
+    reverse = []
+    reverse_stats = Counter()
+    known_expansions = set(CARD_EXPANSION.values())
+    for prod in products:
+        pid = str(prod['idProduct'])
+        try:
+            exp = int(prod['idExpansion'])
+        except (ValueError, KeyError, TypeError):
+            exp = None
+        promo_keys = prm02_candidates(prod)
+        if promo_keys:
+            candidates = [k for k in promo_keys if k in promo_cards]
+        else:
+            candidates = [c['key'] for c in local_groups.get((exp, norm(prod.get('name'))), [])]
+        if pid in product_to_card:
+            status = 'MATCHED_WITH_TREND' if product_to_card[pid] in result else 'MATCHED_WITHOUT_VALID_PRICE'
+        elif candidates:
+            status = 'UNRESOLVED_VARIANT'
+        elif exp in known_expansions or norm(prod.get('name')).startswith('prm02 '):
+            status = 'NO_EXACT_LOCAL_MATCH'
+        else:
+            status = 'UNREGISTERED_EXPANSION'
+        reverse_stats[status] += 1
+        g = guides_by_id.get(pid, {})
+        same_category = str(g.get('idCategory')) == str(prod.get('idCategory'))
+        reverse.append({
+            'idProduct': int(pid), 'name': prod['name'], 'idExpansion': exp,
+            'status': status, 'matchedKey': product_to_card.get(pid),
+            'candidateLocalKeys': candidates,
+            'trendNormal': positive_price(g.get('trend')) if same_category else None,
+            'trendFoil': positive_price(g.get('trend-foil')) if same_category else None,
+        })
+    reverse.sort(key=lambda x: (x['idExpansion'] or 0, x['idProduct']))
     report = {
         'generatedAt': NOW.isoformat(timespec='seconds'), 'sourceAsOf': as_of,
         'total': len(cards), 'withValidCardmarketPrice': sum(x['mit_preis'] for x in statistics.values()),
         'withConfirmedProductMatch': len(product_to_card),
         'alreadySavedPriceRecords': len(previous.get('prices', {})),
         'savedPriceRecordsAfterUpdate': len(result),
-        'newOrUpdatedPrices': new_values, 'bySet': {s: dict(statistics[s]) for s in CARD_EXPANSION},
+        'newOrUpdatedPrices': new_values, 'bySet': {s: dict(statistics[s]) for s in sorted(statistics)},
+        'reverseAudit': {
+            'productCount': len(products), 'summary': dict(reverse_stats),
+            'promo2ExpansionIds': sorted(promo_expansions),
+            'products': reverse,
+            'note': 'No exact local match is a review candidate, not proof of a missing printing. Prices never determine printing identity.',
+        },
         'unresolved': diagnostics,
     }
     write_json(DATA / 'prices.json', result_meta)
@@ -256,8 +342,15 @@ def main() -> int:
         'newOrUpdated': new_values, 'unchanged': unchanged,
         'recordsInFeed': len(result), 'asOf': as_of,
     }, ensure_ascii=False))
-    for sid in CARD_EXPANSION:
+    for sid in sorted(statistics):
         print('SET', sid, json.dumps(dict(statistics[sid]), ensure_ascii=False))
+    print('CARDMARKET RUECKWAERTSABGLEICH:', json.dumps({
+        'productCount': len(products), 'summary': dict(reverse_stats),
+        'promo2ExpansionIds': sorted(promo_expansions),
+    }, ensure_ascii=False))
+    for row in reverse:
+        if norm(row['name']).startswith('prm02 '):
+            print('PRM02 PRODUCT:', json.dumps(row, ensure_ascii=False))
     print('Nicht eindeutig zugeordnete Karten sind in data/cardmarket-diagnostics.json aufgeführt.')
     return 0
 
