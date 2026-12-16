@@ -1,0 +1,63 @@
+{
+  "catalogPrintings": 641,
+  "sets": 20,
+  "sourceAsOf": "2026-12-16",
+  "verifiedCorrections": [
+    {
+      "key": "heist-beta:β018",
+      "idProduct": 905085,
+      "expansion": 6715,
+      "productName": "Tetratonic Rippler",
+      "trendPrice": 0.02,
+      "status": "MATCHED_WITH_TREND"
+    },
+    {
+      "key": "heist-retail:018",
+      "idProduct": 920416,
+      "expansion": 6762,
+      "productName": "Tetratonic Rippler",
+      "trendPrice": 0.3,
+      "status": "MATCHED_WITH_TREND"
+    },
+    {
+      "key": "set1-promos:N000",
+      "idProduct": 924040,
+      "expansion": 6719,
+      "productName": "Jackie & V — Chooms to the End",
+      "trendPrice": 2602.33,
+      "status": "MATCHED_WITH_TREND"
+    },
+    {
+      "key": "set2-promos:001",
+      "idProduct": 928733,
+      "expansion": 7011,
+      "productName": "Rebecca - Guns And Giggles",
+      "trendPrice": null,
+      "status": "MATCHED_WITHOUT_VALID_PRICE"
+    },
+    {
+      "key": "set2-promos:002",
+      "idProduct": 928734,
+      "expansion": 7011,
+      "productName": "Lucyna Kushinada - Girl on Fire",
+      "trendPrice": null,
+      "status": "MATCHED_WITHOUT_VALID_PRICE"
+    },
+    {
+      "key": "set2-promos:003",
+      "idProduct": 928735,
+      "expansion": 7011,
+      "productName": "David Martinez - Into the Fire",
+      "trendPrice": null,
+      "status": "MATCHED_WITHOUT_VALID_PRICE"
+    }
+  ],
+  "priceCoverage": 529,
+  "reverseSummary": {
+    "MATCHED_WITHOUT_VALID_PRICE": 55,
+    "MATCHED_WITH_TREND": 529,
+    "UNRESOLVED_VARIANT": 45
+  },
+  "productCount": 629,
+  "note": "Preise stammen ausschließlich aus dem aktuellen offiziellen Export; mehrdeutige Produkte werden nicht geraten."
+}

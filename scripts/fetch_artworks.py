@@ -41,7 +41,7 @@ WORKERS = 8
 # All external hosts were already present as card image sources in the catalog,
 # plus ExBurst, which was confirmed to provide exact retail prints 144-171.
 IMAGE_HOSTS = {'cdn.tcg.online', 'cdn.lumatcg.com', 'res.cloudinary.com',
-               'cdn.exburst.dev', 'fixer-datapad.com', 'firebasestorage.googleapis.com', 'images.ctfassets.net'}
+               'cdn.exburst.dev', 'fixer-datapad.com', 'firebasestorage.googleapis.com', 'images.ctfassets.net', 'img.nakamacompanion.com'}
 EXBURST_CODE = {
   'wnc-retail': 'MS01', 'wnc-beta': 'BETA',
   'heist-retail': 'SD01', 'heist-beta': 'SD01BETA',

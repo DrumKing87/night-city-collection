@@ -1,5 +1,5 @@
 {
-  "catalogPrintings": 640,
+  "catalogPrintings": 641,
   "sets": 20,
   "sourceAsOf": "2026-12-16",
   "cardsAdded": [
@@ -46,38 +46,70 @@
   "prm02Prices": {},
   "prm02Unresolved": [
     {
-      "candidateProductIds": [],
+      "candidateProductIds": [
+        928733
+      ],
       "finish": "Holo",
-      "idProduct": null,
+      "idProduct": 928733,
       "key": "set2-promos:001",
       "name": "Rebecca: Guns and Giggles",
-      "reason": "kein_Produkt_match"
+      "reason": "kein_trend-foil"
     },
     {
-      "candidateProductIds": [],
+      "candidateProductIds": [
+        928734
+      ],
       "finish": "Unbestätigt",
-      "idProduct": null,
+      "idProduct": 928734,
       "key": "set2-promos:002",
       "name": "Lucyna Kushinada: Girl on Fire",
-      "reason": "kein_Produkt_match"
+      "reason": "finish_unbestaetigt"
     },
     {
-      "candidateProductIds": [],
+      "candidateProductIds": [
+        928735
+      ],
       "finish": "Holo",
-      "idProduct": null,
+      "idProduct": 928735,
       "key": "set2-promos:003",
       "name": "David Martinez: Into the Fire",
-      "reason": "kein_Produkt_match"
+      "reason": "kein_trend-foil"
     }
   ],
-  "priceCoverage": 526,
+  "priceCoverage": 529,
   "reverseSummary": {
-    "MATCHED_WITHOUT_VALID_PRICE": 52,
-    "MATCHED_WITH_TREND": 526,
-    "NO_EXACT_LOCAL_MATCH": 3,
-    "UNREGISTERED_EXPANSION": 3,
+    "MATCHED_WITHOUT_VALID_PRICE": 55,
+    "MATCHED_WITH_TREND": 529,
     "UNRESOLVED_VARIANT": 45
   },
-  "promo2ExpansionIds": [],
-  "note": "Cardmarket-Angebotspreise werden nicht importiert; unbestaetigte Oberflaechen bleiben unbepreist; fehlende Produktzuordnungen sind Pruefkandidaten."
+  "promo2ExpansionIds": [
+    "7011"
+  ],
+  "note": "Cardmarket-Angebotspreise werden nicht importiert; unbestaetigte Oberflaechen bleiben unbepreist; fehlende Produktzuordnungen sind Pruefkandidaten.",
+  "prm02ProductMatches": [
+    {
+      "key": "set2-promos:001",
+      "idProduct": 928733,
+      "expansion": 7011,
+      "productName": "Rebecca - Guns And Giggles",
+      "trendPrice": null,
+      "status": "MATCHED_WITHOUT_VALID_PRICE"
+    },
+    {
+      "key": "set2-promos:002",
+      "idProduct": 928734,
+      "expansion": 7011,
+      "productName": "Lucyna Kushinada - Girl on Fire",
+      "trendPrice": null,
+      "status": "MATCHED_WITHOUT_VALID_PRICE"
+    },
+    {
+      "key": "set2-promos:003",
+      "idProduct": 928735,
+      "expansion": 7011,
+      "productName": "David Martinez - Into the Fire",
+      "trendPrice": null,
+      "status": "MATCHED_WITHOUT_VALID_PRICE"
+    }
+  ]
 }

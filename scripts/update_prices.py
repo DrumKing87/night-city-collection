@@ -35,14 +35,14 @@ CARD_EXPANSION = {
     'prerelease-beta': 6718, 'prerelease-retail': 6765,
     'heist-demo': 6720, 'embracing-demo': 6721,
     'brawl-s1': 6953, 'showdown-s1': 6954, 'judge-promos': 6952, 'set1-promos': 6719,
-    'edgerunner-s1': 6955, 'alpha': 6722,
+    'edgerunner-s1': 6955, 'alpha': 6722, 'set2-promos': 7011,
 }
-# Independently identified Good Smile PRM02 printings. The Cardmarket
-# listing includes the PRM02 prefix; never confuse them with MS02-BUR cards.
+# Verified in the reverse official Cardmarket export on 2026-12-16.
+# The marketplace display prefix PRM02 is absent from the JSON names.
 PRM02_KEYS = {
-    'set2-promos:001': ('001', 'Rebecca: Guns and Giggles'),
-    'set2-promos:002': ('002', 'Lucyna Kushinada: Girl on Fire'),
-    'set2-promos:003': ('003', 'David Martinez: Into the Fire'),
+    'set2-promos:001': ('001', 'Rebecca: Guns and Giggles', 928733),
+    'set2-promos:002': ('002', 'Lucyna Kushinada: Girl on Fire', 928734),
+    'set2-promos:003': ('003', 'David Martinez: Into the Fire', 928735),
 }
 DATA = ROOT / 'data'
 NOW = datetime.now(timezone.utc)
@@ -85,11 +85,24 @@ def norm(value: str) -> str:
     return ' '.join(re.sub(r'[^a-z0-9]+', ' ', text).split())
 
 
+def product_match_name(product):
+    # Cardmarket's exact starter-deck entries omit the second r in
+    # Tetratronic. Alias only these two verified IDs in their own expansions.
+    if (str(product.get('idProduct')), str(product.get('idExpansion'))) in {
+        ('905085', '6715'), ('920416', '6762')
+    } and norm(product.get('name')) == norm('Tetratonic Rippler'):
+        return norm('Tetratronic Rippler')
+    return norm(product.get('name'))
+
+
 def prm02_candidates(product):
-    """Match only the explicit PRM02 prefix and complete verified name."""
+    """Verified product ID AND expansion AND complete card name."""
+    if str(product.get('idExpansion')) != '7011':
+        return []
     n = norm(product.get('name'))
-    return [key for key, (no, name) in PRM02_KEYS.items()
-            if n in ('prm02 ' + norm(name), 'prm02 ' + no + ' ' + norm(name))]
+    return [key for key, (no, name, pid) in PRM02_KEYS.items()
+            if str(product.get('idProduct')) == str(pid)
+            and n in (norm(name), 'prm02 ' + norm(name), 'prm02 ' + no + ' ' + norm(name))]
 
 
 def local_cards() -> list[dict]:
@@ -149,13 +162,12 @@ def main() -> int:
             ex = int(product['idExpansion'])
         except (TypeError, ValueError, KeyError):
             continue
-        grouped[(ex, norm(product.get('name'))) ].append(product)
+        grouped[(ex, product_match_name(product))].append(product)
     local_groups = defaultdict(list)
     for card in cards:
         if card['setId'] in CARD_EXPANSION:
             local_groups[(CARD_EXPANSION[card['setId']], norm(card['name']))].append(card)
-    # Promo products are matched by the explicit PRM02 identifier, independent
-    # of whether Cardmarket has published a dedicated expansion ID yet.
+    # PRM02 matches require exact verified product ID, expansion and name.
     promo_groups = defaultdict(list)
     promo_expansions = set()
     for product in products:
@@ -215,7 +227,7 @@ def main() -> int:
             possible = grouped.get(pair, [])
             if key in overrides:
                 product = products_by_id.get(str(overrides[key]))
-                if not product or str(product.get('idExpansion')) != str(pair[0]) or norm(product.get('name')) != pair[1]:
+                if not product or str(product.get('idExpansion')) != str(pair[0]) or product_match_name(product) != pair[1]:
                     raise ValueError('Ungültige oder nicht passende bestätigte Cardmarket-ID für ' + key)
             elif len(local_dupes) == 1 and len(possible) == 1:
                 product = possible[0]
@@ -299,7 +311,7 @@ def main() -> int:
         if promo_keys:
             candidates = [k for k in promo_keys if k in promo_cards]
         else:
-            candidates = [c['key'] for c in local_groups.get((exp, norm(prod.get('name'))), [])]
+            candidates = [c['key'] for c in local_groups.get((exp, product_match_name(prod)), [])]
         if pid in product_to_card:
             status = 'MATCHED_WITH_TREND' if product_to_card[pid] in result else 'MATCHED_WITHOUT_VALID_PRICE'
         elif candidates:
@@ -349,7 +361,7 @@ def main() -> int:
         'promo2ExpansionIds': sorted(promo_expansions),
     }, ensure_ascii=False))
     for row in reverse:
-        if norm(row['name']).startswith('prm02 '):
+        if row['idExpansion'] == 7011:
             print('PRM02 PRODUCT:', json.dumps(row, ensure_ascii=False))
     print('Nicht eindeutig zugeordnete Karten sind in data/cardmarket-diagnostics.json aufgeführt.')
     return 0

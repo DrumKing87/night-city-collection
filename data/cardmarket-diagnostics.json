@@ -34,8 +34,7 @@
       "mit_preis": 20
     },
     "heist-beta": {
-      "kein_Produkt_match": 1,
-      "mit_preis": 19
+      "mit_preis": 20
     },
     "heist-demo": {
       "kein_trend": 5,
@@ -43,8 +42,7 @@
       "mit_preis": 6
     },
     "heist-retail": {
-      "kein_Produkt_match": 1,
-      "mit_preis": 19
+      "mit_preis": 20
     },
     "judge-promos": {
       "kein_trend": 3
@@ -59,10 +57,11 @@
       "kein_Produkt_match": 4,
       "kein_trend-foil": 1,
       "mehrdeutiger_Sonderdruck": 2,
-      "mit_preis": 2
+      "mit_preis": 3
     },
     "set2-promos": {
-      "kein_Produkt_match": 3
+      "finish_unbestaetigt": 1,
+      "kein_trend-foil": 2
     },
     "showdown-s1": {
       "mehrdeutiger_Sonderdruck": 5
@@ -74,8 +73,8 @@
       "mit_preis": 172
     }
   },
-  "generatedAt": "2026-12-16T23:03:02+00:00",
-  "newOrUpdatedPrices": 0,
+  "generatedAt": "2026-12-16T23:09:06+00:00",
+  "newOrUpdatedPrices": 3,
   "reverseAudit": {
     "note": "No exact local match is a review candidate, not proof of a missing printing. Prices never determine printing identity.",
     "productCount": 629,
@@ -2415,12 +2414,14 @@
         "trendNormal": null
       },
       {
-        "candidateLocalKeys": [],
+        "candidateLocalKeys": [
+          "heist-beta:β018"
+        ],
         "idExpansion": 6715,
         "idProduct": 905085,
-        "matchedKey": null,
+        "matchedKey": "heist-beta:β018",
         "name": "Tetratonic Rippler",
-        "status": "NO_EXACT_LOCAL_MATCH",
+        "status": "MATCHED_WITH_TREND",
         "trendFoil": null,
         "trendNormal": 0.02
       },
@@ -2931,12 +2932,14 @@
         "trendNormal": null
       },
       {
-        "candidateLocalKeys": [],
+        "candidateLocalKeys": [
+          "set1-promos:N000"
+        ],
         "idExpansion": 6719,
         "idProduct": 924040,
-        "matchedKey": null,
+        "matchedKey": "set1-promos:N000",
         "name": "Jackie & V — Chooms to the End",
-        "status": "NO_EXACT_LOCAL_MATCH",
+        "status": "MATCHED_WITH_TREND",
         "trendFoil": 2602.33,
         "trendNormal": null
       },
@@ -6055,12 +6058,14 @@
         "trendNormal": null
       },
       {
-        "candidateLocalKeys": [],
+        "candidateLocalKeys": [
+          "heist-retail:018"
+        ],
         "idExpansion": 6762,
         "idProduct": 920416,
-        "matchedKey": null,
+        "matchedKey": "heist-retail:018",
         "name": "Tetratonic Rippler",
-        "status": "NO_EXACT_LOCAL_MATCH",
+        "status": "MATCHED_WITH_TREND",
         "trendFoil": null,
         "trendNormal": 0.3
       },
@@ -7869,65 +7874,55 @@
         "trendNormal": null
       },
       {
-        "candidateLocalKeys": [],
+        "candidateLocalKeys": [
+          "set2-promos:001"
+        ],
         "idExpansion": 7011,
         "idProduct": 928733,
-        "matchedKey": null,
+        "matchedKey": "set2-promos:001",
         "name": "Rebecca - Guns And Giggles",
-        "status": "UNREGISTERED_EXPANSION",
+        "status": "MATCHED_WITHOUT_VALID_PRICE",
         "trendFoil": null,
         "trendNormal": null
       },
       {
-        "candidateLocalKeys": [],
+        "candidateLocalKeys": [
+          "set2-promos:002"
+        ],
         "idExpansion": 7011,
         "idProduct": 928734,
-        "matchedKey": null,
+        "matchedKey": "set2-promos:002",
         "name": "Lucyna Kushinada - Girl on Fire",
-        "status": "UNREGISTERED_EXPANSION",
+        "status": "MATCHED_WITHOUT_VALID_PRICE",
         "trendFoil": null,
         "trendNormal": null
       },
       {
-        "candidateLocalKeys": [],
+        "candidateLocalKeys": [
+          "set2-promos:003"
+        ],
         "idExpansion": 7011,
         "idProduct": 928735,
-        "matchedKey": null,
+        "matchedKey": "set2-promos:003",
         "name": "David Martinez - Into the Fire",
-        "status": "UNREGISTERED_EXPANSION",
+        "status": "MATCHED_WITHOUT_VALID_PRICE",
         "trendFoil": null,
         "trendNormal": null
       }
     ],
-    "promo2ExpansionIds": [],
+    "promo2ExpansionIds": [
+      "7011"
+    ],
     "summary": {
-      "MATCHED_WITHOUT_VALID_PRICE": 52,
-      "MATCHED_WITH_TREND": 526,
-      "NO_EXACT_LOCAL_MATCH": 3,
-      "UNREGISTERED_EXPANSION": 3,
+      "MATCHED_WITHOUT_VALID_PRICE": 55,
+      "MATCHED_WITH_TREND": 529,
       "UNRESOLVED_VARIANT": 45
     }
   },
-  "savedPriceRecordsAfterUpdate": 526,
+  "savedPriceRecordsAfterUpdate": 529,
   "sourceAsOf": "2026-12-16",
-  "total": 640,
+  "total": 641,
   "unresolved": [
-    {
-      "candidateProductIds": [],
-      "finish": "Normal",
-      "idProduct": null,
-      "key": "heist-beta:β018",
-      "name": "Tetratronic Rippler",
-      "reason": "kein_Produkt_match"
-    },
-    {
-      "candidateProductIds": [],
-      "finish": "Normal",
-      "idProduct": null,
-      "key": "heist-retail:018",
-      "name": "Tetratronic Rippler",
-      "reason": "kein_Produkt_match"
-    },
     {
       "candidateProductIds": [
         928501
@@ -9107,30 +9102,36 @@
       "reason": "kein_trend"
     },
     {
-      "candidateProductIds": [],
+      "candidateProductIds": [
+        928733
+      ],
       "finish": "Holo",
-      "idProduct": null,
+      "idProduct": 928733,
       "key": "set2-promos:001",
       "name": "Rebecca: Guns and Giggles",
-      "reason": "kein_Produkt_match"
+      "reason": "kein_trend-foil"
     },
     {
-      "candidateProductIds": [],
+      "candidateProductIds": [
+        928734
+      ],
       "finish": "Unbestätigt",
-      "idProduct": null,
+      "idProduct": 928734,
       "key": "set2-promos:002",
       "name": "Lucyna Kushinada: Girl on Fire",
-      "reason": "kein_Produkt_match"
+      "reason": "finish_unbestaetigt"
     },
     {
-      "candidateProductIds": [],
+      "candidateProductIds": [
+        928735
+      ],
       "finish": "Holo",
-      "idProduct": null,
+      "idProduct": 928735,
       "key": "set2-promos:003",
       "name": "David Martinez: Into the Fire",
-      "reason": "kein_Produkt_match"
+      "reason": "kein_trend-foil"
     }
   ],
-  "withConfirmedProductMatch": 578,
-  "withValidCardmarketPrice": 526
+  "withConfirmedProductMatch": 584,
+  "withValidCardmarketPrice": 529
 }
