@@ -1,0 +1,389 @@
+name: Night City - Dezember 2026 Katalog KORRIGIERT V2
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: night-city-price-updates
+  cancel-in-progress: false
+
+jobs:
+  expand-and-update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - name: Repository auschecken
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Python 3.12 einrichten
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Neue Karten einordnen und offizielle Cardmarket-Sets aktivieren
+        shell: bash
+        run: |
+          set -euo pipefail
+          cat > /tmp/upgrade_202612.py <<'PY_UPGRADE'
+          #!/usr/bin/env python3
+          """One-off conservative Cyberpunk 2077 TCG catalogue expansion, 16 Dec 2026.
+          
+          No local collection data is touched. Existing 591 printings are immutable.
+          Only official Cardmarket daily exports may create price records.
+          """
+          from __future__ import annotations
+          
+          from datetime import datetime, timezone
+          from pathlib import Path
+          from urllib.parse import urlparse
+          from urllib.request import Request, urlopen
+          import json
+          import re
+          import sys
+          import time
+          import unicodedata
+          from collections import Counter
+          
+          ROOT = Path.cwd()
+          HTML = ROOT/'index.html'
+          IMPORT = ROOT/'scripts/update_prices.py'
+          ARTWORK = ROOT/'scripts/fetch_artworks.py'
+          REPORT = ROOT/'data/catalog-december-2026-update.json'
+          EXPECTED_OLD=591
+          ALPHA = [
+              'Yorinobu Arasaka: Embracing Destruction',
+              'Jackie Welles: Pour One Out For Me',
+              'V: Corporate Exile',
+              'Goro Takemura: Hands Unclean',
+              'Saburo Arasaka: Stubborn Patriarch',
+              'Viktor Vektor: Sit Down and Relax',
+              'Armored Minotaur',
+              'Ruthless Lowlife',
+              'Swordwise Huscle',
+              'Delamain Cab',
+              'Evelyn Parker: Scheming Siren',
+              'MT0D12 Flathead',
+              'Jackie Welles: Ride or Die Choom',
+              'Secondhand Bombus',
+              'T-Bug: Amateur Philosopher',
+              'Corpo Security',
+              'Emergency Atlus',
+              'Goro Takemura: Losing His Way',
+              'Mantis Blades',
+              'Satori: Sword of Saburo',
+              'Industrial Assembly',
+              "Dying Night: V's Pistol",
+              'Floor It',
+              'Sandevistan',
+              'Corporate Surveillance',
+              'Kiroshi Optics',
+              'Mandibular Upgrade',
+              'Reboot Optics',
+              'Saburo Arasaka: Stubborn Patriarch',
+              'Goro Takemura: Hands Unclean',
+              'Yorinobu Arasaka: Embracing Destruction',
+              'Jackie Welles: Pour One Out For Me',
+              'V: Corporate Exile',
+              'Viktor Vektor: Sit Down and Relax',
+          ]
+          assert len(ALPHA)==34
+          ADDITIONAL=[
+              ('edgerunner-s1','028','Lucyna Kushinada: Fresh Beginnings','Nova Rare','Holo','EOR01-WNC-028'),
+              ('edgerunner-s1','055',"Guts: Rebecca's Carnage",'Nova Rare','Holo','EOR01-WNC-055'),
+              ('set1-promos','001','Rebecca: Having a Moment','Nova Rare','Holo','PRM01-001'),
+              ('set1-promos','002','V: Streetkid','Nova Rare','Holo','PRM01-002'),
+              ('set1-promos','003','David Martinez: Built Different','Nova Rare','Holo','PRM01-003'),
+              ('burn-bright','028',"Zhuo: Maine's Answer",'Vorschau','Vorschau','MS02-BUR-028'),
+              ('burn-bright','057','Wired Reaver','Vorschau','Vorschau','MS02-BUR-057'),
+              ('burn-bright','017','Rebecca: Guns and Giggles','Rare','Vorschau','MS02-BUR-017'),
+              ('burn-bright','043','Gloria Martinez: On the Clock','Uncommon','Vorschau','MS02-BUR-043'),
+              ('burn-bright','083','Dorio Gunnarsdóttir: Cold Steel','Rare','Vorschau','MS02-BUR-083'),
+              ('burn-bright','126','Lucyna Kushinada: Arasaka Prodigy','Common','Vorschau','MS02-BUR-126'),
+              ('alpha','αN001','Lucyna Kushinada: Fresh Beginnings','Nova Rare','Normal','AK-N001'),
+          ]
+          
+          
+          def norm(v):
+              v=unicodedata.normalize('NFKD',str(v or ''))
+              v=''.join(c for c in v if not unicodedata.combining(c))
+              return ' '.join(re.sub('[^a-z0-9]+',' ',v.lower().replace('&','and')).split())
+          
+          
+          def logtcg_details(code):
+              """Use detail page only for picture and its *explicit* finish/rarity; fail open for art."""
+              url=f'https://logtcg.app/logpunk/cards/en/{code}'
+              try:
+                  req=Request(url,headers={'User-Agent':'Mozilla/5.0 (compatible; NightCityCollection/2026-12-16)', 'Accept':'text/html'})
+                  with urlopen(req, timeout=14) as f:
+                      if f.status != 200: return '',None,None
+                      body=f.read(700000).decode('utf-8','replace')
+                  # The card image alt contains its own code, never copy a similarly named printing.
+                  pat=r'<img\b[^>]*>'
+                  image=''
+                  for tag in re.findall(pat,body,flags=re.I):
+                      if code.lower() not in tag.lower():
+                          continue
+                      m=re.search(r'\b(?:src|data-src)=[\'\"]([^\'\"]+)',tag,flags=re.I)
+                      if m:
+                          url=m.group(1).replace('&amp;','&')
+                          if urlparse(url).scheme=='https' and urlparse(url).hostname in {'firebasestorage.googleapis.com','cdn.tcg.online'}:
+                              image=url;break
+                  text=re.sub(r'<[^>]+>',' ',body)
+                  text=re.sub(r'\s+',' ',text)
+                  rarity = re.search(r'Rarity\s+(Nova Rare|Iconic Legend|Epic|Rare|Uncommon|Common)',text,re.I)
+                  # Prefer page data; if invisible, keep independently sourced fallback.
+                  isfoil=bool(re.search(r'\bFoil\b',text[:25000],re.I))
+                  isnon=bool(re.search(r'\bNon-Foil\b',text[:25000],re.I))
+                  finish='Holo' if isfoil and not isnon else 'Normal' if isnon and not isfoil else None
+                  return image,rarity.group(1) if rarity else None,finish
+              except Exception as e:
+                  print('Card illustration not retrievable (nonfatal):',code,str(e)[:100])
+                  return '',None,None
+          
+          
+          def upgrade():
+              html=HTML.read_text(encoding='utf-8')
+              src=IMPORT.read_text(encoding='utf-8')
+              art=ARTWORK.read_text(encoding='utf-8')
+              m=re.search(r'const DB\s*=\s*(\{.*?\})\s*;\s*const CARDS',html,re.S)
+              if not m:raise ValueError('Embedded DB not found: stop')
+              db=json.loads(m.group(1));old_cards=list(db['cards'])
+              if len(old_cards)!=EXPECTED_OLD or len({c['key'] for c in old_cards})!=EXPECTED_OLD:
+                  raise ValueError('Base 591-card catalogue changed: stop, do not overwrite')
+              counts=Counter(c['setId'] for c in old_cards)
+              if counts['alpha']!=0 or counts['edgerunner-s1']!=53 or counts['set1-promos']!=6 or 'burn-bright' in counts:
+                  raise ValueError(f'Unexpected set counts; stop {dict(counts)}')
+              existing_keys={c['key'] for c in old_cards}
+              new=[]
+              for i,name in enumerate(ALPHA,1):
+                  n='α'+str(i).zfill(3)
+                  new.append({'no':n,'name':name,'rarity':'Nova Rare' if i>=29 else 'Alpha',
+                              'finish':'Holo' if i>=29 else 'Normal','image':'',
+                              'edition':'special','setId':'alpha','key':f'alpha:{n}'})
+              for sid,n,name,rarity,finish,code in ADDITIONAL:
+                  image,detail_rarity,detail_finish=logtcg_details(code)
+                  # Never allow one questionable source to overturn explicit verified EOR/promos foil.
+                  if detail_finish and finish=='Holo' and detail_finish!='Holo':
+                      raise ValueError('Printing finish conflict at '+code)
+                  if sid=='burn-bright' and detail_finish:
+                      finish=detail_finish
+                  if detail_rarity:
+                      rarity=detail_rarity
+                  new.append({'no':n,'name':name,'rarity':rarity,'finish':finish,
+                              'image':image,'edition':'special','setId':sid,'key':sid+':'+n})
+              if any(c['key'] in existing_keys for c in new) or len({c['key'] for c in new})!=len(new):
+                  raise ValueError('New card keys already exist: stop')
+              if len(new)!=46:raise ValueError('Expected 46 new unique printings')
+              for s in db['sets']:
+                  if s['id']=='alpha':
+                      s['title']='Alpha Edition'
+                      s['kind']='Alpha Kit'
+                      s['code']='AK'
+                      s['source']='https://sparkl.gg/cyberpunk/alpha-kit/'
+              db['sets'].append({'id':'burn-bright','title':'Edgerunners: Burn Bright (Vorschau)',
+                  'ed':'special','kind':'Vorschau – Veröffentlichung 2027', 'code':'MS02-BUR',
+                  'source':'https://logtcg.app/logpunk/sets/en/edgerunners-burn-bright'})
+              # Listed by CardTrader, but 0 singles: expose the category without fictional cards or price mappings.
+              db['sets'].append({'id':'set2-promos','title':'Set 2 Promos (noch ohne Karten)',
+                  'ed':'special','kind':'Noch keine bestätigte Kartenliste', 'code':'TBA',
+                  'source':'https://www.cardtrader.com/en-EU/cyberpunk'})
+              db['cards'].extend(new)
+              target=len(db['cards'])
+              assert target==637 and len({c['key'] for c in db['cards']})==target
+              db_blob=json.dumps(db,ensure_ascii=False,separators=(',',':'))
+              html=html[:m.start(1)]+db_blob+html[m.end(1):]
+              # Header contains hard-coded numerical labels. Change only BEFORE the DB, never code.
+              cut=html.index('const DB=')
+              head,tail=html[:cut],html[cut:]
+              head=re.sub(r'\b591\b',str(target),head)
+              head=head.replace('18 Sets','20 Sets')
+              head=head.replace('aus 18 Sets','aus 20 Sets')
+              head=head.replace('PROMOS <small>104 Karten</small>', 'SONDERSETS <small>150 Karten</small>')
+              head=head.replace('Hauptset, The Heist, Embracing Power, Pre-Release und Box Toppers – jeweils Beta und Retail.',
+                                'Welcome to Night City (Beta/Retail), Starter- und Demo-Decks, Box Toppers, Alpha Edition, Turnier-Promos, Set 2 Promos als leeren Platzhalter und Burn Bright als Vorschau.')
+              head=head.replace('Alpha · 0 Karten','Alpha Edition · 34 Karten')
+              # Include unreleased status in explanatory UI without mixing hypothetical prices.
+              head=head.replace('637 Karten, Alpha Edition und Vorschauen, Box Topper','633 Karten, Alpha Edition und Vorschauen, Box Topper')
+              html=head+tail
+              old_number="const num=c=>parseInt(String(c.no).replace(/^β/,''),10)||0;"
+              new_number="const num=c=>parseInt(String(c.no).replace(/^[βα]/,''),10)||0;"
+              if html.count(old_number)!=1:raise ValueError('Number sorter not recognised; stop')
+              html=html.replace(old_number,new_number,1)
+              original_nodup=Counter(c['key'] for c in old_cards)
+              current_nodup=Counter(c['key'] for c in db['cards'][:EXPECTED_OLD])
+              if original_nodup!=current_nodup or db['cards'][:EXPECTED_OLD]!=old_cards:
+                  raise ValueError('Original card metadata mutated: stop')
+              # Exact official Cardmarket expansion IDs seen in independent repo audits.
+              needle="    'brawl-s1': 6953, 'showdown-s1': 6954, 'judge-promos': 6952, 'set1-promos': 6719,\n"
+              replacement=needle+"    'edgerunner-s1': 6955, 'alpha': 6722,\n"
+              if src.count(needle)!=1 or replacement in src:
+                  raise ValueError('Price-importer mapping has changed: stop')
+              src=src.replace(needle,replacement,1)
+              # Do NOT link Burn Bright until it is officially listed; Cardmarket 6962 has no singles.
+              if 'burn-bright' in src:raise ValueError('Upcoming cards must not be assigned other expansion')
+              # Accept the alpha collector prefix in the image mirror's safe filename validator.
+              old_art="number = str(card['no']).lower().replace('β', 'b')"
+              new_art="number = str(card['no']).lower().replace('β', 'b').replace('α', 'a')"
+              if art.count(old_art)!=1:raise ValueError('Artwork filename mapping changed; stop')
+              art=art.replace(old_art,new_art,1)
+              # Preserve official pricing implementation and security checks otherwise byte-for-byte.
+              HTML.write_text(html,encoding='utf-8')
+              IMPORT.write_text(src,encoding='utf-8')
+              ARTWORK.write_text(art,encoding='utf-8')
+              REPORT.parent.mkdir(parents=True,exist_ok=True)
+              REPORT.write_text(json.dumps({
+                  'checkedAt':datetime.now(timezone.utc).isoformat(timespec='seconds'),
+                  'previousCards':EXPECTED_OLD,'newCards':len(new),'catalogCards':target,
+                  'additionsBySet':dict(Counter(c['setId'] for c in new)),
+                  'newCardKeys':[c['key'] for c in new],
+                  'cardmarketPriceSources':['https://downloads.s3.cardmarket.com/productCatalog/productList/products_singles_23.json',
+                      'https://downloads.s3.cardmarket.com/productCatalog/priceGuide/price_guide_23.json'],
+                  'verifiedExpansions':{'alpha':6722,'edgerunner-s1':6955},
+                  'releaseStatus':'Six revealed Burn Bright preview cards only, with no imported Cardmarket price. Set 2 Promos empty placeholder.',
+                  'caveats':['Official Cardmarket trend prices only. No fallback to offer prices, external providers or previous prices.',
+                             'Duplicate names cannot be mapped without direct product-id proof.',
+                             'Alpha Lucyna AK-N001 included with its own separate, explicitly indexed printing.',
+                             'Set 2 Promos has no verified singles, and is retained as a zero-card placeholder.',
+                             'Existing inventory is browser localStorage and is not changed.'],
+              },ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+              print('KATALOG AUFGERUESTET:',EXPECTED_OLD,'+',len(new),'=',target)
+              print('Neue Karten je Set:',dict(Counter(c['setId'] for c in new)))
+          
+          
+          if __name__=='__main__':
+              try:upgrade()
+              except Exception as e:
+                  print('SAFE STOP:',repr(e),file=sys.stderr)
+                  raise
+          PY_UPGRADE
+          python /tmp/upgrade_202612.py
+          python -m py_compile scripts/update_prices.py
+      - name: Alte Kartenschluessel bewahren und JavaScript pruefen
+        shell: bash
+        run: |
+          set -euo pipefail
+          python - <<'PY_TEST'
+          import json,re,subprocess
+          from pathlib import Path
+          old=subprocess.check_output(['git','show','HEAD:index.html'],text=True)
+          new=Path('index.html').read_text('utf-8')
+          def db(s):
+           m=re.search(r'const DB\s*=\s*(\{.*?\})\s*;\s*const CARDS',s,re.S)
+           assert m
+           return json.loads(m.group(1))
+          a,b=db(old),db(new)
+          assert len(a['cards'])==591 and len(b['cards'])==637
+          assert a['cards']==b['cards'][:591]
+          assert len({x['key'] for x in b['cards']})==637
+          assert len(a['sets'])==18 and len(b['sets'])==20
+          assert len([x for x in b['cards'] if x['setId']=='alpha'])==35
+          assert len([x for x in b['cards'] if x['setId']=='edgerunner-s1'])==55
+          assert len([x for x in b['cards'] if x['setId']=='set1-promos'])==9
+          assert len([x for x in b['cards'] if x['setId']=='burn-bright'])==6
+          assert len([x for x in b['cards'] if x['setId']=='set2-promos'])==0
+          s=re.findall(r'<script(?:\s[^>]*)?>(.*?)</script>',new,re.S|re.I)
+          app=[v for v in s if 'const DB=' in v]
+          assert len(app)==1
+          Path('/tmp/nightcity-dec2026.js').write_text(app[0],encoding='utf-8')
+          assert 'Luma / Cardmarket' not in new and 'START_PRICES' not in new
+          assert "const num=c=>parseInt(String(c.no).replace(/^[βα]/,''),10)||0;" in new
+          assert "replace('β', 'b').replace('α', 'a')" in Path('scripts/fetch_artworks.py').read_text('utf-8')
+          print('PASS: 591 old cards untouched, 46 new, 20 sets, Cardmarket only')
+          PY_TEST
+          node --check /tmp/nightcity-dec2026.js
+      - name: Neue Cardmarket-Trendpreise der richtigen Variante importieren
+        shell: bash
+        run: |
+          set -euo pipefail
+          python scripts/update_prices.py
+          python - <<'PY_PRICE'
+          import json
+          from pathlib import Path
+          p=json.loads(Path('data/prices.json').read_text('utf-8'))
+          v=p['prices']
+          assert p['total']==637 and len(v)>=470
+          assert all(x.get('source')=='Cardmarket (Direkt)' for x in v.values())
+          assert all(x.get('priceAsOf')==p['sourceAsOf'] and x.get('date')==p['sourceAsOf'] for x in v.values())
+          assert all(x.get('currency')=='EUR' and x.get('finish') in ('normal','foil') for x in v.values())
+          assert all(isinstance(x.get('idProduct'),int) and x['idProduct']>0 for x in v.values())
+          assert not any(k.startswith('burn-bright:') for k in v)
+          print('Cardmarket-only:',len(v),'/',p['total'],'as of',p['sourceAsOf'])
+          PY_PRICE
+      - name: Fehlende Cardmarket-Preise und alternative Felder analysieren
+        shell: bash
+        run: |
+          set -euo pipefail
+          cat > /tmp/cardmarket_gaps_202612.py <<'PY_GAPS'
+          #!/usr/bin/env python3
+          """Read-only Cardmarket alternative field audit; no prices modified."""
+          from collections import Counter
+          from datetime import datetime, timezone
+          from pathlib import Path
+          from urllib.request import Request, urlopen
+          import json
+          from decimal import Decimal, InvalidOperation
+          
+          D=Path('data')
+          prices=json.loads((D/'prices.json').read_text('utf-8'))
+          diag=json.loads((D/'cardmarket-diagnostics.json').read_text('utf-8'))
+          u='https://downloads.s3.cardmarket.com/productCatalog/priceGuide/price_guide_23.json'
+          req=Request(u,headers={'User-Agent':'NightCityCollection/2026-12 GapAudit'})
+          with urlopen(req,timeout=80) as r: report=json.load(r)
+          rows={str(p['idProduct']):p for p in report['priceGuides']}
+          summary=Counter();missing=[]
+          for d in diag.get('unresolved',[]):
+              p=rows.get(str(d.get('idProduct'))) or {}
+              def good(k):
+                  x=p.get(k)
+                  try: return float(x)>0
+                  except (ValueError,TypeError):return False
+              suffix='-foil' if 'holo' in str(d.get('finish','')).lower() or 'foil' in str(d.get('finish','')).lower() else ''
+              a7='avg7'+suffix;a30='avg30'+suffix;a='avg'+suffix
+              has_avg=good(a7) or good(a30) or good(a)
+              has_low=good('low'+suffix)
+              summary[d['reason']]+=1
+              if has_avg:summary['with_other_cardmarket_avg']+=1
+              if has_low:summary['with_listing_low']+=1
+              missing.append({
+                  'key':d['key'],'reason':d['reason'],'idProduct':d.get('idProduct'),
+                  'candidateIds':d.get('candidateProductIds') or [],
+                  'hasCardmarketAverageAlternative':has_avg,
+                  'hasCardmarketListingLow':has_low,
+                  # Diagnostic only; these non-trend values are NOT merged into prices.json.
+                  'avg7':p.get(a7),'avg30':p.get(a30),'avg':p.get(a),
+              })
+          res={'asOf':prices['sourceAsOf'],'checkedAt':datetime.now(timezone.utc).isoformat(timespec='seconds'),
+              'provider':'Cardmarket official export only',
+              'priceCount':len(prices['prices']),'catalogPrintings':prices['total'],
+              'unpricedCount':len(missing),'reasonCounts':dict(summary),
+              'unpriced':missing,
+              'note':'Asking/listing prices are NOT valuations and will not be substituted for trend. Alternatives listed only for audit.'}
+          (D/'cardmarket-price-gaps-dec2026.json').write_text(json.dumps(res,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+          print('Cardmarket official price gap audit:',dict(summary),'missing:',len(missing),'priced:',len(prices['prices']))
+          PY_GAPS
+          python /tmp/cardmarket_gaps_202612.py
+      - name: Nur Katalog und Cardmarket-Daten nach main schreiben
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add index.html scripts/update_prices.py scripts/fetch_artworks.py data/prices.json data/cardmarket-diagnostics.json data/catalog-december-2026-update.json data/cardmarket-price-gaps-dec2026.json
+          git diff --cached --check
+          if git diff --cached --quiet; then
+            echo 'Keine Aenderung erforderlich.'
+            exit 0
+          fi
+          git commit -m 'Expand Night City catalog and audit official Cardmarket prices [skip ci]'
+          for n in 1 2 3 4 5; do
+            if git push origin HEAD:main; then
+              echo 'Night City Katalog und Cardmarket-Preise veroeffentlicht.'
+              exit 0
+            fi
+            if [ "$n" -eq 5 ]; then exit 1; fi
+            git fetch origin main
+            if ! git rebase origin/main; then git rebase --abort || true; exit 1; fi
+          done
