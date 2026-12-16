@@ -114,6 +114,8 @@ jobs:
           set -euo pipefail
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          # CSV-Standard CRLF in Git-kompatible LF-Zeilenenden umwandeln.
+          sed -i 's/\r$//' data/cardmarket-full-audit-637.csv
           git add data/cardmarket-product-overrides.json data/prices.json data/cardmarket-diagnostics.json data/cardmarket-full-audit-637.json data/cardmarket-full-audit-637.md data/cardmarket-full-audit-637.csv
           git diff --cached --check
           if git diff --cached --quiet; then
