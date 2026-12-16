@@ -1,0 +1,638 @@
+﻿Kartenkey;Set;Nummer;Name;Finish;Status;Cardmarket-Feld;Preis EUR;Produkt-ID;Kandidaten (ID: Trend normal / foil)
+beta:β001;wnc-beta;β001;Adam Smasher: Ender of Legends;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;0.75;905088;905088: None / 0.75 | 905229: None / 150.99
+beta:β002;wnc-beta;β002;Dexter DeShawn: Off the Grid;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;0.45;905089;905089: None / 0.45 | 905230: None / 45.03
+beta:β003;wnc-beta;β003;Johnny Silverhand: Rocking Renegade;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;22.04;905090;905090: 26.5 / 22.04 | 905257: None / 1102.71
+beta:β004;wnc-beta;β004;Royce: Psycho on the Edge;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;0.3;905091;905091: None / 0.3 | 905231: None / 52.92
+beta:β005a;wnc-beta;β005a;V: Streetkid;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;0.29;905092;905092: None / 0.29 | 905093: 0.1 / 0.61 | 905232: None / 112.11
+beta:β005b;wnc-beta;β005b;V: Streetkid;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;0.61;905093;905092: None / 0.29 | 905093: 0.1 / 0.61 | 905232: None / 112.11
+beta:β006;wnc-beta;β006;6th Street Recruits;Normal;OFFICIAL_TREND_VALIDATED;trend;0.05;905094;905094: 0.05 / None
+beta:β007;wnc-beta;β007;Animals Wrecker;Normal;OFFICIAL_TREND_VALIDATED;trend;0.06;905095;905095: 0.06 / None
+beta:β008;wnc-beta;β008;Chrome Fang;Normal;OFFICIAL_TREND_VALIDATED;trend;0.05;905096;905096: 0.05 / None
+beta:β009;wnc-beta;β009;El Sombrerón: La Venganza Lenta;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;0.07;905097;905097: None / 0.07
+beta:β010;wnc-beta;β010;Japantown Jonin;Normal;OFFICIAL_TREND_VALIDATED;trend;0.04;905098;905098: 0.04 / None
+beta:β011;wnc-beta;β011;Johnny Silverhand: Never Stop Fighting;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;18.25;905099;905099: None / 18.25 | 905248: None / 59.69
+beta:β012;wnc-beta;β012;Kerry Eurodyne: The Last Rockerboy;Normal;OFFICIAL_TREND_VALIDATED;trend;0.05;905100;905100: 0.05 / None
+beta:β013;wnc-beta;β013;La Llorona: Ghost of the Past;Normal;OFFICIAL_TREND_VALIDATED;trend;0.07;905101;905101: 0.07 / None
+beta:β014;wnc-beta;β014;Meredith Stout: Stone Cold Corpo;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;0.4;905102;905102: None / 0.4
+beta:β015;wnc-beta;β015;Octant;Normal;OFFICIAL_TREND_VALIDATED;trend;0.04;905103;905103: 0.04 / None
+beta:β016;wnc-beta;β016;Royce: Don't Call Me Simon;Normal;OFFICIAL_TREND_VALIDATED;trend;0.12;905104;905104: 0.12 / None
+beta:β017;wnc-beta;β017;Ruthless Lowlife;Normal;OFFICIAL_TREND_VALIDATED;trend;0.05;905105;905105: 0.05 / None
+beta:β018;wnc-beta;β018;Screw: Lovelorn Fool;Normal;OFFICIAL_TREND_VALIDATED;trend;0.04;905106;905106: 0.04 / None
+beta:β019;wnc-beta;β019;Swordwise Huscle;Normal;OFFICIAL_TREND_VALIDATED;trend;0.03;905107;905107: 0.03 / None
+beta:β020;wnc-beta;β020;V: Roamer of the Badlands;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;1.59;905108;905108: None / 1.59
+beta:β021;wnc-beta;β021;Valentino Guerrera;Normal;OFFICIAL_TREND_VALIDATED;trend;0.11;905109;905109: 0.11 / None
+beta:β022;wnc-beta;β022;Yorinobu Arasaka: Steel Dragon;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;0.69;905110;905110: None / 0.69
+beta:β023;wnc-beta;β023;Arasaka Emergency Radioport;Normal;OFFICIAL_TREND_VALIDATED;trend;0.02;905111;905111: 0.02 / None
+beta:β024;wnc-beta;β024;Deadman Transmitter;Normal;OFFICIAL_TREND_VALIDATED;trend;0.04;905112;905112: 0.04 / None
+beta:β025;wnc-beta;β025;Mantis Blades;Normal;OFFICIAL_TREND_VALIDATED;trend;0.07;905113;905113: 0.07 / None
+beta:β026;wnc-beta;β026;Satori: Sword of Saburo;Normal;OFFICIAL_TREND_VALIDATED;trend;0.16;905114;905114: 0.16 / None
+beta:β027;wnc-beta;β027;All is Lost;Normal;OFFICIAL_TREND_VALIDATED;trend;0.07;905115;905115: 0.07 / None
+beta:β028;wnc-beta;β028;Appetite for Destruction;Normal;OFFICIAL_TREND_VALIDATED;trend;0.07;905116;905116: 0.07 / None
+beta:β029;wnc-beta;β029;Bonnie and Clyde;Normal;OFFICIAL_TREND_VALIDATED;trend;0.07;905117;905117: 0.07 / None
+beta:β030;wnc-beta;β030;Carnage at the Colosseum;Normal;OFFICIAL_TREND_VALIDATED;trend;0.09;905118;905118: 0.09 / None
+beta:β031;wnc-beta;β031;Detonate;Normal;OFFICIAL_TREND_VALIDATED;trend;0.07;905119;905119: 0.07 / None
+beta:β032;wnc-beta;β032;Gunpoint Diplomacy;Normal;OFFICIAL_TREND_VALIDATED;trend;0.11;905120;905120: 0.11 / None
+beta:β033;wnc-beta;β033;Industrial Assembly;Normal;OFFICIAL_TREND_VALIDATED;trend;0.09;905121;905121: 0.09 / None
+beta:β034;wnc-beta;β034;Over the Edge;Normal;OFFICIAL_TREND_VALIDATED;trend;0.04;905122;905122: 0.04 / None
+beta:β035;wnc-beta;β035;Shattered Memories;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;0.12;905123;905123: None / 0.12
+beta:β036;wnc-beta;β036;Dum Dum: Maelstrom Triggerman;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;0.18;905124;905124: None / 0.18 | 905233: None / 66.25
+beta:β037;wnc-beta;β037;Kerry Eurodyne: Axe, Attitude, Audience;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;0.34;905125;905125: None / 0.34 | 905234: None / 58.9
+beta:β038;wnc-beta;β038;Muamar Reyes: El Capitán;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;0.32;905126;905126: None / 0.32 | 905235: None / 61.96
+beta:β039;wnc-beta;β039;River Ward: Detective on the Hunt;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;0.51;905127;905127: None / 0.51 | 905236: None / 110.27
+beta:β040;wnc-beta;β040;Rogue Amendiares: Preem Solo;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;0.21;905128;905128: None / 0.21 | 905237: None / 61.1
+beta:β041;wnc-beta;β041;Adam Smasher: Metal Over Meat;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;2.59;905129;905129: None / 2.59 | 905249: None / 38.81
+beta:β042;wnc-beta;β042;Alt Cunningham: Mother of Daemons;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;0.08;905130;905130: None / 0.08 | 905250: None / 12.15
+beta:β043;wnc-beta;β043;Augmented Negotiators;Normal;OFFICIAL_TREND_VALIDATED;trend;0.04;905131;905131: 0.04 / None
+beta:β044;wnc-beta;β044;Caliber: Totentanz's Top Dog;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;0.21;905132;905132: None / 0.21
+beta:β045;wnc-beta;β045;Gilded Matón;Normal;OFFICIAL_TREND_VALIDATED;trend;0.05;905133;905133: 0.05 / None
+beta:β046;wnc-beta;β046;Hanako Arasaka: In a Gilded Cage;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;0.12;905134;905134: None / 0.12 | 905251: None / 20.91
+beta:β047;wnc-beta;β047;Heywood Ripperdoc;Normal;OFFICIAL_TREND_VALIDATED;trend;0.04;905135;905135: 0.04 / None
+beta:β048;wnc-beta;β048;Jackie Welles: Ride or Die Choom;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;5.2;905136;905136: None / 5.2
+beta:β049;wnc-beta;β049;Maelstrom Goons;Normal;OFFICIAL_TREND_VALIDATED;trend;0.06;905137;905137: 0.06 / None
+beta:β050;wnc-beta;β050;MaxTac Suppression Team;Normal;OFFICIAL_TREND_VALIDATED;trend;0.07;905138;905138: 0.07 / None
+beta:β051;wnc-beta;β051;Offduty Malfini;Normal;OFFICIAL_TREND_VALIDATED;trend;0.02;905139;905139: 0.02 / None
+beta:β052;wnc-beta;β052;Rockn' Rockerboy;Normal;OFFICIAL_TREND_VALIDATED;trend;0.06;905140;905140: 0.06 / None
+beta:β053;wnc-beta;β053;Secondhand Bombus;Normal;OFFICIAL_TREND_VALIDATED;trend;0.08;905141;905141: 0.08 / None
+beta:β054;wnc-beta;β054;Sketchy Ripper;Normal;OFFICIAL_TREND_VALIDATED;trend;0.06;905142;905142: 0.06 / None
+beta:β055;wnc-beta;β055;T-Bug: Amateur Philosopher;Normal;OFFICIAL_TREND_VALIDATED;trend;0.05;905143;905143: 0.05 / None
+beta:β056;wnc-beta;β056;Trauma Team Operatives;Normal;OFFICIAL_TREND_VALIDATED;trend;0.04;905144;905144: 0.04 / None
+beta:β057;wnc-beta;β057;Viktor Vektor: Drop Your Illusions;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;1.63;905145;905145: None / 1.63
+beta:β058;wnc-beta;β058;Viktor Vektor: You Might Feel a Little Pinch;Normal;OFFICIAL_TREND_VALIDATED;trend;0.08;905146;905146: 0.08 / None
+beta:β059;wnc-beta;β059;Adrenaline Converter;Normal;OFFICIAL_TREND_VALIDATED;trend;0.05;905147;905147: 0.05 / None
+beta:β060;wnc-beta;β060;Gorilla Arms;Normal;OFFICIAL_TREND_VALIDATED;trend;0.05;905148;905148: 0.05 / None
+beta:β061;wnc-beta;β061;Kiroshi Optics;Normal;OFFICIAL_TREND_VALIDATED;trend;0.03;905149;905149: 0.03 / None
+beta:β062;wnc-beta;β062;Mandibular Upgrade;Normal;OFFICIAL_TREND_VALIDATED;trend;0.03;905150;905150: 0.03 / None
+beta:β063;wnc-beta;β063;The Relic: Experimental Biochip;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;2.86;905151;905151: None / 2.86 | 905252: None / 16.78
+beta:β064;wnc-beta;β064;Zetatech Faceplate;Normal;OFFICIAL_TREND_VALIDATED;trend;0.09;905152;905152: 0.09 / None
+beta:β065;wnc-beta;β065;Afterparty at Lizzie's;Normal;OFFICIAL_TREND_VALIDATED;trend;0.04;905153;905153: 0.04 / None
+beta:β066;wnc-beta;β066;Bootleg Black Sapphire Show;Normal;OFFICIAL_TREND_VALIDATED;trend;0.02;905154;905154: 0.02 / None
+beta:β067;wnc-beta;β067;Cyberpsychosis;Normal;OFFICIAL_TREND_VALIDATED;trend;0.08;905155;905155: 0.08 / None
+beta:β068;wnc-beta;β068;Live with the Aftermath;Normal;OFFICIAL_TREND_VALIDATED;trend;0.05;905156;905156: 0.05 / None
+beta:β069;wnc-beta;β069;Safety Override;Normal;OFFICIAL_TREND_VALIDATED;trend;0.05;905157;905157: 0.05 / None
+beta:β070;wnc-beta;β070;The Heist;Normal;OFFICIAL_TREND_VALIDATED;trend;0.03;905158;905158: 0.03 / None
+beta:β071;wnc-beta;β071;Goro Takemura: Vengeful Bodyguard;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;0.19;905159;905159: None / 0.19 | 905238: None / 46.7
+beta:β072;wnc-beta;β072;Hanako Arasaka: Daughter of the Emperor;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;0.92;905160;905160: None / 0.92 | 905239: None / 170.27
+beta:β073;wnc-beta;β073;Jackie Welles: Mama's Favorite;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;0.41;905161;905161: None / 0.41 | 905240: None / 71.59
+beta:β074;wnc-beta;β074;Padre: Man of the Cross;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;0.31;905162;905162: None / 0.31 | 905241: None / 55.86
+beta:β075;wnc-beta;β075;Panam Palmer: Nomad Cavalry;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;0.5;905163;905163: None / 0.5 | 905242: None / 88.59
+beta:β076;wnc-beta;β076;Corpo Security;Normal;OFFICIAL_TREND_VALIDATED;trend;0.05;905164;905164: 0.05 / None
+beta:β077;wnc-beta;β077;Emergency Atlus;Normal;OFFICIAL_TREND_VALIDATED;trend;0.05;905165;905165: 0.05 / None
+beta:β078;wnc-beta;β078;Field Operator;Normal;OFFICIAL_TREND_VALIDATED;trend;0.05;905166;905166: 0.05 / None
+beta:β079;wnc-beta;β079;Maelstrom Zealots;Normal;OFFICIAL_TREND_VALIDATED;trend;0.09;905167;905167: 0.09 / None
+beta:β080;wnc-beta;β080;MaxTac AV;Normal;OFFICIAL_TREND_VALIDATED;trend;0.06;905168;905168: 0.06 / None
+beta:β081;wnc-beta;β081;MaxTac Heavy;Normal;OFFICIAL_TREND_VALIDATED;trend;0.09;905169;905169: 0.09 / None
+beta:β082;wnc-beta;β082;MaxTac Squadron;Normal;OFFICIAL_TREND_VALIDATED;trend;0.07;905170;905170: 0.07 / None
+beta:β083;wnc-beta;β083;Nadia: Fighting Through Grief;Normal;OFFICIAL_TREND_VALIDATED;trend;0.06;905171;905171: 0.06 / None
+beta:β084;wnc-beta;β084;Pacifica Netrunner;Normal;OFFICIAL_TREND_VALIDATED;trend;0.06;905172;905172: 0.06 / None
+beta:β085;wnc-beta;β085;Panam Palmer: Strength Through Family;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;10.47;905173;905173: None / 10.47 | 905259: None / 1016.56
+beta:β086;wnc-beta;β086;Pepe Najarro: Working Doubles;Normal;OFFICIAL_TREND_VALIDATED;trend;0.2;905174;905174: 0.2 / None
+beta:β087;wnc-beta;β087;Riding Nomad;Normal;OFFICIAL_TREND_VALIDATED;trend;0.07;905175;905175: 0.07 / None
+beta:β088;wnc-beta;β088;Sandayu Oda: Hanako's Guardian;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;0.1;905176;905176: None / 0.1 | 905253: None / 12.73
+beta:β089;wnc-beta;β089;Saul Bright: Stormrider;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;0.13;905177;905177: None / 0.13
+beta:β090;wnc-beta;β090;Tyger's Whisper;Normal;OFFICIAL_TREND_VALIDATED;trend;0.03;905178;905178: 0.03 / None
+beta:β091;wnc-beta;β091;Valentino Street Racer;Normal;OFFICIAL_TREND_VALIDATED;trend;0.04;905179;905179: 0.04 / None
+beta:β092;wnc-beta;β092;Wraith Marauders;Normal;OFFICIAL_TREND_VALIDATED;trend;0.07;905180;905180: 0.07 / None
+beta:β093;wnc-beta;β093;Overwatch: Panam's Gift;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;3.5;905181;905181: None / 3.5 | 905254: None / 18.1
+beta:β094;wnc-beta;β094;Riot Shield;Normal;OFFICIAL_TREND_VALIDATED;trend;0.19;905182;905182: 0.19 / None
+beta:β095;wnc-beta;β095;Sandevistan;Normal;OFFICIAL_TREND_VALIDATED;trend;0.08;905183;905183: 0.08 / None
+beta:β096;wnc-beta;β096;Zetatech Berserk;Normal;OFFICIAL_TREND_VALIDATED;trend;0.06;905184;905184: 0.06 / None
+beta:β097;wnc-beta;β097;Corporate Surveillance;Normal;OFFICIAL_TREND_VALIDATED;trend;0.04;905185;905185: 0.04 / None
+beta:β098;wnc-beta;β098;(Don't Fear) The Reaper;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;0.22;905186;905186: None / 0.22
+beta:β099;wnc-beta;β099;Fool on the Hill;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;0.13;905187;905187: None / 0.13
+beta:β100;wnc-beta;β100;Memory Relapse;Normal;OFFICIAL_TREND_VALIDATED;trend;0.26;905188;905188: 0.26 / None
+beta:β101;wnc-beta;β101;Peace Offering;Normal;OFFICIAL_TREND_VALIDATED;trend;0.08;905189;905189: 0.08 / None
+beta:β102;wnc-beta;β102;Synapse Burnout;Normal;OFFICIAL_TREND_VALIDATED;trend;0.18;905190;905190: 0.18 / None
+beta:β103;wnc-beta;β103;Take Control;Normal;OFFICIAL_TREND_VALIDATED;trend;0.12;905191;905191: 0.12 / None
+beta:β104;wnc-beta;β104;We Gotta Live Together;Normal;OFFICIAL_TREND_VALIDATED;trend;0.08;905192;905192: 0.08 / None
+beta:β105;wnc-beta;β105;Wild in the Streets;Normal;OFFICIAL_TREND_VALIDATED;trend;0.05;905193;905193: 0.05 / None
+beta:β106;wnc-beta;β106;Alt Cunningham: Soulkiller Architect;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;0.64;905194;905194: None / 0.64 | 905243: None / 170.58
+beta:β107;wnc-beta;β107;Evelyn Parker: Beautiful Enigma;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;0.41;905195;905195: None / 0.41 | 905244: None / 62.48
+beta:β108;wnc-beta;β108;Judy Álvarez: Braindance Maestro;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;0.92;905196;905196: None / 0.92 | 905245: None / 266.12
+beta:β109;wnc-beta;β109;Sasha Yakovleva: Won't Let You Down;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;18.12;905197;905197: None / 18.12 | 905258: None / 1129.68
+beta:β110;wnc-beta;β110;Wakako Okada: Peace and Harmony;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;0.26;905198;905198: None / 0.26 | 905246: None / 55.71
+beta:β111;wnc-beta;β111;Delamain: Rideshare AI;Normal;OFFICIAL_TREND_VALIDATED;trend;0.03;905199;905199: 0.03 / None
+beta:β112;wnc-beta;β112;Delamain Cab;Normal;OFFICIAL_TREND_VALIDATED;trend;0.03;905200;905200: 0.03 / None
+beta:β113;wnc-beta;β113;Evelyn Parker: Scheming Siren;Normal;OFFICIAL_TREND_VALIDATED;trend;0.04;905201;905201: 0.04 / None
+beta:β114;wnc-beta;β114;Hacked Corpo;Normal;OFFICIAL_TREND_VALIDATED;trend;0.03;905202;905202: 0.03 / None
+beta:β115;wnc-beta;β115;Jacked-In Voodoo Boy;Normal;OFFICIAL_TREND_VALIDATED;trend;0.05;905203;905203: 0.05 / None
+beta:β116;wnc-beta;β116;Judy Álvarez: Nothing to Doubt;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;8.74;905204;905204: None / 8.74 | 905260: None / 908.26
+beta:β117;wnc-beta;β117;Lizzy Wizzy: Delicate Weapon;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;0.09;905205;905205: None / 0.09
+beta:β118;wnc-beta;β118;Maman Brigitte: Spirit of Death;Normal;OFFICIAL_TREND_VALIDATED;trend;0.06;905206;905206: 0.06 / None
+beta:β119;wnc-beta;β119;Misty Olszewski: Mender of Broken Spirits;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;0.04;905207;905207: None / 0.04
+beta:β120;wnc-beta;β120;Modded Kusanagi;Normal;OFFICIAL_TREND_VALIDATED;trend;0.05;905208;905208: 0.05 / None
+beta:β121;wnc-beta;β121;Modded Muramasa;Normal;OFFICIAL_TREND_VALIDATED;trend;0.02;905209;905209: 0.02 / None
+beta:β122;wnc-beta;β122;Mox Inciters;Normal;OFFICIAL_TREND_VALIDATED;trend;0.07;905210;905210: 0.07 / None
+beta:β123;wnc-beta;β123;Placide: Voodoo Sentinel;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;0.19;905211;905211: None / 0.19
+beta:β124;wnc-beta;β124;Psycho Squad;Normal;OFFICIAL_TREND_VALIDATED;trend;0.04;905212;905212: 0.04 / None
+beta:β125;wnc-beta;β125;Rita Wheeler: No Stupid Questions;Normal;OFFICIAL_TREND_VALIDATED;trend;0.05;905213;905213: 0.05 / None
+beta:β126;wnc-beta;β126;Rogue Amendiares: Queen of the Afterlife;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;1.18;905214;905214: None / 1.18 | 905255: None / 11.97
+beta:β127;wnc-beta;β127;Westbrook Netrunner;Normal;OFFICIAL_TREND_VALIDATED;trend;0.04;905215;905215: 0.04 / None
+beta:β128;wnc-beta;β128;Dying Night: V's Pistol;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;0.08;905216;905216: None / 0.08
+beta:β129;wnc-beta;β129;NetWatch Netdriver;Normal;OFFICIAL_TREND_VALIDATED;trend;0.08;905217;905217: 0.08 / None
+beta:β130;wnc-beta;β130;Tetratronic Rippler;Normal;OFFICIAL_TREND_VALIDATED;trend;0.05;905218;905218: 0.05 / None
+beta:β131;wnc-beta;β131;Chrome Reverie;Normal;OFFICIAL_TREND_VALIDATED;trend;0.05;905219;905219: 0.05 / None
+beta:β132;wnc-beta;β132;Floor It;Normal;OFFICIAL_TREND_VALIDATED;trend;0.07;905220;905220: 0.07 / None
+beta:β133;wnc-beta;β133;Les Élémens;Normal;OFFICIAL_TREND_VALIDATED;trend;0.06;905221;905221: 0.06 / None
+beta:β134;wnc-beta;β134;Nocturne OP55 N1;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;0.27;905222;905222: None / 0.27
+beta:β135;wnc-beta;β135;Pyramid Song;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;0.31;905223;905223: None / 0.31
+beta:β136;wnc-beta;β136;Reboot Optics;Normal;OFFICIAL_TREND_VALIDATED;trend;0.03;905224;905224: 0.03 / None
+beta:β137;wnc-beta;β137;Three Mouths, One Desire;Normal;OFFICIAL_TREND_VALIDATED;trend;0.04;905225;905225: 0.04 / None
+beta:β138;wnc-beta;β138;Towerfall;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;10.13;905226;905226: 9.99 / 10.13 | 905256: None / 23.33
+beta:β139;wnc-beta;β139;Trust No One;Normal;OFFICIAL_TREND_VALIDATED;trend;0.06;905227;905227: 0.06 / None
+beta:β140;wnc-beta;β140;Unlikely Bond;Normal;OFFICIAL_TREND_VALIDATED;trend;0.05;905228;905228: 0.05 / None
+beta:β141;wnc-beta;β141;Adam Smasher: Ender of Legends;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;150.99;905229;905088: None / 0.75 | 905229: None / 150.99
+beta:β142;wnc-beta;β142;Dexter DeShawn: Off the Grid;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;45.03;905230;905089: None / 0.45 | 905230: None / 45.03
+beta:β143;wnc-beta;β143;Royce: Psycho on the Edge;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;52.92;905231;905091: None / 0.3 | 905231: None / 52.92
+beta:β144;wnc-beta;β144;V: Streetkid;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;112.11;905232;905092: None / 0.29 | 905093: 0.1 / 0.61 | 905232: None / 112.11
+beta:β145;wnc-beta;β145;Dum Dum: Maelstrom Triggerman;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;66.25;905233;905124: None / 0.18 | 905233: None / 66.25
+beta:β146;wnc-beta;β146;Kerry Eurodyne: Axe, Attitude, Audience;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;58.9;905234;905125: None / 0.34 | 905234: None / 58.9
+beta:β147;wnc-beta;β147;Muamar Reyes: El Capitán;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;61.96;905235;905126: None / 0.32 | 905235: None / 61.96
+beta:β148;wnc-beta;β148;River Ward: Detective on the Hunt;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;110.27;905236;905127: None / 0.51 | 905236: None / 110.27
+beta:β149;wnc-beta;β149;Rogue Amendiares: Preem Solo;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;61.1;905237;905128: None / 0.21 | 905237: None / 61.1
+beta:β150;wnc-beta;β150;Goro Takemura: Vengeful Bodyguard;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;46.7;905238;905159: None / 0.19 | 905238: None / 46.7
+beta:β151;wnc-beta;β151;Hanako Arasaka: Daughter of the Emperor;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;170.27;905239;905160: None / 0.92 | 905239: None / 170.27
+beta:β152;wnc-beta;β152;Jackie Welles: Mama's Favorite;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;71.59;905240;905161: None / 0.41 | 905240: None / 71.59
+beta:β153;wnc-beta;β153;Padre: Man of the Cross;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;55.86;905241;905162: None / 0.31 | 905241: None / 55.86
+beta:β154;wnc-beta;β154;Panam Palmer: Nomad Cavalry;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;88.59;905242;905163: None / 0.5 | 905242: None / 88.59
+beta:β155;wnc-beta;β155;Alt Cunningham: Soulkiller Architect;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;170.58;905243;905194: None / 0.64 | 905243: None / 170.58
+beta:β156;wnc-beta;β156;Evelyn Parker: Beautiful Enigma;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;62.48;905244;905195: None / 0.41 | 905244: None / 62.48
+beta:β157;wnc-beta;β157;Judy Álvarez: Braindance Maestro;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;266.12;905245;905196: None / 0.92 | 905245: None / 266.12
+beta:β158;wnc-beta;β158;Wakako Okada: Peace and Harmony;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;55.71;905246;905198: None / 0.26 | 905246: None / 55.71
+beta:β159;wnc-beta;β159;Johnny Silverhand: Never Stop Fighting;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;59.69;905248;905099: None / 18.25 | 905248: None / 59.69
+beta:β160;wnc-beta;β160;Adam Smasher: Metal Over Meat;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;38.81;905249;905129: None / 2.59 | 905249: None / 38.81
+beta:β161;wnc-beta;β161;Alt Cunningham: Mother of Daemons;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;12.15;905250;905130: None / 0.08 | 905250: None / 12.15
+beta:β162;wnc-beta;β162;Hanako Arasaka: In a Gilded Cage;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;20.91;905251;905134: None / 0.12 | 905251: None / 20.91
+beta:β163;wnc-beta;β163;The Relic: Experimental Biochip;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;16.78;905252;905151: None / 2.86 | 905252: None / 16.78
+beta:β164;wnc-beta;β164;Sandayu Oda: Hanako's Guardian;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;12.73;905253;905176: None / 0.1 | 905253: None / 12.73
+beta:β165;wnc-beta;β165;Overwatch: Panam's Gift;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;18.1;905254;905181: None / 3.5 | 905254: None / 18.1
+beta:β166;wnc-beta;β166;Rogue Amendiares: Queen of the Afterlife;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;11.97;905255;905214: None / 1.18 | 905255: None / 11.97
+beta:β167;wnc-beta;β167;Towerfall;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;23.33;905256;905226: 9.99 / 10.13 | 905256: None / 23.33
+beta:β168;wnc-beta;β168;Johnny Silverhand: Rocking Renegade;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;1102.71;905257;905090: 26.5 / 22.04 | 905257: None / 1102.71
+beta:β169;wnc-beta;β169;Sasha Yakovleva: Won't Let You Down;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;1129.68;905258;905197: None / 18.12 | 905258: None / 1129.68
+beta:β170;wnc-beta;β170;Panam Palmer: Strength Through Family;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;1016.56;905259;905173: None / 10.47 | 905259: None / 1016.56
+beta:β171;wnc-beta;β171;Judy Álvarez: Nothing to Doubt;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;908.26;905260;905204: None / 8.74 | 905260: None / 908.26
+retail:001;wnc-retail;001;Adam Smasher: Ender of Legends;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;0.97;920398;920398: None / 0.97 | 920648: None / 67.56
+retail:002;wnc-retail;002;Dexter DeShawn: Off the Grid;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;0.22;920419;920419: None / 0.22 | 920649: None / 26.06
+retail:003;wnc-retail;003;Johnny Silverhand: Rocking Renegade;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;16.22;920420;920420: None / 16.22 | 920675: None / 264.86
+retail:004;wnc-retail;004;Royce: Psycho on the Edge;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;0.16;920421;920421: None / 0.16 | 920650: None / 23.64
+retail:005a;wnc-retail;005a;V: Streetkid;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;0.23;920422;920422: None / 0.23 | 920423: None / 0.16 | 920651: None / 70.65
+retail:005b;wnc-retail;005b;V: Streetkid;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;0.16;920423;920422: None / 0.23 | 920423: None / 0.16 | 920651: None / 70.65
+retail:006;wnc-retail;006;6th Street Recruits;Normal;OFFICIAL_TREND_VALIDATED;trend;0.05;920424;920424: 0.05 / None
+retail:007;wnc-retail;007;Animals Wrecker;Normal;OFFICIAL_TREND_VALIDATED;trend;0.03;920426;920426: 0.03 / None
+retail:008;wnc-retail;008;Chrome Fang;Normal;OFFICIAL_TREND_VALIDATED;trend;0.04;920427;920427: 0.04 / None
+retail:009;wnc-retail;009;El Sombrerón: La Venganza Lenta;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;0.08;920429;920429: None / 0.08
+retail:010;wnc-retail;010;Japantown Jonin;Normal;OFFICIAL_TREND_VALIDATED;trend;0.04;920440;920440: 0.04 / None
+retail:011;wnc-retail;011;Johnny Silverhand: Never Stop Fighting;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;18.38;920442;920442: None / 18.38 | 920666: None / 28.23
+retail:012;wnc-retail;012;Kerry Eurodyne: The Last Rockerboy;Normal;OFFICIAL_TREND_VALIDATED;trend;0.06;920448;920448: 0.06 / None
+retail:013;wnc-retail;013;La Llorona: Ghost of the Past;Normal;OFFICIAL_TREND_VALIDATED;trend;0.05;920449;920449: 0.05 / None
+retail:014;wnc-retail;014;Meredith Stout: Stone Cold Corpo;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;0.19;920452;920452: None / 0.19
+retail:015;wnc-retail;015;Octant;Normal;OFFICIAL_TREND_VALIDATED;trend;0.04;920453;920453: 0.04 / None
+retail:016;wnc-retail;016;Royce: Don't Call Me Simon;Normal;OFFICIAL_TREND_VALIDATED;trend;0.07;920454;920454: 0.07 / None
+retail:017;wnc-retail;017;Ruthless Lowlife;Normal;OFFICIAL_TREND_VALIDATED;trend;0.05;920455;920455: 0.05 / None
+retail:018;wnc-retail;018;Screw: Lovelorn Fool;Normal;OFFICIAL_TREND_VALIDATED;trend;0.05;920456;920456: 0.05 / None
+retail:019;wnc-retail;019;Swordwise Huscle;Normal;OFFICIAL_TREND_VALIDATED;trend;0.04;920457;920457: 0.04 / None
+retail:020;wnc-retail;020;V: Roamer of the Badlands;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;1.28;920458;920458: None / 1.28
+retail:021;wnc-retail;021;Valentino Guerrera;Normal;OFFICIAL_TREND_VALIDATED;trend;0.05;920459;920459: 0.05 / None
+retail:022;wnc-retail;022;Yorinobu Arasaka: Steel Dragon;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;0.39;920460;920460: None / 0.39
+retail:023;wnc-retail;023;Arasaka Emergency Radioport;Normal;OFFICIAL_TREND_VALIDATED;trend;0.05;920461;920461: 0.05 / None
+retail:024;wnc-retail;024;Deadman Transmitter;Normal;OFFICIAL_TREND_VALIDATED;trend;0.05;920462;920462: 0.05 / None
+retail:025;wnc-retail;025;Mantis Blades;Normal;OFFICIAL_TREND_VALIDATED;trend;0.05;920463;920463: 0.05 / None
+retail:026;wnc-retail;026;Satori: Sword of Saburo;Normal;OFFICIAL_TREND_VALIDATED;trend;0.06;920464;920464: 0.06 / None
+retail:027;wnc-retail;027;All is Lost;Normal;OFFICIAL_TREND_VALIDATED;trend;0.03;920465;920465: 0.03 / None
+retail:028;wnc-retail;028;Appetite for Destruction;Normal;OFFICIAL_TREND_VALIDATED;trend;0.05;920466;920466: 0.05 / None
+retail:029;wnc-retail;029;Bonnie and Clyde;Normal;OFFICIAL_TREND_VALIDATED;trend;0.05;920467;920467: 0.05 / None
+retail:030;wnc-retail;030;Carnage at the Colosseum;Normal;OFFICIAL_TREND_VALIDATED;trend;0.03;920468;920468: 0.03 / None
+retail:031;wnc-retail;031;Detonate;Normal;OFFICIAL_TREND_VALIDATED;trend;0.06;920469;920469: 0.06 / None
+retail:032;wnc-retail;032;Gunpoint Diplomacy;Normal;OFFICIAL_TREND_VALIDATED;trend;0.04;920470;920470: 0.04 / None
+retail:033;wnc-retail;033;Industrial Assembly;Normal;OFFICIAL_TREND_VALIDATED;trend;0.04;920471;920471: 0.04 / None
+retail:034;wnc-retail;034;Over the Edge;Normal;OFFICIAL_TREND_VALIDATED;trend;0.03;920472;920472: 0.03 / None
+retail:035;wnc-retail;035;Shattered Memories;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;0.07;920473;920473: None / 0.07
+retail:036;wnc-retail;036;Dum Dum: Maelstrom Triggerman;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;0.23;920474;920474: None / 0.23 | 920652: None / 27.8
+retail:037;wnc-retail;037;Kerry Eurodyne: Axe, Attitude, Audience;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;0.18;920475;920475: None / 0.18 | 920653: None / 21.09
+retail:038;wnc-retail;038;Muamar Reyes: El Capitán;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;0.24;920476;920476: None / 0.24 | 920654: None / 26.95
+retail:039;wnc-retail;039;River Ward: Detective on the Hunt;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;0.53;920477;920477: None / 0.53 | 920655: None / 43.78
+retail:040;wnc-retail;040;Rogue Amendiares: Preem Solo;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;0.23;920478;920478: None / 0.23 | 920656: None / 39.53
+retail:041;wnc-retail;041;Adam Smasher: Metal Over Meat;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;2.02;920479;920479: None / 2.02 | 920667: None / 12.77
+retail:042;wnc-retail;042;Alt Cunningham: Mother of Daemons;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;0.06;920480;920480: None / 0.06 | 920668: None / 11.34
+retail:043;wnc-retail;043;Augmented Negotiators;Normal;OFFICIAL_TREND_VALIDATED;trend;0.05;920481;920481: 0.05 / None
+retail:044;wnc-retail;044;Caliber: Totentanz's Top Dog;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;0.12;920482;920482: None / 0.12
+retail:045;wnc-retail;045;Gilded Matón;Normal;OFFICIAL_TREND_VALIDATED;trend;0.06;920483;920483: 0.06 / None
+retail:046;wnc-retail;046;Hanako Arasaka: In a Gilded Cage;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;0.07;920484;920484: None / 0.07 | 920669: None / 14.94
+retail:047;wnc-retail;047;Heywood Ripperdoc;Normal;OFFICIAL_TREND_VALIDATED;trend;0.1;920485;920485: 0.1 / None
+retail:048;wnc-retail;048;Jackie Welles: Ride or Die Choom;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;3.94;920486;920486: None / 3.94
+retail:049;wnc-retail;049;Maelstrom Goons;Normal;OFFICIAL_TREND_VALIDATED;trend;0.05;920487;920487: 0.05 / None
+retail:050;wnc-retail;050;MaxTac Suppression Team;Normal;OFFICIAL_TREND_VALIDATED;trend;0.04;920488;920488: 0.04 / None
+retail:051;wnc-retail;051;Offduty Malfini;Normal;OFFICIAL_TREND_VALIDATED;trend;0.05;920489;920489: 0.05 / None
+retail:052;wnc-retail;052;Rockn' Rockerboy;Normal;OFFICIAL_TREND_VALIDATED;trend;0.05;920490;920490: 0.05 / None
+retail:053;wnc-retail;053;Secondhand Bombus;Normal;OFFICIAL_TREND_VALIDATED;trend;0.05;920491;920491: 0.05 / None
+retail:054;wnc-retail;054;Sketchy Ripper;Normal;OFFICIAL_TREND_VALIDATED;trend;0.05;920492;920492: 0.05 / None
+retail:055;wnc-retail;055;T-Bug: Amateur Philosopher;Normal;OFFICIAL_TREND_VALIDATED;trend;0.06;920493;920493: 0.06 / None
+retail:056;wnc-retail;056;Trauma Team Operatives;Normal;OFFICIAL_TREND_VALIDATED;trend;0.04;920494;920494: 0.04 / None
+retail:057;wnc-retail;057;Viktor Vektor: Drop Your Illusions;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;1.33;920495;920495: None / 1.33
+retail:058;wnc-retail;058;Viktor Vektor: You Might Feel a Little Pinch;Normal;OFFICIAL_TREND_VALIDATED;trend;0.06;920496;920496: 0.06 / None
+retail:059;wnc-retail;059;Adrenaline Converter;Normal;OFFICIAL_TREND_VALIDATED;trend;0.05;920497;920497: 0.05 / None
+retail:060;wnc-retail;060;Gorilla Arms;Normal;OFFICIAL_TREND_VALIDATED;trend;0.04;920498;920498: 0.04 / None
+retail:061;wnc-retail;061;Kiroshi Optics;Normal;OFFICIAL_TREND_VALIDATED;trend;0.03;920499;920499: 0.03 / None
+retail:062;wnc-retail;062;Mandibular Upgrade;Normal;OFFICIAL_TREND_VALIDATED;trend;0.04;920500;920500: 0.04 / None
+retail:063;wnc-retail;063;The Relic: Experimental Biochip;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;2.6;920501;920501: None / 2.6 | 920670: None / 14.64
+retail:064;wnc-retail;064;Zetatech Faceplate;Normal;OFFICIAL_TREND_VALIDATED;trend;0.07;920502;920502: 0.07 / None
+retail:065;wnc-retail;065;Afterparty at Lizzie's;Normal;OFFICIAL_TREND_VALIDATED;trend;0.04;920503;920503: 0.04 / None
+retail:066;wnc-retail;066;Bootleg Black Sapphire Show;Normal;OFFICIAL_TREND_VALIDATED;trend;0.06;920504;920504: 0.06 / None
+retail:067;wnc-retail;067;Cyberpsychosis;Normal;OFFICIAL_TREND_VALIDATED;trend;0.05;920505;920505: 0.05 / None
+retail:068;wnc-retail;068;Live with the Aftermath;Normal;OFFICIAL_TREND_VALIDATED;trend;0.04;920506;920506: 0.04 / None
+retail:069;wnc-retail;069;Safety Override;Normal;OFFICIAL_TREND_VALIDATED;trend;0.05;920507;920507: 0.05 / None
+retail:070;wnc-retail;070;The Heist;Normal;OFFICIAL_TREND_VALIDATED;trend;0.07;920508;920508: 0.07 / None
+retail:071;wnc-retail;071;Goro Takemura: Vengeful Bodyguard;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;0.15;920509;920509: None / 0.15 | 920657: None / 22.75
+retail:072;wnc-retail;072;Hanako Arasaka: Daughter of the Emperor;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;0.46;920510;920510: None / 0.46 | 920658: None / 59.31
+retail:073;wnc-retail;073;Jackie Welles: Mama's Favorite;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;0.24;920571;920571: None / 0.24 | 920659: None / 31.04
+retail:074;wnc-retail;074;Padre: Man of the Cross;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;0.21;920573;920573: None / 0.21 | 920660: None / 37.87
+retail:075;wnc-retail;075;Panam Palmer: Nomad Cavalry;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;0.37;920575;920575: None / 0.37 | 920661: None / 47.87
+retail:076;wnc-retail;076;Corpo Security;Normal;OFFICIAL_TREND_VALIDATED;trend;0.05;920577;920577: 0.05 / None
+retail:077;wnc-retail;077;Emergency Atlus;Normal;OFFICIAL_TREND_VALIDATED;trend;0.05;920578;920578: 0.05 / None
+retail:078;wnc-retail;078;Field Operator;Normal;OFFICIAL_TREND_VALIDATED;trend;0.05;920579;920579: 0.05 / None
+retail:079;wnc-retail;079;Maelstrom Zealots;Normal;OFFICIAL_TREND_VALIDATED;trend;0.06;920580;920580: 0.06 / None
+retail:080;wnc-retail;080;MaxTac AV;Normal;OFFICIAL_TREND_VALIDATED;trend;0.04;920581;920581: 0.04 / None
+retail:081;wnc-retail;081;MaxTac Heavy;Normal;OFFICIAL_TREND_VALIDATED;trend;0.06;920582;920582: 0.06 / None
+retail:082;wnc-retail;082;MaxTac Squadron;Normal;OFFICIAL_TREND_VALIDATED;trend;0.03;920583;920583: 0.03 / None
+retail:083;wnc-retail;083;Nadia: Fighting Through Grief;Normal;OFFICIAL_TREND_VALIDATED;trend;0.05;920584;920584: 0.05 / None
+retail:084;wnc-retail;084;Pacifica Netrunner;Normal;OFFICIAL_TREND_VALIDATED;trend;0.06;920591;920591: 0.06 / None
+retail:085;wnc-retail;085;Panam Palmer: Strength Through Family;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;8.81;920592;920592: None / 8.81 | 920677: None / 100.22
+retail:086;wnc-retail;086;Pepe Najarro: Working Doubles;Normal;OFFICIAL_TREND_VALIDATED;trend;0.14;920593;920593: 0.14 / None
+retail:087;wnc-retail;087;Riding Nomad;Normal;OFFICIAL_TREND_VALIDATED;trend;0.04;920594;920594: 0.04 / None
+retail:088;wnc-retail;088;Sandayu Oda: Hanako's Guardian;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;0.11;920595;920595: None / 0.11 | 920671: None / 8.34
+retail:089;wnc-retail;089;Saul Bright: Stormrider;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;0.07;920596;920596: None / 0.07
+retail:090;wnc-retail;090;Tyger's Whisper;Normal;OFFICIAL_TREND_VALIDATED;trend;0.08;920597;920597: 0.08 / None
+retail:091;wnc-retail;091;Valentino Street Racer;Normal;OFFICIAL_TREND_VALIDATED;trend;0.04;920598;920598: 0.04 / None
+retail:092;wnc-retail;092;Wraith Marauders;Normal;OFFICIAL_TREND_VALIDATED;trend;0.06;920599;920599: 0.06 / None
+retail:093;wnc-retail;093;Overwatch: Panam's Gift;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;4.5;920600;920600: None / 4.5 | 920672: None / 12.61
+retail:094;wnc-retail;094;Riot Shield;Normal;OFFICIAL_TREND_VALIDATED;trend;0.09;920601;920601: 0.09 / None
+retail:095;wnc-retail;095;Sandevistan;Normal;OFFICIAL_TREND_VALIDATED;trend;0.06;920602;920602: 0.06 / None
+retail:096;wnc-retail;096;Zetatech Berserk;Normal;OFFICIAL_TREND_VALIDATED;trend;0.04;920603;920603: 0.04 / None
+retail:097;wnc-retail;097;Corporate Surveillance;Normal;OFFICIAL_TREND_VALIDATED;trend;0.06;920604;920604: 0.06 / None
+retail:098;wnc-retail;098;(Don't Fear) The Reaper;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;0.13;920605;920605: None / 0.13
+retail:099;wnc-retail;099;Fool on the Hill;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;0.1;920606;920606: None / 0.1
+retail:100;wnc-retail;100;Memory Relapse;Normal;OFFICIAL_TREND_VALIDATED;trend;0.08;920607;920607: 0.08 / None
+retail:101;wnc-retail;101;Peace Offering;Normal;OFFICIAL_TREND_VALIDATED;trend;0.06;920608;920608: 0.06 / None
+retail:102;wnc-retail;102;Synapse Burnout;Normal;OFFICIAL_TREND_VALIDATED;trend;0.07;920609;920609: 0.07 / None
+retail:103;wnc-retail;103;Take Control;Normal;OFFICIAL_TREND_VALIDATED;trend;0.06;920610;920610: 0.06 / None
+retail:104;wnc-retail;104;We Gotta Live Together;Normal;OFFICIAL_TREND_VALIDATED;trend;0.06;920611;920611: 0.06 / None
+retail:105;wnc-retail;105;Wild in the Streets;Normal;OFFICIAL_TREND_VALIDATED;trend;0.04;920612;920612: 0.04 / None
+retail:106;wnc-retail;106;Alt Cunningham: Soulkiller Architect;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;0.3;920613;920613: None / 0.3 | 920662: None / 79.0
+retail:107;wnc-retail;107;Evelyn Parker: Beautiful Enigma;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;0.15;920614;920614: None / 0.15 | 920663: None / 42.27
+retail:108;wnc-retail;108;Judy Álvarez: Braindance Maestro;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;0.41;920615;920615: None / 0.41 | 920664: None / 62.59
+retail:109;wnc-retail;109;Sasha Yakovleva: Won't Let You Down;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;12.83;920616;920616: None / 12.83 | 920676: None / 221.88
+retail:110;wnc-retail;110;Wakako Okada: Peace and Harmony;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;0.17;920617;920617: None / 0.17 | 920665: None / 22.99
+retail:111;wnc-retail;111;Delamain: Rideshare AI;Normal;OFFICIAL_TREND_VALIDATED;trend;0.05;920618;920618: 0.05 / None
+retail:112;wnc-retail;112;Delamain Cab;Normal;OFFICIAL_TREND_VALIDATED;trend;0.03;920619;920619: 0.03 / None
+retail:113;wnc-retail;113;Evelyn Parker: Scheming Siren;Normal;OFFICIAL_TREND_VALIDATED;trend;0.05;920620;920620: 0.05 / None
+retail:114;wnc-retail;114;Hacked Corpo;Normal;OFFICIAL_TREND_VALIDATED;trend;0.04;920621;920621: 0.04 / None
+retail:115;wnc-retail;115;Jacked-In Voodoo Boy;Normal;OFFICIAL_TREND_VALIDATED;trend;0.04;920622;920622: 0.04 / None
+retail:116;wnc-retail;116;Judy Álvarez: Nothing to Doubt;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;6.24;920623;920623: None / 6.24 | 920678: None / 163.85
+retail:117;wnc-retail;117;Lizzy Wizzy: Delicate Weapon;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;0.14;920624;920624: None / 0.14
+retail:118;wnc-retail;118;Maman Brigitte: Spirit of Death;Normal;OFFICIAL_TREND_VALIDATED;trend;0.04;920625;920625: 0.04 / None
+retail:119;wnc-retail;119;Misty Olszewski: Mender of Broken Spirits;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;0.05;920626;920626: None / 0.05
+retail:120;wnc-retail;120;Modded Kusanagi;Normal;OFFICIAL_TREND_VALIDATED;trend;0.03;920627;920627: 0.03 / None
+retail:121;wnc-retail;121;Modded Muramasa;Normal;OFFICIAL_TREND_VALIDATED;trend;0.04;920628;920628: 0.04 / None
+retail:122;wnc-retail;122;Mox Inciters;Normal;OFFICIAL_TREND_VALIDATED;trend;0.04;920629;920629: 0.04 / None
+retail:123;wnc-retail;123;Placide: Voodoo Sentinel;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;0.14;920630;920630: None / 0.14
+retail:124;wnc-retail;124;Psycho Squad;Normal;OFFICIAL_TREND_VALIDATED;trend;0.03;920631;920631: 0.03 / None
+retail:125;wnc-retail;125;Rita Wheeler: No Stupid Questions;Normal;OFFICIAL_TREND_VALIDATED;trend;0.05;920632;920632: 0.05 / None
+retail:126;wnc-retail;126;Rogue Amendiares: Queen of the Afterlife;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;1.19;920633;920633: None / 1.19 | 920673: None / 8.78
+retail:127;wnc-retail;127;Westbrook Netrunner;Normal;OFFICIAL_TREND_VALIDATED;trend;0.03;920634;920634: 0.03 / None
+retail:128;wnc-retail;128;Dying Night: V's Pistol;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;0.08;920635;920635: None / 0.08
+retail:129;wnc-retail;129;NetWatch Netdriver;Normal;OFFICIAL_TREND_VALIDATED;trend;0.07;920636;920636: 0.07 / None
+retail:130;wnc-retail;130;Tetratronic Rippler;Normal;OFFICIAL_TREND_VALIDATED;trend;0.03;920637;920637: 0.03 / None
+retail:131;wnc-retail;131;Chrome Reverie;Normal;OFFICIAL_TREND_VALIDATED;trend;0.05;920638;920638: 0.05 / None
+retail:132;wnc-retail;132;Floor It;Normal;OFFICIAL_TREND_VALIDATED;trend;0.07;920639;920639: 0.07 / None
+retail:133;wnc-retail;133;Les Élémens;Normal;OFFICIAL_TREND_VALIDATED;trend;0.05;920640;920640: 0.05 / None
+retail:134;wnc-retail;134;Nocturne OP55 N1;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;0.16;920641;920641: None / 0.16
+retail:135;wnc-retail;135;Pyramid Song;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;0.15;920642;920642: None / 0.15
+retail:136;wnc-retail;136;Reboot Optics;Normal;OFFICIAL_TREND_VALIDATED;trend;0.04;920643;920643: 0.04 / None
+retail:137;wnc-retail;137;Three Mouths, One Desire;Normal;OFFICIAL_TREND_VALIDATED;trend;0.04;920644;920644: 0.04 / None
+retail:138;wnc-retail;138;Towerfall;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;10.82;920645;920645: None / 10.82 | 920674: None / 19.2
+retail:139;wnc-retail;139;Trust No One;Normal;OFFICIAL_TREND_VALIDATED;trend;0.05;920646;920646: 0.05 / None
+retail:140;wnc-retail;140;Unlikely Bond;Normal;OFFICIAL_TREND_VALIDATED;trend;0.05;920647;920647: 0.05 / None
+retail:141;wnc-retail;141;Adam Smasher: Ender of Legends;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;67.56;920648;920398: None / 0.97 | 920648: None / 67.56
+retail:142;wnc-retail;142;Dexter DeShawn: Off the Grid;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;26.06;920649;920419: None / 0.22 | 920649: None / 26.06
+retail:143;wnc-retail;143;Royce: Psycho on the Edge;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;23.64;920650;920421: None / 0.16 | 920650: None / 23.64
+retail:144;wnc-retail;144;V: Streetkid;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;70.65;920651;920422: None / 0.23 | 920423: None / 0.16 | 920651: None / 70.65
+retail:145;wnc-retail;145;Dum Dum: Maelstrom Triggerman;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;27.8;920652;920474: None / 0.23 | 920652: None / 27.8
+retail:146;wnc-retail;146;Kerry Eurodyne: Axe, Attitude, Audience;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;21.09;920653;920475: None / 0.18 | 920653: None / 21.09
+retail:147;wnc-retail;147;Muamar Reyes: El Capitán;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;26.95;920654;920476: None / 0.24 | 920654: None / 26.95
+retail:148;wnc-retail;148;River Ward: Detective on the Hunt;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;43.78;920655;920477: None / 0.53 | 920655: None / 43.78
+retail:149;wnc-retail;149;Rogue Amendiares: Preem Solo;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;39.53;920656;920478: None / 0.23 | 920656: None / 39.53
+retail:150;wnc-retail;150;Goro Takemura: Vengeful Bodyguard;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;22.75;920657;920509: None / 0.15 | 920657: None / 22.75
+retail:151;wnc-retail;151;Hanako Arasaka: Daughter of the Emperor;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;59.31;920658;920510: None / 0.46 | 920658: None / 59.31
+retail:152;wnc-retail;152;Jackie Welles: Mama's Favorite;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;31.04;920659;920571: None / 0.24 | 920659: None / 31.04
+retail:153;wnc-retail;153;Padre: Man of the Cross;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;37.87;920660;920573: None / 0.21 | 920660: None / 37.87
+retail:154;wnc-retail;154;Panam Palmer: Nomad Cavalry;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;47.87;920661;920575: None / 0.37 | 920661: None / 47.87
+retail:155;wnc-retail;155;Alt Cunningham: Soulkiller Architect;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;79.0;920662;920613: None / 0.3 | 920662: None / 79.0
+retail:156;wnc-retail;156;Evelyn Parker: Beautiful Enigma;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;42.27;920663;920614: None / 0.15 | 920663: None / 42.27
+retail:157;wnc-retail;157;Judy Álvarez: Braindance Maestro;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;62.59;920664;920615: None / 0.41 | 920664: None / 62.59
+retail:158;wnc-retail;158;Wakako Okada: Peace and Harmony;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;22.99;920665;920617: None / 0.17 | 920665: None / 22.99
+retail:159;wnc-retail;159;Johnny Silverhand: Never Stop Fighting;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;28.23;920666;920442: None / 18.38 | 920666: None / 28.23
+retail:160;wnc-retail;160;Adam Smasher: Metal Over Meat;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;12.77;920667;920479: None / 2.02 | 920667: None / 12.77
+retail:161;wnc-retail;161;Alt Cunningham: Mother of Daemons;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;11.34;920668;920480: None / 0.06 | 920668: None / 11.34
+retail:162;wnc-retail;162;Hanako Arasaka: In a Gilded Cage;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;14.94;920669;920484: None / 0.07 | 920669: None / 14.94
+retail:163;wnc-retail;163;The Relic: Experimental Biochip;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;14.64;920670;920501: None / 2.6 | 920670: None / 14.64
+retail:164;wnc-retail;164;Sandayu Oda: Hanako's Guardian;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;8.34;920671;920595: None / 0.11 | 920671: None / 8.34
+retail:165;wnc-retail;165;Overwatch: Panam's Gift;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;12.61;920672;920600: None / 4.5 | 920672: None / 12.61
+retail:166;wnc-retail;166;Rogue Amendiares: Queen of the Afterlife;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;8.78;920673;920633: None / 1.19 | 920673: None / 8.78
+retail:167;wnc-retail;167;Towerfall;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;19.2;920674;920645: None / 10.82 | 920674: None / 19.2
+retail:168;wnc-retail;168;Johnny Silverhand: Rocking Renegade;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;264.86;920675;920420: None / 16.22 | 920675: None / 264.86
+retail:169;wnc-retail;169;Sasha Yakovleva: Won't Let You Down;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;221.88;920676;920616: None / 12.83 | 920676: None / 221.88
+retail:170;wnc-retail;170;Panam Palmer: Strength Through Family;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;100.22;920677;920592: None / 8.81 | 920677: None / 100.22
+retail:171;wnc-retail;171;Judy Álvarez: Nothing to Doubt;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;163.85;920678;920623: None / 6.24 | 920678: None / 163.85
+heist-beta:β001;heist-beta;β001;Viktor Vektor: Sit Down and Relax;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;4.09;905068;905068: None / 4.09
+heist-beta:β002;heist-beta;β002;Dexter DeShawn: One Last Chance;Normal;OFFICIAL_TREND_VALIDATED;trend;12.09;905069;905069: 12.09 / None
+heist-beta:β003;heist-beta;β003;Heywood Ripperdoc;Normal;OFFICIAL_TREND_VALIDATED;trend;0.02;905070;905070: 0.02 / None
+heist-beta:β004;heist-beta;β004;Offduty Malfini;Normal;OFFICIAL_TREND_VALIDATED;trend;0.02;905071;905071: 0.02 / None
+heist-beta:β005;heist-beta;β005;Secondhand Bombus;Normal;OFFICIAL_TREND_VALIDATED;trend;0.16;905072;905072: 0.16 / None
+heist-beta:β006;heist-beta;β006;T-Bug: Amateur Philosopher;Normal;OFFICIAL_TREND_VALIDATED;trend;0.02;905073;905073: 0.02 / None
+heist-beta:β007;heist-beta;β007;Kiroshi Optics;Normal;OFFICIAL_TREND_VALIDATED;trend;0.02;905074;905074: 0.02 / None
+heist-beta:β008;heist-beta;β008;Mandibular Upgrade;Normal;OFFICIAL_TREND_VALIDATED;trend;0.05;905075;905075: 0.05 / None
+heist-beta:β009;heist-beta;β009;Zetatech Faceplate;Normal;OFFICIAL_TREND_VALIDATED;trend;0.06;905076;905076: 0.06 / None
+heist-beta:β010;heist-beta;β010;Afterparty at Lizzie’s;Normal;OFFICIAL_TREND_VALIDATED;trend;0.04;905077;905077: 0.04 / None
+heist-beta:β011;heist-beta;β011;Jackie Welles: Pour One Out For Me;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;9.16;905078;905078: None / 9.16
+heist-beta:β012;heist-beta;β012;V: Corporate Exile;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;2.83;905079;905079: None / 2.83
+heist-beta:β013;heist-beta;β013;Delamain Cab;Normal;OFFICIAL_TREND_VALIDATED;trend;0.02;905080;905080: 0.02 / None
+heist-beta:β014;heist-beta;β014;Evelyn Parker: Scheming Siren;Normal;OFFICIAL_TREND_VALIDATED;trend;0.07;905081;905081: 0.07 / None
+heist-beta:β015;heist-beta;β015;MT0D12 Flathead;Normal;OFFICIAL_TREND_VALIDATED;trend;7.28;905082;905082: 7.28 / None
+heist-beta:β016;heist-beta;β016;Psycho Squad;Normal;OFFICIAL_TREND_VALIDATED;trend;0.02;905083;905083: 0.02 / None
+heist-beta:β017;heist-beta;β017;Dying Night: V’s Pistol;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;0.02;905084;905084: None / 0.02
+heist-beta:β018;heist-beta;β018;Tetratronic Rippler;Normal;NO_PRODUCT_NAME_MATCH;trend;;;
+heist-beta:β019;heist-beta;β019;Floor It;Normal;OFFICIAL_TREND_VALIDATED;trend;0.03;905086;905086: 0.03 / None
+heist-beta:β020;heist-beta;β020;Reboot Optics;Normal;OFFICIAL_TREND_VALIDATED;trend;0.02;905087;905087: 0.02 / None
+heist-retail:001;heist-retail;001;Viktor Vektor: Sit Down and Relax;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;3.34;920399;920399: None / 3.34
+heist-retail:002;heist-retail;002;Dexter DeShawn: One Last Chance;Normal;OFFICIAL_TREND_VALIDATED;trend;11.6;920400;920400: 11.6 / None
+heist-retail:003;heist-retail;003;Heywood Ripperdoc;Normal;OFFICIAL_TREND_VALIDATED;trend;0.2;920401;920401: 0.2 / None
+heist-retail:004;heist-retail;004;Offduty Malfini;Normal;OFFICIAL_TREND_VALIDATED;trend;0.2;920402;920402: 0.2 / None
+heist-retail:005;heist-retail;005;Secondhand Bombus;Normal;OFFICIAL_TREND_VALIDATED;trend;0.02;920403;920403: 0.02 / None
+heist-retail:006;heist-retail;006;T-Bug: Amateur Philosopher;Normal;OFFICIAL_TREND_VALIDATED;trend;0.2;920404;920404: 0.2 / None
+heist-retail:007;heist-retail;007;Kiroshi Optics;Normal;OFFICIAL_TREND_VALIDATED;trend;0.03;920405;920405: 0.03 / None
+heist-retail:008;heist-retail;008;Mandibular Upgrade;Normal;OFFICIAL_TREND_VALIDATED;trend;0.02;920406;920406: 0.02 / None
+heist-retail:009;heist-retail;009;Zetatech Faceplate;Normal;OFFICIAL_TREND_VALIDATED;trend;0.02;920407;920407: 0.02 / None
+heist-retail:010;heist-retail;010;Afterparty at Lizzie’s;Normal;OFFICIAL_TREND_VALIDATED;trend;0.2;920408;920408: 0.2 / None
+heist-retail:011;heist-retail;011;Jackie Welles: Pour One Out For Me;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;8.55;920409;920409: None / 8.55
+heist-retail:012;heist-retail;012;V: Corporate Exile;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;7.07;920410;920410: None / 7.07
+heist-retail:013;heist-retail;013;Delamain Cab;Normal;OFFICIAL_TREND_VALIDATED;trend;0.2;920411;920411: 0.2 / None
+heist-retail:014;heist-retail;014;Evelyn Parker: Scheming Siren;Normal;OFFICIAL_TREND_VALIDATED;trend;0.2;920412;920412: 0.2 / None
+heist-retail:015;heist-retail;015;MT0D12 Flathead;Normal;OFFICIAL_TREND_VALIDATED;trend;5.64;920413;920413: 5.64 / None
+heist-retail:016;heist-retail;016;Psycho Squad;Normal;OFFICIAL_TREND_VALIDATED;trend;0.25;920414;920414: 0.25 / None
+heist-retail:017;heist-retail;017;Dying Night: V’s Pistol;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;0.06;920415;920415: None / 0.06
+heist-retail:018;heist-retail;018;Tetratronic Rippler;Normal;NO_PRODUCT_NAME_MATCH;trend;;;
+heist-retail:019;heist-retail;019;Floor It;Normal;OFFICIAL_TREND_VALIDATED;trend;0.08;920417;920417: 0.08 / None
+heist-retail:020;heist-retail;020;Reboot Optics;Normal;OFFICIAL_TREND_VALIDATED;trend;0.2;920418;920418: 0.2 / None
+embracing-beta:β001;embracing-beta;β001;Yorinobu Arasaka: Embracing Destruction;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;2.79;905048;905048: None / 2.79
+embracing-beta:β002;embracing-beta;β002;Chrome Fang;Normal;OFFICIAL_TREND_VALIDATED;trend;0.04;905049;905049: 0.04 / None
+embracing-beta:β003;embracing-beta;β003;Minotaur;Normal;OFFICIAL_TREND_VALIDATED;trend;5.17;905050;905050: 5.17 / None
+embracing-beta:β004;embracing-beta;β004;Ruthless Lowlife;Normal;OFFICIAL_TREND_VALIDATED;trend;0.04;905051;905051: 0.04 / None
+embracing-beta:β005;embracing-beta;β005;Swordwise Huscle;Normal;OFFICIAL_TREND_VALIDATED;trend;0.11;905052;905052: 0.11 / None
+embracing-beta:β006;embracing-beta;β006;Arasaka Emergency Radioport;Normal;OFFICIAL_TREND_VALIDATED;trend;0.16;905053;905053: 0.16 / None
+embracing-beta:β007;embracing-beta;β007;Mantis Blades;Normal;OFFICIAL_TREND_VALIDATED;trend;0.2;905054;905054: 0.2 / None
+embracing-beta:β008;embracing-beta;β008;Satori: Sword of Saburo;Normal;OFFICIAL_TREND_VALIDATED;trend;0.14;905055;905055: 0.14 / None
+embracing-beta:β009;embracing-beta;β009;Industrial Assembly;Normal;OFFICIAL_TREND_VALIDATED;trend;0.25;905056;905056: 0.25 / None
+embracing-beta:β010;embracing-beta;β010;Over the Edge;Normal;OFFICIAL_TREND_VALIDATED;trend;0.08;905057;905057: 0.08 / None
+embracing-beta:β011;embracing-beta;β011;Shattered Memories;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;0.14;905058;905058: None / 0.14
+embracing-beta:β012;embracing-beta;β012;Goro Takemura: Hands Unclean;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;3.31;905059;905059: None / 3.31
+embracing-beta:β013;embracing-beta;β013;Saburo Arasaka: Stubborn Patriarch;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;3.96;905060;905060: None / 3.96
+embracing-beta:β014;embracing-beta;β014;Corpo Security;Normal;OFFICIAL_TREND_VALIDATED;trend;0.13;905061;905061: 0.13 / None
+embracing-beta:β015;embracing-beta;β015;Emergency Atlus;Normal;OFFICIAL_TREND_VALIDATED;trend;0.02;905062;905062: 0.02 / None
+embracing-beta:β016;embracing-beta;β016;Field Operator;Normal;OFFICIAL_TREND_VALIDATED;trend;0.06;905063;905063: 0.06 / None
+embracing-beta:β017;embracing-beta;β017;Goro Takemura: Losing His Way;Normal;OFFICIAL_TREND_VALIDATED;trend;6.72;905064;905064: 6.72 / None
+embracing-beta:β018;embracing-beta;β018;MaxTac AV;Normal;OFFICIAL_TREND_VALIDATED;trend;0.16;905065;905065: 0.16 / None
+embracing-beta:β019;embracing-beta;β019;Sandevistan;Normal;OFFICIAL_TREND_VALIDATED;trend;0.12;905066;905066: 0.12 / None
+embracing-beta:β020;embracing-beta;β020;Corporate Surveillance;Normal;OFFICIAL_TREND_VALIDATED;trend;0.02;905067;905067: 0.02 / None
+embracing-retail:001;embracing-retail;001;Yorinobu Arasaka: Embracing Destruction;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;4.15;920425;920425: None / 4.15
+embracing-retail:002;embracing-retail;002;Chrome Fang;Normal;OFFICIAL_TREND_VALIDATED;trend;0.2;920428;920428: 0.2 / None
+embracing-retail:003;embracing-retail;003;Minotaur;Normal;OFFICIAL_TREND_VALIDATED;trend;4.97;920430;920430: 4.97 / None
+embracing-retail:004;embracing-retail;004;Ruthless Lowlife;Normal;OFFICIAL_TREND_VALIDATED;trend;0.1;920431;920431: 0.1 / None
+embracing-retail:005;embracing-retail;005;Swordwise Huscle;Normal;OFFICIAL_TREND_VALIDATED;trend;0.1;920432;920432: 0.1 / None
+embracing-retail:006;embracing-retail;006;Arasaka Emergency Radioport;Normal;OFFICIAL_TREND_VALIDATED;trend;0.15;920433;920433: 0.15 / None
+embracing-retail:007;embracing-retail;007;Mantis Blades;Normal;OFFICIAL_TREND_VALIDATED;trend;0.11;920434;920434: 0.11 / None
+embracing-retail:008;embracing-retail;008;Satori: Sword of Saburo;Normal;OFFICIAL_TREND_VALIDATED;trend;0.16;920435;920435: 0.16 / None
+embracing-retail:009;embracing-retail;009;Industrial Assembly;Normal;OFFICIAL_TREND_VALIDATED;trend;0.25;920436;920436: 0.25 / None
+embracing-retail:010;embracing-retail;010;Over the Edge;Normal;OFFICIAL_TREND_VALIDATED;trend;0.3;920437;920437: 0.3 / None
+embracing-retail:011;embracing-retail;011;Shattered Memories;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;0.26;920438;920438: None / 0.26
+embracing-retail:012;embracing-retail;012;Goro Takemura: Hands Unclean;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;3.74;920439;920439: None / 3.74
+embracing-retail:013;embracing-retail;013;Saburo Arasaka: Stubborn Patriarch;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;4.99;920441;920441: None / 4.99
+embracing-retail:014;embracing-retail;014;Corpo Security;Normal;OFFICIAL_TREND_VALIDATED;trend;0.15;920443;920443: 0.15 / None
+embracing-retail:015;embracing-retail;015;Emergency Atlus;Normal;OFFICIAL_TREND_VALIDATED;trend;0.2;920444;920444: 0.2 / None
+embracing-retail:016;embracing-retail;016;Field Operator;Normal;OFFICIAL_TREND_VALIDATED;trend;0.14;920445;920445: 0.14 / None
+embracing-retail:017;embracing-retail;017;Goro Takemura: Losing His Way;Normal;OFFICIAL_TREND_VALIDATED;trend;5.35;920446;920446: 5.35 / None
+embracing-retail:018;embracing-retail;018;MaxTac AV;Normal;OFFICIAL_TREND_VALIDATED;trend;0.1;920447;920447: 0.1 / None
+embracing-retail:019;embracing-retail;019;Sandevistan;Normal;OFFICIAL_TREND_VALIDATED;trend;0.22;920450;920450: 0.22 / None
+embracing-retail:020;embracing-retail;020;Corporate Surveillance;Normal;OFFICIAL_TREND_VALIDATED;trend;0.09;920451;920451: 0.09 / None
+prerelease-beta:001;prerelease-beta;001;Adam Smasher: Ender of Legends;Holo / Promo;OFFICIAL_TREND_VALIDATED;trend-foil;10.87;905037;905037: None / 10.87
+prerelease-beta:002;prerelease-beta;002;Royce: Psycho on the Edge;Holo / Promo;OFFICIAL_TREND_VALIDATED;trend-foil;7.19;905038;905038: None / 7.19
+prerelease-beta:003;prerelease-beta;003;Dum Dum: Maelstrom Triggerman;Holo / Promo;OFFICIAL_TREND_VALIDATED;trend-foil;8.44;905039;905039: None / 8.44
+prerelease-beta:004;prerelease-beta;004;River Ward: Detective on the Hunt;Holo / Promo;OFFICIAL_TREND_VALIDATED;trend-foil;9.04;905040;905040: None / 9.04
+prerelease-beta:005;prerelease-beta;005;Rogue Amendiares: Preem Solo;Holo / Promo;OFFICIAL_TREND_VALIDATED;trend-foil;8.42;905041;905041: None / 8.42
+prerelease-beta:006;prerelease-beta;006;Goro Takemura: Vengeful Bodyguard;Holo / Promo;OFFICIAL_TREND_VALIDATED;trend-foil;8.55;905042;905042: None / 8.55
+prerelease-beta:007;prerelease-beta;007;Jackie Welles: Mama’s Favorite;Holo / Promo;OFFICIAL_TREND_VALIDATED;trend-foil;6.22;905043;905043: None / 6.22
+prerelease-beta:008;prerelease-beta;008;Panam Palmer: Nomad Cavalry;Holo / Promo;OFFICIAL_TREND_VALIDATED;trend-foil;9.47;905044;905044: None / 9.47
+prerelease-beta:009;prerelease-beta;009;Alt Cunningham: Soulkiller Architect;Holo / Promo;OFFICIAL_TREND_VALIDATED;trend-foil;8.68;905045;905045: None / 8.68
+prerelease-beta:010;prerelease-beta;010;Judy Álvarez: Braindance Maestro;Holo / Promo;OFFICIAL_TREND_VALIDATED;trend-foil;8.81;905046;905046: None / 8.81
+prerelease-beta:011;prerelease-beta;011;Mantis Blades;Holo / Promo;OFFICIAL_TREND_VALIDATED;trend-foil;11.45;905047;905047: None / 11.45
+prerelease-retail:001;prerelease-retail;001;Adam Smasher: Ender of Legends;Holo / Promo;OFFICIAL_TREND_VALIDATED;trend-foil;3.1;920517;920517: None / 3.1
+prerelease-retail:002;prerelease-retail;002;Dexter DeShawn: Off the Grid;Holo / Promo;OFFICIAL_TREND_VALIDATED;trend-foil;5.66;920518;920518: None / 5.66
+prerelease-retail:003;prerelease-retail;003;Royce: Psycho on the Edge;Holo / Promo;OFFICIAL_TREND_VALIDATED;trend-foil;2.99;920519;920519: None / 2.99
+prerelease-retail:004;prerelease-retail;004;Dum Dum: Maelstrom Triggerman;Holo / Promo;OFFICIAL_TREND_VALIDATED;trend-foil;1.8;920520;920520: None / 1.8
+prerelease-retail:005;prerelease-retail;005;Muamar Reyes: El Capitán;Holo / Promo;OFFICIAL_TREND_VALIDATED;trend-foil;2.19;920521;920521: None / 2.19
+prerelease-retail:006;prerelease-retail;006;Rogue Amendiares: Preem Solo;Holo / Promo;OFFICIAL_TREND_VALIDATED;trend-foil;1.72;920522;920522: None / 1.72
+prerelease-retail:007;prerelease-retail;007;Goro Takemura: Vengeful Bodyguard;Holo / Promo;OFFICIAL_TREND_VALIDATED;trend-foil;3.63;920523;920523: None / 3.63
+prerelease-retail:008;prerelease-retail;008;Padre: Man of the Cross;Holo / Promo;OFFICIAL_TREND_VALIDATED;trend-foil;3.6;920524;920524: None / 3.6
+prerelease-retail:009;prerelease-retail;009;Alt Cunningham: Soulkiller Architect;Holo / Promo;OFFICIAL_TREND_VALIDATED;trend-foil;3.74;920525;920525: None / 3.74
+prerelease-retail:010;prerelease-retail;010;Wakako Okada: Peace and Harmony;Holo / Promo;OFFICIAL_TREND_VALIDATED;trend-foil;1.42;920526;920526: None / 1.42
+prerelease-retail:011;prerelease-retail;011;Gorilla Arms;Holo / Promo;OFFICIAL_TREND_VALIDATED;trend-foil;1.85;920527;920527: None / 1.85
+boxtopper-beta:β001;boxtopper-beta;β001;Yorinobu Arasaka: Embracing Destruction;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;8.62;905031;905031: 15.68 / 8.62
+boxtopper-beta:β002;boxtopper-beta;β002;Viktor Vektor: Sit Down and Relax;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;16.83;905032;905032: 17.4 / 16.83
+boxtopper-beta:β003;boxtopper-beta;β003;Goro Takemura: Hands Unclean;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;12.76;905033;905033: None / 12.76
+boxtopper-beta:β004;boxtopper-beta;β004;Saburo Arasaka: Stubborn Patriarch;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;18.63;905034;905034: None / 18.63
+boxtopper-beta:β005;boxtopper-beta;β005;Jackie Welles: Pour One Out For Me;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;22.46;905035;905035: None / 22.46
+boxtopper-beta:β006;boxtopper-beta;β006;V: Corporate Exile;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;16.62;905036;905036: None / 16.62
+boxtopper-retail:001;boxtopper-retail;001;Yorinobu Arasaka: Embracing Destruction;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;4.93;920511;920511: None / 4.93
+boxtopper-retail:002;boxtopper-retail;002;Viktor Vektor: Sit Down and Relax;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;9.03;920512;920512: None / 9.03
+boxtopper-retail:003;boxtopper-retail;003;Goro Takemura: Hands Unclean;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;5.82;920513;920513: None / 5.82
+boxtopper-retail:004;boxtopper-retail;004;Saburo Arasaka: Stubborn Patriarch;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;7.0;920514;920514: None / 7.0
+boxtopper-retail:005;boxtopper-retail;005;Jackie Welles: Pour One Out For Me;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;10.54;920515;920515: None / 10.54
+boxtopper-retail:006;boxtopper-retail;006;V: Corporate Exile;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;10.88;920516;920516: None / 10.88
+edgerunner-s1:001;edgerunner-s1;001;Royce: Don't Call Me Simon;Holo;NO_TREND_FOR_REQUIRED_FINISH;trend-foil;;;928501: None / None
+edgerunner-s1:002;edgerunner-s1;002;Field Operator;Holo;NO_TREND_FOR_REQUIRED_FINISH;trend-foil;;;928502: None / None
+edgerunner-s1:003;edgerunner-s1;003;Riding Nomad;Holo;NO_TREND_FOR_REQUIRED_FINISH;trend-foil;;;928503: None / None
+edgerunner-s1:004;edgerunner-s1;004;Industrial Assembly;Holo;AMBIGUOUS_PRODUCT_VARIANT;trend-foil;;;928504: None / None | 928508: None / None
+edgerunner-s1:005;edgerunner-s1;005;Afterparty at Lizzie's;Holo;AMBIGUOUS_PRODUCT_VARIANT;trend-foil;;;928505: None / None | 928509: None / None
+edgerunner-s1:006;edgerunner-s1;006;Peace Offering;Holo;AMBIGUOUS_PRODUCT_VARIANT;trend-foil;;;928506: None / None | 928510: None / None
+edgerunner-s1:007;edgerunner-s1;007;Trust No One;Holo;AMBIGUOUS_PRODUCT_VARIANT;trend-foil;;;928507: None / None | 928511: None / None
+edgerunner-s1:008;edgerunner-s1;008;Industrial Assembly;Holo;AMBIGUOUS_PRODUCT_VARIANT;trend-foil;;;928504: None / None | 928508: None / None
+edgerunner-s1:009;edgerunner-s1;009;Afterparty at Lizzie's;Holo;AMBIGUOUS_PRODUCT_VARIANT;trend-foil;;;928505: None / None | 928509: None / None
+edgerunner-s1:010;edgerunner-s1;010;Peace Offering;Holo;AMBIGUOUS_PRODUCT_VARIANT;trend-foil;;;928506: None / None | 928510: None / None
+edgerunner-s1:011;edgerunner-s1;011;Trust No One;Holo;AMBIGUOUS_PRODUCT_VARIANT;trend-foil;;;928507: None / None | 928511: None / None
+edgerunner-s1:012;edgerunner-s1;012;Dexter DeShawn: Off the Grid;Holo;AMBIGUOUS_PRODUCT_VARIANT;trend-foil;;;928512: None / None | 928516: None / None | 928521: None / None | 928525: None / None | 928531: None / None
+edgerunner-s1:013;edgerunner-s1;013;V: Streetkid;Holo;AMBIGUOUS_PRODUCT_VARIANT;trend-foil;;;928513: None / None | 928517: None / None | 928522: None / None | 928526: None / None | 928534: None / None
+edgerunner-s1:014;edgerunner-s1;014;Muamar Reyes: El Capitán;Holo;AMBIGUOUS_PRODUCT_VARIANT;trend-foil;;;928514: None / None | 928518: None / None | 928523: None / None | 928527: None / None | 928539: None / None
+edgerunner-s1:015;edgerunner-s1;015;Judy Álvarez: Braindance Maestro;Holo;AMBIGUOUS_PRODUCT_VARIANT;trend-foil;;;928515: None / None | 928519: None / None | 928524: None / None | 928528: None / None | 928553: None / None
+edgerunner-s1:016;edgerunner-s1;016;Dexter DeShawn: Off the Grid;Holo;AMBIGUOUS_PRODUCT_VARIANT;trend-foil;;;928512: None / None | 928516: None / None | 928521: None / None | 928525: None / None | 928531: None / None
+edgerunner-s1:017;edgerunner-s1;017;V: Streetkid;Holo;AMBIGUOUS_PRODUCT_VARIANT;trend-foil;;;928513: None / None | 928517: None / None | 928522: None / None | 928526: None / None | 928534: None / None
+edgerunner-s1:018;edgerunner-s1;018;Muamar Reyes: El Capitán;Holo;AMBIGUOUS_PRODUCT_VARIANT;trend-foil;;;928514: None / None | 928518: None / None | 928523: None / None | 928527: None / None | 928539: None / None
+edgerunner-s1:019;edgerunner-s1;019;Judy Álvarez: Braindance Maestro;Holo;AMBIGUOUS_PRODUCT_VARIANT;trend-foil;;;928515: None / None | 928519: None / None | 928524: None / None | 928528: None / None | 928553: None / None
+edgerunner-s1:020;edgerunner-s1;020;Dexter DeShawn: Off the Grid;Holo;AMBIGUOUS_PRODUCT_VARIANT;trend-foil;;;928512: None / None | 928516: None / None | 928521: None / None | 928525: None / None | 928531: None / None
+edgerunner-s1:021;edgerunner-s1;021;V: Streetkid;Holo;AMBIGUOUS_PRODUCT_VARIANT;trend-foil;;;928513: None / None | 928517: None / None | 928522: None / None | 928526: None / None | 928534: None / None
+edgerunner-s1:022;edgerunner-s1;022;Muamar Reyes: El Capitán;Holo;AMBIGUOUS_PRODUCT_VARIANT;trend-foil;;;928514: None / None | 928518: None / None | 928523: None / None | 928527: None / None | 928539: None / None
+edgerunner-s1:023;edgerunner-s1;023;Judy Álvarez: Braindance Maestro;Holo;AMBIGUOUS_PRODUCT_VARIANT;trend-foil;;;928515: None / None | 928519: None / None | 928524: None / None | 928528: None / None | 928553: None / None
+edgerunner-s1:024;edgerunner-s1;024;Dexter DeShawn: Off the Grid;Holo;AMBIGUOUS_PRODUCT_VARIANT;trend-foil;;;928512: None / None | 928516: None / None | 928521: None / None | 928525: None / None | 928531: None / None
+edgerunner-s1:025;edgerunner-s1;025;V: Streetkid;Holo;AMBIGUOUS_PRODUCT_VARIANT;trend-foil;;;928513: None / None | 928517: None / None | 928522: None / None | 928526: None / None | 928534: None / None
+edgerunner-s1:026;edgerunner-s1;026;Muamar Reyes: El Capitán;Holo;AMBIGUOUS_PRODUCT_VARIANT;trend-foil;;;928514: None / None | 928518: None / None | 928523: None / None | 928527: None / None | 928539: None / None
+edgerunner-s1:027;edgerunner-s1;027;Judy Álvarez: Braindance Maestro;Holo;AMBIGUOUS_PRODUCT_VARIANT;trend-foil;;;928515: None / None | 928519: None / None | 928524: None / None | 928528: None / None | 928553: None / None
+edgerunner-s1:029;edgerunner-s1;029;Adam Smasher: Ender of Legends;Holo;NO_TREND_FOR_REQUIRED_FINISH;trend-foil;;;928530: None / None
+edgerunner-s1:030;edgerunner-s1;030;Dexter DeShawn: Off the Grid;Holo;AMBIGUOUS_PRODUCT_VARIANT;trend-foil;;;928512: None / None | 928516: None / None | 928521: None / None | 928525: None / None | 928531: None / None
+edgerunner-s1:031;edgerunner-s1;031;Johnny Silverhand: Rocking Renegade;Holo;NO_TREND_FOR_REQUIRED_FINISH;trend-foil;;;928532: None / None
+edgerunner-s1:032;edgerunner-s1;032;Royce: Psycho on the Edge;Holo;NO_TREND_FOR_REQUIRED_FINISH;trend-foil;;;928533: None / None
+edgerunner-s1:033;edgerunner-s1;033;V: Streetkid;Holo;AMBIGUOUS_PRODUCT_VARIANT;trend-foil;;;928513: None / None | 928517: None / None | 928522: None / None | 928526: None / None | 928534: None / None
+edgerunner-s1:034;edgerunner-s1;034;Yorinobu Arasaka: Embracing Destruction;Holo;NO_TREND_FOR_REQUIRED_FINISH;trend-foil;;;928536: None / None
+edgerunner-s1:035;edgerunner-s1;035;Dum Dum: Maelstrom Triggerman;Holo;NO_TREND_FOR_REQUIRED_FINISH;trend-foil;;;928537: None / None
+edgerunner-s1:036;edgerunner-s1;036;Kerry Eurodyne: Axe, Attitude, Audience;Holo;NO_TREND_FOR_REQUIRED_FINISH;trend-foil;;;928538: None / None
+edgerunner-s1:037;edgerunner-s1;037;Muamar Reyes: El Capitán;Holo;AMBIGUOUS_PRODUCT_VARIANT;trend-foil;;;928514: None / None | 928518: None / None | 928523: None / None | 928527: None / None | 928539: None / None
+edgerunner-s1:038;edgerunner-s1;038;River Ward: Detective on the Hunt;Holo;NO_TREND_FOR_REQUIRED_FINISH;trend-foil;;;928540: None / None
+edgerunner-s1:039;edgerunner-s1;039;Rogue Amendiares: Preem Solo;Holo;NO_TREND_FOR_REQUIRED_FINISH;trend-foil;;;928541: None / None
+edgerunner-s1:040;edgerunner-s1;040;Viktor Vektor: Sit Down and Relax;Holo;NO_TREND_FOR_REQUIRED_FINISH;trend-foil;;;928542: None / None
+edgerunner-s1:041;edgerunner-s1;041;Goro Takemura: Hands Unclean;Holo;NO_TREND_FOR_REQUIRED_FINISH;trend-foil;;;928543: None / None
+edgerunner-s1:042;edgerunner-s1;042;Goro Takemura: Vengeful Bodyguard;Holo;NO_TREND_FOR_REQUIRED_FINISH;trend-foil;;;928544: None / None
+edgerunner-s1:043;edgerunner-s1;043;Hanako Arasaka: Daughter of the Emperor;Holo;NO_TREND_FOR_REQUIRED_FINISH;trend-foil;;;928545: None / None
+edgerunner-s1:044;edgerunner-s1;044;Jackie Welles: Mama's Favorite;Holo;NO_TREND_FOR_REQUIRED_FINISH;trend-foil;;;928546: None / None
+edgerunner-s1:045;edgerunner-s1;045;Padre: Man of the Cross;Holo;NO_TREND_FOR_REQUIRED_FINISH;trend-foil;;;928547: None / None
+edgerunner-s1:046;edgerunner-s1;046;Panam Palmer: Nomad Cavalry;Holo;NO_TREND_FOR_REQUIRED_FINISH;trend-foil;;;928548: None / None
+edgerunner-s1:047;edgerunner-s1;047;Saburo Arasaka: Stubborn Patriarch;Holo;NO_TREND_FOR_REQUIRED_FINISH;trend-foil;;;928549: None / None
+edgerunner-s1:048;edgerunner-s1;048;Alt Cunningham: Soulkiller Architect;Holo;NO_TREND_FOR_REQUIRED_FINISH;trend-foil;;;928550: None / None
+edgerunner-s1:049;edgerunner-s1;049;Evelyn Parker: Beautiful Enigma;Holo;NO_TREND_FOR_REQUIRED_FINISH;trend-foil;;;928551: None / None
+edgerunner-s1:050;edgerunner-s1;050;Jackie Welles: Pour One Out For Me;Holo;NO_TREND_FOR_REQUIRED_FINISH;trend-foil;;;928552: None / None
+edgerunner-s1:051;edgerunner-s1;051;Judy Álvarez: Braindance Maestro;Holo;AMBIGUOUS_PRODUCT_VARIANT;trend-foil;;;928515: None / None | 928519: None / None | 928524: None / None | 928528: None / None | 928553: None / None
+edgerunner-s1:052;edgerunner-s1;052;Sasha Yakovleva: Won't Let You Down;Holo;NO_TREND_FOR_REQUIRED_FINISH;trend-foil;;;928554: None / None
+edgerunner-s1:053;edgerunner-s1;053;V: Corporate Exile;Holo;NO_TREND_FOR_REQUIRED_FINISH;trend-foil;;;928555: None / None
+edgerunner-s1:054;edgerunner-s1;054;Wakako Okada: Peace and Harmony;Holo;NO_TREND_FOR_REQUIRED_FINISH;trend-foil;;;928556: None / None
+brawl-s1:001;brawl-s1;001;Kerry Eurodyne: The Last Rockerboy;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;1.49;922559;922559: None / 1.49 | 922582: None / 19.87
+brawl-s1:002;brawl-s1;002;Minotaur;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;2.32;922561;922561: None / 2.32 | 922583: None / 37.27
+brawl-s1:003;brawl-s1;003;Satori: Sword of Saburo;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;5.61;922562;922562: None / 5.61 | 922584: None / 29.26
+brawl-s1:004;brawl-s1;004;Jackie Welles: Ride or Die Choom;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;3.13;922563;922563: None / 3.13 | 922585: None / 28.53
+brawl-s1:005;brawl-s1;005;Secondhand Bombus;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;6.4;922565;922565: None / 6.4 | 922586: None / 20.75
+brawl-s1:006;brawl-s1;006;Mandibular Upgrade;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;4.26;922566;922566: None / 4.26 | 922587: None / 19.63
+brawl-s1:007;brawl-s1;007;Bootleg Black Sapphire Show;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;7.36;922567;922567: None / 7.36 | 922589: None / 38.67
+brawl-s1:008;brawl-s1;008;Cyberpsychosis;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;1.58;922568;922568: None / 1.58 | 922590: None / 18.47
+brawl-s1:009;brawl-s1;009;Corpo Security;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;3.72;922569;922569: None / 3.72 | 922591: None / 20.54
+brawl-s1:010;brawl-s1;010;MaxTac Squadron;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;3.02;922570;922570: None / 3.02 | 922593: None / 27.42
+brawl-s1:011;brawl-s1;011;Wraith Marauders;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;0.39;922571;922571: None / 0.39 | 922594: None / 12.06
+brawl-s1:012;brawl-s1;012;(Don't Fear) The Reaper;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;6.36;922573;922573: None / 6.36 | 922595: None / 31.67
+brawl-s1:013;brawl-s1;013;We Gotta Live Together;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;1.45;922574;922574: None / 1.45 | 922596: None / 20.67
+brawl-s1:014;brawl-s1;014;Delamain Cab;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;0.62;922575;922575: None / 0.62 | 922598: None / 16.85
+brawl-s1:015;brawl-s1;015;Maman Brigitte: Spirit of Death;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;1.99;922577;922577: None / 1.99 | 922599: None / 11.42 | 922603: None / 1.77
+brawl-s1:016;brawl-s1;016;Dying Night: V's Pistol;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;1.85;922578;922578: None / 1.85 | 922600: None / 16.11
+brawl-s1:017;brawl-s1;017;NetWatch Netdriver;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;1.87;922579;922579: None / 1.87 | 922601: None / 16.5
+brawl-s1:018;brawl-s1;018;Floor It;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;3.19;922581;922581: None / 3.19 | 922602: None / 23.97
+brawl-s1:019;brawl-s1;019;Kerry Eurodyne: The Last Rockerboy;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;19.87;922582;922559: None / 1.49 | 922582: None / 19.87
+brawl-s1:020;brawl-s1;020;Minotaur;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;37.27;922583;922561: None / 2.32 | 922583: None / 37.27
+brawl-s1:021;brawl-s1;021;Satori: Sword of Saburo;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;29.26;922584;922562: None / 5.61 | 922584: None / 29.26
+brawl-s1:022;brawl-s1;022;Jackie Welles: Ride or Die Choom;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;28.53;922585;922563: None / 3.13 | 922585: None / 28.53
+brawl-s1:023;brawl-s1;023;Secondhand Bombus;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;20.75;922586;922565: None / 6.4 | 922586: None / 20.75
+brawl-s1:024;brawl-s1;024;Mandibular Upgrade;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;19.63;922587;922566: None / 4.26 | 922587: None / 19.63
+brawl-s1:025;brawl-s1;025;Bootleg Black Sapphire Show;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;38.67;922589;922567: None / 7.36 | 922589: None / 38.67
+brawl-s1:026;brawl-s1;026;Cyberpsychosis;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;18.47;922590;922568: None / 1.58 | 922590: None / 18.47
+brawl-s1:027;brawl-s1;027;Corpo Security;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;20.54;922591;922569: None / 3.72 | 922591: None / 20.54
+brawl-s1:028;brawl-s1;028;MaxTac Squadron;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;27.42;922593;922570: None / 3.02 | 922593: None / 27.42
+brawl-s1:029;brawl-s1;029;Wraith Marauders;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;12.06;922594;922571: None / 0.39 | 922594: None / 12.06
+brawl-s1:030;brawl-s1;030;(Don't Fear) The Reaper;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;31.67;922595;922573: None / 6.36 | 922595: None / 31.67
+brawl-s1:031;brawl-s1;031;We Gotta Live Together;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;20.67;922596;922574: None / 1.45 | 922596: None / 20.67
+brawl-s1:032;brawl-s1;032;Delamain Cab;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;16.85;922598;922575: None / 0.62 | 922598: None / 16.85
+brawl-s1:033;brawl-s1;033;Maman Brigitte: Spirit of Death;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;11.42;922599;922577: None / 1.99 | 922599: None / 11.42 | 922603: None / 1.77
+brawl-s1:034;brawl-s1;034;Dying Night: V's Pistol;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;16.11;922600;922578: None / 1.85 | 922600: None / 16.11
+brawl-s1:035;brawl-s1;035;NetWatch Netdriver;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;16.5;922601;922579: None / 1.87 | 922601: None / 16.5
+brawl-s1:036;brawl-s1;036;Floor It;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;23.97;922602;922581: None / 3.19 | 922602: None / 23.97
+brawl-s1:037;brawl-s1;037;Maman Brigitte: Spirit of Death;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;1.77;922603;922577: None / 1.99 | 922599: None / 11.42 | 922603: None / 1.77
+showdown-s1:001;showdown-s1;001;Sandevistan;Normal;AMBIGUOUS_PRODUCT_VARIANT;trend;;;922604: 1.32 / None | 922606: None / 10.01 | 922609: None / 10.75
+showdown-s1:002;showdown-s1;002;Adam Smasher: Metal Over Meat;Holo;AMBIGUOUS_PRODUCT_VARIANT;trend-foil;;;922605: None / 9.35 | 922608: None / 35.89
+showdown-s1:003;showdown-s1;003;Sandevistan;Holo;AMBIGUOUS_PRODUCT_VARIANT;trend-foil;;;922604: 1.32 / None | 922606: None / 10.01 | 922609: None / 10.75
+showdown-s1:004;showdown-s1;004;Adam Smasher: Metal Over Meat;Holo;AMBIGUOUS_PRODUCT_VARIANT;trend-foil;;;922605: None / 9.35 | 922608: None / 35.89
+showdown-s1:005;showdown-s1;005;Sandevistan;Holo;AMBIGUOUS_PRODUCT_VARIANT;trend-foil;;;922604: 1.32 / None | 922606: None / 10.01 | 922609: None / 10.75
+judge-promos:001;judge-promos;001;Secondhand Bombus;Normal;NO_TREND_FOR_REQUIRED_FINISH;trend;;;922552: None / None
+judge-promos:002;judge-promos;002;MaxTac Squadron;Normal;NO_TREND_FOR_REQUIRED_FINISH;trend;;;922553: None / None
+judge-promos:003;judge-promos;003;Delamain: Rideshare AI;Normal;NO_TREND_FOR_REQUIRED_FINISH;trend;;;922554: None / None
+set1-promos:004a;set1-promos;004a;Lucyna Kushinada: Fresh Beginnings;Normal;NO_PRODUCT_NAME_MATCH;trend;;;
+set1-promos:004b;set1-promos;004b;Lucyna Kushinada: Fresh Beginnings;Holo;NO_PRODUCT_NAME_MATCH;trend-foil;;;
+set1-promos:005;set1-promos;005;Rebecca: Having a Moment;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;149.34;904772;904772: None / 149.34
+set1-promos:006;set1-promos;006;Misty Olszewski: Mender of Broken Spirits;Holo;OFFICIAL_TREND_VALIDATED;trend-foil;38.44;920528;920528: None / 38.44
+set1-promos:007;set1-promos;007;Rebecca: Having a Moment;Holo;AMBIGUOUS_PRODUCT_VARIANT;trend-foil;;;904772: None / 149.34
+set1-promos:008;set1-promos;008;Adam Smasher: Ender of Legends;Holo;NO_TREND_FOR_REQUIRED_FINISH;trend-foil;;;905261: None / None
+heist-demo:001;heist-demo;001;Viktor Vektor: Sit Down and Relax;Holo;TREND_ONLY_ON_OPPOSITE_FINISH;trend-foil;;;905014: 1.86 / None
+heist-demo:002;heist-demo;002;Dexter DeShawn: One Last Chance;Normal;OFFICIAL_TREND_VALIDATED;trend;11.01;905015;905015: 11.01 / None
+heist-demo:003;heist-demo;003;Secondhand Bombus;Normal;OFFICIAL_TREND_VALIDATED;trend;0.08;905016;905016: 0.08 / None
+heist-demo:004;heist-demo;004;Kiroshi Optics;Normal;NO_TREND_FOR_REQUIRED_FINISH;trend;;;905017: None / None
+heist-demo:005;heist-demo;005;Mandibular Upgrade;Normal;OFFICIAL_TREND_VALIDATED;trend;0.03;905018;905018: 0.03 / None
+heist-demo:006;heist-demo;006;Afterparty at Lizzie's;Normal;NO_TREND_FOR_REQUIRED_FINISH;trend;;;905019: None / None
+heist-demo:007;heist-demo;007;Jackie Welles: Pour One Out For Me;Holo;TREND_ONLY_ON_OPPOSITE_FINISH;trend-foil;;;905020: 6.36 / None
+heist-demo:008;heist-demo;008;V: Corporate Exile;Holo;TREND_ONLY_ON_OPPOSITE_FINISH;trend-foil;;;905021: 2.18 / None
+heist-demo:009;heist-demo;009;Delamain Cab;Normal;NO_TREND_FOR_REQUIRED_FINISH;trend;;;905022: None / None
+heist-demo:010;heist-demo;010;Evelyn Parker: Scheming Siren;Normal;NO_TREND_FOR_REQUIRED_FINISH;trend;;;905023: None / None
+heist-demo:011;heist-demo;011;MT0D12 Flathead;Normal;OFFICIAL_TREND_VALIDATED;trend;6.27;905024;905024: 6.27 / None
+heist-demo:012;heist-demo;012;Psycho Squad;Normal;OFFICIAL_TREND_VALIDATED;trend;0.12;905025;905025: 0.12 / None
+heist-demo:013;heist-demo;013;Dying Night: V's Pistol;Holo;TREND_ONLY_ON_OPPOSITE_FINISH;trend-foil;;;905026: 0.13 / None
+heist-demo:014;heist-demo;014;Floor It;Normal;OFFICIAL_TREND_VALIDATED;trend;0.08;905027;905027: 0.08 / None
+heist-demo:015;heist-demo;015;Reboot Optics;Normal;NO_TREND_FOR_REQUIRED_FINISH;trend;;;905028: None / None
+embracing-demo:001;embracing-demo;001;Yorinobu Arasaka: Embracing Destruction;Holo;TREND_ONLY_ON_OPPOSITE_FINISH;trend-foil;;;905000: 2.24 / None
+embracing-demo:002;embracing-demo;002;Minotaur;Normal;OFFICIAL_TREND_VALIDATED;trend;3.92;905001;905001: 3.92 / None
+embracing-demo:003;embracing-demo;003;Swordwise Huscle;Normal;NO_TREND_FOR_REQUIRED_FINISH;trend;;;905002: None / None
+embracing-demo:004;embracing-demo;004;Mantis Blades;Normal;OFFICIAL_TREND_VALIDATED;trend;0.13;905003;905003: 0.13 / None
+embracing-demo:005;embracing-demo;005;Satori: Sword of Saburo;Normal;OFFICIAL_TREND_VALIDATED;trend;0.08;905004;905004: 0.08 / None
+embracing-demo:006;embracing-demo;006;Industrial Assembly;Normal;OFFICIAL_TREND_VALIDATED;trend;0.1;905005;905005: 0.1 / None
+embracing-demo:007;embracing-demo;007;Over the Edge;Normal;NO_TREND_FOR_REQUIRED_FINISH;trend;;;905006: None / None
+embracing-demo:008;embracing-demo;008;Goro Takemura: Hands Unclean;Holo;TREND_ONLY_ON_OPPOSITE_FINISH;trend-foil;;;905007: 1.17 / None
+embracing-demo:009;embracing-demo;009;Saburo Arasaka: Stubborn Patriarch;Holo;TREND_ONLY_ON_OPPOSITE_FINISH;trend-foil;;;905008: 3.19 / None
+embracing-demo:010;embracing-demo;010;Corpo Security;Normal;NO_TREND_FOR_REQUIRED_FINISH;trend;;;905009: None / None
+embracing-demo:011;embracing-demo;011;Emergency Atlus;Normal;OFFICIAL_TREND_VALIDATED;trend;0.15;905010;905010: 0.15 / None
+embracing-demo:012;embracing-demo;012;Field Operator;Normal;OFFICIAL_TREND_VALIDATED;trend;0.24;905011;905011: 0.24 / None
+embracing-demo:013;embracing-demo;013;Goro Takemura: Losing His Way;Normal;OFFICIAL_TREND_VALIDATED;trend;6.09;905012;905012: 6.09 / None
+embracing-demo:014;embracing-demo;014;Corporate Surveillance;Normal;OFFICIAL_TREND_VALIDATED;trend;0.15;905013;905013: 0.15 / None
+alpha:α001;alpha;α001;Yorinobu Arasaka: Embracing Destruction;Normal;AMBIGUOUS_PRODUCT_VARIANT;trend;;;904915: None / None | 904975: 520.94 / 899.0
+alpha:α002;alpha;α002;Jackie Welles: Pour One Out For Me;Normal;AMBIGUOUS_PRODUCT_VARIANT;trend;;;904916: None / None | 904978: 50.0 / None
+alpha:α003;alpha;α003;V: Corporate Exile;Normal;AMBIGUOUS_PRODUCT_VARIANT;trend;;;904917: 0.5 / None | 904980: None / None
+alpha:α004;alpha;α004;Goro Takemura: Hands Unclean;Normal;AMBIGUOUS_PRODUCT_VARIANT;trend;;;904919: None / None | 904970: 779.4 / 900.0
+alpha:α005;alpha;α005;Saburo Arasaka: Stubborn Patriarch;Normal;AMBIGUOUS_PRODUCT_VARIANT;trend;;;904922: None / None | 904968: 643.97 / 1100.0
+alpha:α006;alpha;α006;Viktor Vektor: Sit Down and Relax;Normal;AMBIGUOUS_PRODUCT_VARIANT;trend;;;904925: None / None | 904982: None / None
+alpha:α007;alpha;α007;Armored Minotaur;Normal;NO_TREND_FOR_REQUIRED_FINISH;trend;;;904929: None / None
+alpha:α008;alpha;α008;Ruthless Lowlife;Normal;OFFICIAL_TREND_VALIDATED;trend;0.1;904932;904932: 0.1 / None
+alpha:α009;alpha;α009;Swordwise Huscle;Normal;OFFICIAL_TREND_VALIDATED;trend;0.14;904934;904934: 0.14 / None
+alpha:α010;alpha;α010;Delamain Cab;Normal;OFFICIAL_TREND_VALIDATED;trend;0.1;904935;904935: 0.1 / None
+alpha:α011;alpha;α011;Evelyn Parker: Scheming Siren;Normal;OFFICIAL_TREND_VALIDATED;trend;0.1;904936;904936: 0.1 / None
+alpha:α012;alpha;α012;MT0D12 Flathead;Normal;NO_TREND_FOR_REQUIRED_FINISH;trend;;;904937: None / None
+alpha:α013;alpha;α013;Jackie Welles: Ride or Die Choom;Normal;OFFICIAL_TREND_VALIDATED;trend;77.04;904938;904938: 77.04 / None
+alpha:α014;alpha;α014;Secondhand Bombus;Normal;OFFICIAL_TREND_VALIDATED;trend;0.1;904939;904939: 0.1 / None
+alpha:α015;alpha;α015;T-Bug: Amateur Philosopher;Normal;OFFICIAL_TREND_VALIDATED;trend;33.0;904940;904940: 33.0 / None
+alpha:α016;alpha;α016;Corpo Security;Normal;OFFICIAL_TREND_VALIDATED;trend;83.78;904941;904941: 83.78 / None
+alpha:α017;alpha;α017;Emergency Atlus;Normal;OFFICIAL_TREND_VALIDATED;trend;0.1;904942;904942: 0.1 / None
+alpha:α018;alpha;α018;Goro Takemura: Losing His Way;Normal;NO_TREND_FOR_REQUIRED_FINISH;trend;;;904943: None / None
+alpha:α019;alpha;α019;Mantis Blades;Normal;OFFICIAL_TREND_VALIDATED;trend;71.7;904945;904945: 71.7 / None
+alpha:α020;alpha;α020;Satori: Sword of Saburo;Normal;OFFICIAL_TREND_VALIDATED;trend;66.0;904947;904947: 66.0 / None
+alpha:α021;alpha;α021;Industrial Assembly;Normal;NO_TREND_FOR_REQUIRED_FINISH;trend;;;904949: None / None
+alpha:α022;alpha;α022;Dying Night: V's Pistol;Normal;OFFICIAL_TREND_VALIDATED;trend;0.2;904952;904952: 0.2 / None
+alpha:α023;alpha;α023;Floor It;Normal;OFFICIAL_TREND_VALIDATED;trend;0.1;904953;904953: 0.1 / None
+alpha:α024;alpha;α024;Sandevistan;Normal;NO_TREND_FOR_REQUIRED_FINISH;trend;;;904955: None / None
+alpha:α025;alpha;α025;Corporate Surveillance;Normal;OFFICIAL_TREND_VALIDATED;trend;0.1;904958;904958: 0.1 / None
+alpha:α026;alpha;α026;Kiroshi Optics;Normal;OFFICIAL_TREND_VALIDATED;trend;0.1;904961;904961: 0.1 / None
+alpha:α027;alpha;α027;Mandibular Upgrade;Normal;OFFICIAL_TREND_VALIDATED;trend;0.1;904962;904962: 0.1 / None
+alpha:α028;alpha;α028;Reboot Optics;Normal;OFFICIAL_TREND_VALIDATED;trend;0.1;904965;904965: 0.1 / None
+alpha:α029;alpha;α029;Saburo Arasaka: Stubborn Patriarch;Holo;AMBIGUOUS_PRODUCT_VARIANT;trend-foil;;;904922: None / None | 904968: 643.97 / 1100.0
+alpha:α030;alpha;α030;Goro Takemura: Hands Unclean;Holo;AMBIGUOUS_PRODUCT_VARIANT;trend-foil;;;904919: None / None | 904970: 779.4 / 900.0
+alpha:α031;alpha;α031;Yorinobu Arasaka: Embracing Destruction;Holo;AMBIGUOUS_PRODUCT_VARIANT;trend-foil;;;904915: None / None | 904975: 520.94 / 899.0
+alpha:α032;alpha;α032;Jackie Welles: Pour One Out For Me;Holo;AMBIGUOUS_PRODUCT_VARIANT;trend-foil;;;904916: None / None | 904978: 50.0 / None
+alpha:α033;alpha;α033;V: Corporate Exile;Holo;AMBIGUOUS_PRODUCT_VARIANT;trend-foil;;;904917: 0.5 / None | 904980: None / None
+alpha:α034;alpha;α034;Viktor Vektor: Sit Down and Relax;Holo;AMBIGUOUS_PRODUCT_VARIANT;trend-foil;;;904925: None / None | 904982: None / None
+edgerunner-s1:028;edgerunner-s1;028;Lucyna Kushinada: Fresh Beginnings;Holo;NO_TREND_FOR_REQUIRED_FINISH;trend-foil;;;928529: None / None
+edgerunner-s1:055;edgerunner-s1;055;Guts: Rebecca's Carnage;Holo;NO_TREND_FOR_REQUIRED_FINISH;trend-foil;;;928557: None / None
+set1-promos:001;set1-promos;001;Rebecca: Having a Moment;Holo;AMBIGUOUS_PRODUCT_VARIANT;trend-foil;;;904772: None / 149.34
+set1-promos:002;set1-promos;002;V: Streetkid;Holo;NO_PRODUCT_NAME_MATCH;trend-foil;;;
+set1-promos:003;set1-promos;003;David Martinez: Built Different;Holo;NO_PRODUCT_NAME_MATCH;trend-foil;;;
+burn-bright:028;burn-bright;028;Zhuo: Maine's Answer;Vorschau;NO_VERIFIED_CARDMARKET_EXPANSION;trend;;;
+burn-bright:057;burn-bright;057;Wired Reaver;Vorschau;NO_VERIFIED_CARDMARKET_EXPANSION;trend;;;
+burn-bright:017;burn-bright;017;Rebecca: Guns and Giggles;Holo;NO_VERIFIED_CARDMARKET_EXPANSION;trend-foil;;;
+burn-bright:043;burn-bright;043;Gloria Martinez: On the Clock;Vorschau;NO_VERIFIED_CARDMARKET_EXPANSION;trend;;;
+burn-bright:083;burn-bright;083;Dorio Gunnarsdóttir: Cold Steel;Holo;NO_VERIFIED_CARDMARKET_EXPANSION;trend-foil;;;
+burn-bright:126;burn-bright;126;Lucyna Kushinada: Arasaka Prodigy;Vorschau;NO_VERIFIED_CARDMARKET_EXPANSION;trend;;;
+alpha:αN001;alpha;αN001;Lucyna Kushinada: Fresh Beginnings;Normal;NO_TREND_FOR_REQUIRED_FINISH;trend;;;904914: None / None

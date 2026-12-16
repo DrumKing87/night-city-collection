@@ -1,5 +1,5 @@
 {
-  "alreadySavedPriceRecords": 508,
+  "alreadySavedPriceRecords": 525,
   "bySet": {
     "alpha": {
       "kein_trend": 6,
@@ -55,8 +55,8 @@
     "set1-promos": {
       "kein_Produkt_match": 4,
       "kein_trend-foil": 1,
-      "mehrdeutiger_Sonderdruck": 3,
-      "mit_preis": 1
+      "mehrdeutiger_Sonderdruck": 2,
+      "mit_preis": 2
     },
     "showdown-s1": {
       "mehrdeutiger_Sonderdruck": 5
@@ -68,9 +68,9 @@
       "mit_preis": 172
     }
   },
-  "generatedAt": "2026-12-16T20:27:00+00:00",
-  "newOrUpdatedPrices": 17,
-  "savedPriceRecordsAfterUpdate": 525,
+  "generatedAt": "2026-12-16T22:47:08+00:00",
+  "newOrUpdatedPrices": 1,
+  "savedPriceRecordsAfterUpdate": 526,
   "sourceAsOf": "2026-12-16",
   "total": 637,
   "unresolved": [
@@ -818,16 +818,6 @@
       ],
       "finish": "Holo",
       "idProduct": null,
-      "key": "set1-promos:005",
-      "name": "Rebecca: Having a Moment",
-      "reason": "mehrdeutiger_Sonderdruck"
-    },
-    {
-      "candidateProductIds": [
-        904772
-      ],
-      "finish": "Holo",
-      "idProduct": null,
       "key": "set1-promos:007",
       "name": "Rebecca: Having a Moment",
       "reason": "mehrdeutiger_Sonderdruck"
@@ -1279,6 +1269,6 @@
       "reason": "kein_trend"
     }
   ],
-  "withConfirmedProductMatch": 577,
-  "withValidCardmarketPrice": 525
+  "withConfirmedProductMatch": 578,
+  "withValidCardmarketPrice": 526
 }
