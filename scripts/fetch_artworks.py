@@ -68,7 +68,7 @@ def catalog_cards():
 
 def key_file(card):
     sid = str(card['setId'])
-    number = str(card['no']).lower().replace('β', 'b')
+    number = str(card['no']).lower().replace('β', 'b').replace('α', 'a')
     if not re.fullmatch(r'[a-z0-9-]+', sid) or not re.fullmatch(r'[a-z0-9]+', number):
         raise ValueError('Ungültige Kartenkennung: '+str(card['key']))
     # Preserve already-downloaded canonical retail 144-171 images.

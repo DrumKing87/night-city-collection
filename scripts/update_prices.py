@@ -35,6 +35,7 @@ CARD_EXPANSION = {
     'prerelease-beta': 6718, 'prerelease-retail': 6765,
     'heist-demo': 6720, 'embracing-demo': 6721,
     'brawl-s1': 6953, 'showdown-s1': 6954, 'judge-promos': 6952, 'set1-promos': 6719,
+    'edgerunner-s1': 6955, 'alpha': 6722,
 }
 DATA = ROOT / 'data'
 NOW = datetime.now(timezone.utc)

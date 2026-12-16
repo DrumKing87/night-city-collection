@@ -1,0 +1,1559 @@
+{
+  "asOf": "2026-12-16",
+  "checkedAt": "2026-12-16T20:27:01+00:00",
+  "provider": "Cardmarket official export only",
+  "priceCount": 525,
+  "catalogPrintings": 637,
+  "unpricedCount": 112,
+  "reasonCounts": {
+    "kein_Produkt_match": 6,
+    "kein_trend-foil": 35,
+    "with_listing_low": 15,
+    "mehrdeutiger_Sonderdruck": 48,
+    "kein_trend": 17,
+    "set_ohne_verifizierte_Cardmarket_Expansion": 6
+  },
+  "unpriced": [
+    {
+      "key": "heist-beta:β018",
+      "reason": "kein_Produkt_match",
+      "idProduct": null,
+      "candidateIds": [],
+      "hasCardmarketAverageAlternative": false,
+      "hasCardmarketListingLow": false,
+      "avg7": null,
+      "avg30": null,
+      "avg": null
+    },
+    {
+      "key": "heist-retail:018",
+      "reason": "kein_Produkt_match",
+      "idProduct": null,
+      "candidateIds": [],
+      "hasCardmarketAverageAlternative": false,
+      "hasCardmarketListingLow": false,
+      "avg7": null,
+      "avg30": null,
+      "avg": null
+    },
+    {
+      "key": "edgerunner-s1:001",
+      "reason": "kein_trend-foil",
+      "idProduct": 928501,
+      "candidateIds": [
+        928501
+      ],
+      "hasCardmarketAverageAlternative": false,
+      "hasCardmarketListingLow": true,
+      "avg7": null,
+      "avg30": null,
+      "avg": null
+    },
+    {
+      "key": "edgerunner-s1:002",
+      "reason": "kein_trend-foil",
+      "idProduct": 928502,
+      "candidateIds": [
+        928502
+      ],
+      "hasCardmarketAverageAlternative": false,
+      "hasCardmarketListingLow": true,
+      "avg7": null,
+      "avg30": null,
+      "avg": null
+    },
+    {
+      "key": "edgerunner-s1:003",
+      "reason": "kein_trend-foil",
+      "idProduct": 928503,
+      "candidateIds": [
+        928503
+      ],
+      "hasCardmarketAverageAlternative": false,
+      "hasCardmarketListingLow": false,
+      "avg7": null,
+      "avg30": null,
+      "avg": null
+    },
+    {
+      "key": "edgerunner-s1:004",
+      "reason": "mehrdeutiger_Sonderdruck",
+      "idProduct": null,
+      "candidateIds": [
+        928504,
+        928508
+      ],
+      "hasCardmarketAverageAlternative": false,
+      "hasCardmarketListingLow": false,
+      "avg7": null,
+      "avg30": null,
+      "avg": null
+    },
+    {
+      "key": "edgerunner-s1:005",
+      "reason": "mehrdeutiger_Sonderdruck",
+      "idProduct": null,
+      "candidateIds": [
+        928505,
+        928509
+      ],
+      "hasCardmarketAverageAlternative": false,
+      "hasCardmarketListingLow": false,
+      "avg7": null,
+      "avg30": null,
+      "avg": null
+    },
+    {
+      "key": "edgerunner-s1:006",
+      "reason": "mehrdeutiger_Sonderdruck",
+      "idProduct": null,
+      "candidateIds": [
+        928506,
+        928510
+      ],
+      "hasCardmarketAverageAlternative": false,
+      "hasCardmarketListingLow": false,
+      "avg7": null,
+      "avg30": null,
+      "avg": null
+    },
+    {
+      "key": "edgerunner-s1:007",
+      "reason": "mehrdeutiger_Sonderdruck",
+      "idProduct": null,
+      "candidateIds": [
+        928507,
+        928511
+      ],
+      "hasCardmarketAverageAlternative": false,
+      "hasCardmarketListingLow": false,
+      "avg7": null,
+      "avg30": null,
+      "avg": null
+    },
+    {
+      "key": "edgerunner-s1:008",
+      "reason": "mehrdeutiger_Sonderdruck",
+      "idProduct": null,
+      "candidateIds": [
+        928504,
+        928508
+      ],
+      "hasCardmarketAverageAlternative": false,
+      "hasCardmarketListingLow": false,
+      "avg7": null,
+      "avg30": null,
+      "avg": null
+    },
+    {
+      "key": "edgerunner-s1:009",
+      "reason": "mehrdeutiger_Sonderdruck",
+      "idProduct": null,
+      "candidateIds": [
+        928505,
+        928509
+      ],
+      "hasCardmarketAverageAlternative": false,
+      "hasCardmarketListingLow": false,
+      "avg7": null,
+      "avg30": null,
+      "avg": null
+    },
+    {
+      "key": "edgerunner-s1:010",
+      "reason": "mehrdeutiger_Sonderdruck",
+      "idProduct": null,
+      "candidateIds": [
+        928506,
+        928510
+      ],
+      "hasCardmarketAverageAlternative": false,
+      "hasCardmarketListingLow": false,
+      "avg7": null,
+      "avg30": null,
+      "avg": null
+    },
+    {
+      "key": "edgerunner-s1:011",
+      "reason": "mehrdeutiger_Sonderdruck",
+      "idProduct": null,
+      "candidateIds": [
+        928507,
+        928511
+      ],
+      "hasCardmarketAverageAlternative": false,
+      "hasCardmarketListingLow": false,
+      "avg7": null,
+      "avg30": null,
+      "avg": null
+    },
+    {
+      "key": "edgerunner-s1:012",
+      "reason": "mehrdeutiger_Sonderdruck",
+      "idProduct": null,
+      "candidateIds": [
+        928512,
+        928516,
+        928521,
+        928525,
+        928531
+      ],
+      "hasCardmarketAverageAlternative": false,
+      "hasCardmarketListingLow": false,
+      "avg7": null,
+      "avg30": null,
+      "avg": null
+    },
+    {
+      "key": "edgerunner-s1:013",
+      "reason": "mehrdeutiger_Sonderdruck",
+      "idProduct": null,
+      "candidateIds": [
+        928513,
+        928517,
+        928522,
+        928526,
+        928534
+      ],
+      "hasCardmarketAverageAlternative": false,
+      "hasCardmarketListingLow": false,
+      "avg7": null,
+      "avg30": null,
+      "avg": null
+    },
+    {
+      "key": "edgerunner-s1:014",
+      "reason": "mehrdeutiger_Sonderdruck",
+      "idProduct": null,
+      "candidateIds": [
+        928514,
+        928518,
+        928523,
+        928527,
+        928539
+      ],
+      "hasCardmarketAverageAlternative": false,
+      "hasCardmarketListingLow": false,
+      "avg7": null,
+      "avg30": null,
+      "avg": null
+    },
+    {
+      "key": "edgerunner-s1:015",
+      "reason": "mehrdeutiger_Sonderdruck",
+      "idProduct": null,
+      "candidateIds": [
+        928515,
+        928519,
+        928524,
+        928528,
+        928553
+      ],
+      "hasCardmarketAverageAlternative": false,
+      "hasCardmarketListingLow": false,
+      "avg7": null,
+      "avg30": null,
+      "avg": null
+    },
+    {
+      "key": "edgerunner-s1:016",
+      "reason": "mehrdeutiger_Sonderdruck",
+      "idProduct": null,
+      "candidateIds": [
+        928512,
+        928516,
+        928521,
+        928525,
+        928531
+      ],
+      "hasCardmarketAverageAlternative": false,
+      "hasCardmarketListingLow": false,
+      "avg7": null,
+      "avg30": null,
+      "avg": null
+    },
+    {
+      "key": "edgerunner-s1:017",
+      "reason": "mehrdeutiger_Sonderdruck",
+      "idProduct": null,
+      "candidateIds": [
+        928513,
+        928517,
+        928522,
+        928526,
+        928534
+      ],
+      "hasCardmarketAverageAlternative": false,
+      "hasCardmarketListingLow": false,
+      "avg7": null,
+      "avg30": null,
+      "avg": null
+    },
+    {
+      "key": "edgerunner-s1:018",
+      "reason": "mehrdeutiger_Sonderdruck",
+      "idProduct": null,
+      "candidateIds": [
+        928514,
+        928518,
+        928523,
+        928527,
+        928539
+      ],
+      "hasCardmarketAverageAlternative": false,
+      "hasCardmarketListingLow": false,
+      "avg7": null,
+      "avg30": null,
+      "avg": null
+    },
+    {
+      "key": "edgerunner-s1:019",
+      "reason": "mehrdeutiger_Sonderdruck",
+      "idProduct": null,
+      "candidateIds": [
+        928515,
+        928519,
+        928524,
+        928528,
+        928553
+      ],
+      "hasCardmarketAverageAlternative": false,
+      "hasCardmarketListingLow": false,
+      "avg7": null,
+      "avg30": null,
+      "avg": null
+    },
+    {
+      "key": "edgerunner-s1:020",
+      "reason": "mehrdeutiger_Sonderdruck",
+      "idProduct": null,
+      "candidateIds": [
+        928512,
+        928516,
+        928521,
+        928525,
+        928531
+      ],
+      "hasCardmarketAverageAlternative": false,
+      "hasCardmarketListingLow": false,
+      "avg7": null,
+      "avg30": null,
+      "avg": null
+    },
+    {
+      "key": "edgerunner-s1:021",
+      "reason": "mehrdeutiger_Sonderdruck",
+      "idProduct": null,
+      "candidateIds": [
+        928513,
+        928517,
+        928522,
+        928526,
+        928534
+      ],
+      "hasCardmarketAverageAlternative": false,
+      "hasCardmarketListingLow": false,
+      "avg7": null,
+      "avg30": null,
+      "avg": null
+    },
+    {
+      "key": "edgerunner-s1:022",
+      "reason": "mehrdeutiger_Sonderdruck",
+      "idProduct": null,
+      "candidateIds": [
+        928514,
+        928518,
+        928523,
+        928527,
+        928539
+      ],
+      "hasCardmarketAverageAlternative": false,
+      "hasCardmarketListingLow": false,
+      "avg7": null,
+      "avg30": null,
+      "avg": null
+    },
+    {
+      "key": "edgerunner-s1:023",
+      "reason": "mehrdeutiger_Sonderdruck",
+      "idProduct": null,
+      "candidateIds": [
+        928515,
+        928519,
+        928524,
+        928528,
+        928553
+      ],
+      "hasCardmarketAverageAlternative": false,
+      "hasCardmarketListingLow": false,
+      "avg7": null,
+      "avg30": null,
+      "avg": null
+    },
+    {
+      "key": "edgerunner-s1:024",
+      "reason": "mehrdeutiger_Sonderdruck",
+      "idProduct": null,
+      "candidateIds": [
+        928512,
+        928516,
+        928521,
+        928525,
+        928531
+      ],
+      "hasCardmarketAverageAlternative": false,
+      "hasCardmarketListingLow": false,
+      "avg7": null,
+      "avg30": null,
+      "avg": null
+    },
+    {
+      "key": "edgerunner-s1:025",
+      "reason": "mehrdeutiger_Sonderdruck",
+      "idProduct": null,
+      "candidateIds": [
+        928513,
+        928517,
+        928522,
+        928526,
+        928534
+      ],
+      "hasCardmarketAverageAlternative": false,
+      "hasCardmarketListingLow": false,
+      "avg7": null,
+      "avg30": null,
+      "avg": null
+    },
+    {
+      "key": "edgerunner-s1:026",
+      "reason": "mehrdeutiger_Sonderdruck",
+      "idProduct": null,
+      "candidateIds": [
+        928514,
+        928518,
+        928523,
+        928527,
+        928539
+      ],
+      "hasCardmarketAverageAlternative": false,
+      "hasCardmarketListingLow": false,
+      "avg7": null,
+      "avg30": null,
+      "avg": null
+    },
+    {
+      "key": "edgerunner-s1:027",
+      "reason": "mehrdeutiger_Sonderdruck",
+      "idProduct": null,
+      "candidateIds": [
+        928515,
+        928519,
+        928524,
+        928528,
+        928553
+      ],
+      "hasCardmarketAverageAlternative": false,
+      "hasCardmarketListingLow": false,
+      "avg7": null,
+      "avg30": null,
+      "avg": null
+    },
+    {
+      "key": "edgerunner-s1:029",
+      "reason": "kein_trend-foil",
+      "idProduct": 928530,
+      "candidateIds": [
+        928530
+      ],
+      "hasCardmarketAverageAlternative": false,
+      "hasCardmarketListingLow": false,
+      "avg7": null,
+      "avg30": null,
+      "avg": null
+    },
+    {
+      "key": "edgerunner-s1:030",
+      "reason": "mehrdeutiger_Sonderdruck",
+      "idProduct": null,
+      "candidateIds": [
+        928512,
+        928516,
+        928521,
+        928525,
+        928531
+      ],
+      "hasCardmarketAverageAlternative": false,
+      "hasCardmarketListingLow": false,
+      "avg7": null,
+      "avg30": null,
+      "avg": null
+    },
+    {
+      "key": "edgerunner-s1:031",
+      "reason": "kein_trend-foil",
+      "idProduct": 928532,
+      "candidateIds": [
+        928532
+      ],
+      "hasCardmarketAverageAlternative": false,
+      "hasCardmarketListingLow": false,
+      "avg7": null,
+      "avg30": null,
+      "avg": null
+    },
+    {
+      "key": "edgerunner-s1:032",
+      "reason": "kein_trend-foil",
+      "idProduct": 928533,
+      "candidateIds": [
+        928533
+      ],
+      "hasCardmarketAverageAlternative": false,
+      "hasCardmarketListingLow": false,
+      "avg7": null,
+      "avg30": null,
+      "avg": null
+    },
+    {
+      "key": "edgerunner-s1:033",
+      "reason": "mehrdeutiger_Sonderdruck",
+      "idProduct": null,
+      "candidateIds": [
+        928513,
+        928517,
+        928522,
+        928526,
+        928534
+      ],
+      "hasCardmarketAverageAlternative": false,
+      "hasCardmarketListingLow": false,
+      "avg7": null,
+      "avg30": null,
+      "avg": null
+    },
+    {
+      "key": "edgerunner-s1:034",
+      "reason": "kein_trend-foil",
+      "idProduct": 928536,
+      "candidateIds": [
+        928536
+      ],
+      "hasCardmarketAverageAlternative": false,
+      "hasCardmarketListingLow": false,
+      "avg7": null,
+      "avg30": null,
+      "avg": null
+    },
+    {
+      "key": "edgerunner-s1:035",
+      "reason": "kein_trend-foil",
+      "idProduct": 928537,
+      "candidateIds": [
+        928537
+      ],
+      "hasCardmarketAverageAlternative": false,
+      "hasCardmarketListingLow": false,
+      "avg7": null,
+      "avg30": null,
+      "avg": null
+    },
+    {
+      "key": "edgerunner-s1:036",
+      "reason": "kein_trend-foil",
+      "idProduct": 928538,
+      "candidateIds": [
+        928538
+      ],
+      "hasCardmarketAverageAlternative": false,
+      "hasCardmarketListingLow": false,
+      "avg7": null,
+      "avg30": null,
+      "avg": null
+    },
+    {
+      "key": "edgerunner-s1:037",
+      "reason": "mehrdeutiger_Sonderdruck",
+      "idProduct": null,
+      "candidateIds": [
+        928514,
+        928518,
+        928523,
+        928527,
+        928539
+      ],
+      "hasCardmarketAverageAlternative": false,
+      "hasCardmarketListingLow": false,
+      "avg7": null,
+      "avg30": null,
+      "avg": null
+    },
+    {
+      "key": "edgerunner-s1:038",
+      "reason": "kein_trend-foil",
+      "idProduct": 928540,
+      "candidateIds": [
+        928540
+      ],
+      "hasCardmarketAverageAlternative": false,
+      "hasCardmarketListingLow": false,
+      "avg7": null,
+      "avg30": null,
+      "avg": null
+    },
+    {
+      "key": "edgerunner-s1:039",
+      "reason": "kein_trend-foil",
+      "idProduct": 928541,
+      "candidateIds": [
+        928541
+      ],
+      "hasCardmarketAverageAlternative": false,
+      "hasCardmarketListingLow": false,
+      "avg7": null,
+      "avg30": null,
+      "avg": null
+    },
+    {
+      "key": "edgerunner-s1:040",
+      "reason": "kein_trend-foil",
+      "idProduct": 928542,
+      "candidateIds": [
+        928542
+      ],
+      "hasCardmarketAverageAlternative": false,
+      "hasCardmarketListingLow": false,
+      "avg7": null,
+      "avg30": null,
+      "avg": null
+    },
+    {
+      "key": "edgerunner-s1:041",
+      "reason": "kein_trend-foil",
+      "idProduct": 928543,
+      "candidateIds": [
+        928543
+      ],
+      "hasCardmarketAverageAlternative": false,
+      "hasCardmarketListingLow": false,
+      "avg7": null,
+      "avg30": null,
+      "avg": null
+    },
+    {
+      "key": "edgerunner-s1:042",
+      "reason": "kein_trend-foil",
+      "idProduct": 928544,
+      "candidateIds": [
+        928544
+      ],
+      "hasCardmarketAverageAlternative": false,
+      "hasCardmarketListingLow": false,
+      "avg7": null,
+      "avg30": null,
+      "avg": null
+    },
+    {
+      "key": "edgerunner-s1:043",
+      "reason": "kein_trend-foil",
+      "idProduct": 928545,
+      "candidateIds": [
+        928545
+      ],
+      "hasCardmarketAverageAlternative": false,
+      "hasCardmarketListingLow": false,
+      "avg7": null,
+      "avg30": null,
+      "avg": null
+    },
+    {
+      "key": "edgerunner-s1:044",
+      "reason": "kein_trend-foil",
+      "idProduct": 928546,
+      "candidateIds": [
+        928546
+      ],
+      "hasCardmarketAverageAlternative": false,
+      "hasCardmarketListingLow": false,
+      "avg7": null,
+      "avg30": null,
+      "avg": null
+    },
+    {
+      "key": "edgerunner-s1:045",
+      "reason": "kein_trend-foil",
+      "idProduct": 928547,
+      "candidateIds": [
+        928547
+      ],
+      "hasCardmarketAverageAlternative": false,
+      "hasCardmarketListingLow": false,
+      "avg7": null,
+      "avg30": null,
+      "avg": null
+    },
+    {
+      "key": "edgerunner-s1:046",
+      "reason": "kein_trend-foil",
+      "idProduct": 928548,
+      "candidateIds": [
+        928548
+      ],
+      "hasCardmarketAverageAlternative": false,
+      "hasCardmarketListingLow": false,
+      "avg7": null,
+      "avg30": null,
+      "avg": null
+    },
+    {
+      "key": "edgerunner-s1:047",
+      "reason": "kein_trend-foil",
+      "idProduct": 928549,
+      "candidateIds": [
+        928549
+      ],
+      "hasCardmarketAverageAlternative": false,
+      "hasCardmarketListingLow": false,
+      "avg7": null,
+      "avg30": null,
+      "avg": null
+    },
+    {
+      "key": "edgerunner-s1:048",
+      "reason": "kein_trend-foil",
+      "idProduct": 928550,
+      "candidateIds": [
+        928550
+      ],
+      "hasCardmarketAverageAlternative": false,
+      "hasCardmarketListingLow": false,
+      "avg7": null,
+      "avg30": null,
+      "avg": null
+    },
+    {
+      "key": "edgerunner-s1:049",
+      "reason": "kein_trend-foil",
+      "idProduct": 928551,
+      "candidateIds": [
+        928551
+      ],
+      "hasCardmarketAverageAlternative": false,
+      "hasCardmarketListingLow": false,
+      "avg7": null,
+      "avg30": null,
+      "avg": null
+    },
+    {
+      "key": "edgerunner-s1:050",
+      "reason": "kein_trend-foil",
+      "idProduct": 928552,
+      "candidateIds": [
+        928552
+      ],
+      "hasCardmarketAverageAlternative": false,
+      "hasCardmarketListingLow": false,
+      "avg7": null,
+      "avg30": null,
+      "avg": null
+    },
+    {
+      "key": "edgerunner-s1:051",
+      "reason": "mehrdeutiger_Sonderdruck",
+      "idProduct": null,
+      "candidateIds": [
+        928515,
+        928519,
+        928524,
+        928528,
+        928553
+      ],
+      "hasCardmarketAverageAlternative": false,
+      "hasCardmarketListingLow": false,
+      "avg7": null,
+      "avg30": null,
+      "avg": null
+    },
+    {
+      "key": "edgerunner-s1:052",
+      "reason": "kein_trend-foil",
+      "idProduct": 928554,
+      "candidateIds": [
+        928554
+      ],
+      "hasCardmarketAverageAlternative": false,
+      "hasCardmarketListingLow": false,
+      "avg7": null,
+      "avg30": null,
+      "avg": null
+    },
+    {
+      "key": "edgerunner-s1:053",
+      "reason": "kein_trend-foil",
+      "idProduct": 928555,
+      "candidateIds": [
+        928555
+      ],
+      "hasCardmarketAverageAlternative": false,
+      "hasCardmarketListingLow": false,
+      "avg7": null,
+      "avg30": null,
+      "avg": null
+    },
+    {
+      "key": "edgerunner-s1:054",
+      "reason": "kein_trend-foil",
+      "idProduct": 928556,
+      "candidateIds": [
+        928556
+      ],
+      "hasCardmarketAverageAlternative": false,
+      "hasCardmarketListingLow": false,
+      "avg7": null,
+      "avg30": null,
+      "avg": null
+    },
+    {
+      "key": "showdown-s1:001",
+      "reason": "mehrdeutiger_Sonderdruck",
+      "idProduct": null,
+      "candidateIds": [
+        922604,
+        922606,
+        922609
+      ],
+      "hasCardmarketAverageAlternative": false,
+      "hasCardmarketListingLow": false,
+      "avg7": null,
+      "avg30": null,
+      "avg": null
+    },
+    {
+      "key": "showdown-s1:002",
+      "reason": "mehrdeutiger_Sonderdruck",
+      "idProduct": null,
+      "candidateIds": [
+        922605,
+        922608
+      ],
+      "hasCardmarketAverageAlternative": false,
+      "hasCardmarketListingLow": false,
+      "avg7": null,
+      "avg30": null,
+      "avg": null
+    },
+    {
+      "key": "showdown-s1:003",
+      "reason": "mehrdeutiger_Sonderdruck",
+      "idProduct": null,
+      "candidateIds": [
+        922604,
+        922606,
+        922609
+      ],
+      "hasCardmarketAverageAlternative": false,
+      "hasCardmarketListingLow": false,
+      "avg7": null,
+      "avg30": null,
+      "avg": null
+    },
+    {
+      "key": "showdown-s1:004",
+      "reason": "mehrdeutiger_Sonderdruck",
+      "idProduct": null,
+      "candidateIds": [
+        922605,
+        922608
+      ],
+      "hasCardmarketAverageAlternative": false,
+      "hasCardmarketListingLow": false,
+      "avg7": null,
+      "avg30": null,
+      "avg": null
+    },
+    {
+      "key": "showdown-s1:005",
+      "reason": "mehrdeutiger_Sonderdruck",
+      "idProduct": null,
+      "candidateIds": [
+        922604,
+        922606,
+        922609
+      ],
+      "hasCardmarketAverageAlternative": false,
+      "hasCardmarketListingLow": false,
+      "avg7": null,
+      "avg30": null,
+      "avg": null
+    },
+    {
+      "key": "judge-promos:001",
+      "reason": "kein_trend",
+      "idProduct": 922552,
+      "candidateIds": [
+        922552
+      ],
+      "hasCardmarketAverageAlternative": false,
+      "hasCardmarketListingLow": false,
+      "avg7": null,
+      "avg30": null,
+      "avg": null
+    },
+    {
+      "key": "judge-promos:002",
+      "reason": "kein_trend",
+      "idProduct": 922553,
+      "candidateIds": [
+        922553
+      ],
+      "hasCardmarketAverageAlternative": false,
+      "hasCardmarketListingLow": false,
+      "avg7": null,
+      "avg30": null,
+      "avg": null
+    },
+    {
+      "key": "judge-promos:003",
+      "reason": "kein_trend",
+      "idProduct": 922554,
+      "candidateIds": [
+        922554
+      ],
+      "hasCardmarketAverageAlternative": false,
+      "hasCardmarketListingLow": false,
+      "avg7": null,
+      "avg30": null,
+      "avg": null
+    },
+    {
+      "key": "set1-promos:004a",
+      "reason": "kein_Produkt_match",
+      "idProduct": null,
+      "candidateIds": [],
+      "hasCardmarketAverageAlternative": false,
+      "hasCardmarketListingLow": false,
+      "avg7": null,
+      "avg30": null,
+      "avg": null
+    },
+    {
+      "key": "set1-promos:004b",
+      "reason": "kein_Produkt_match",
+      "idProduct": null,
+      "candidateIds": [],
+      "hasCardmarketAverageAlternative": false,
+      "hasCardmarketListingLow": false,
+      "avg7": null,
+      "avg30": null,
+      "avg": null
+    },
+    {
+      "key": "set1-promos:005",
+      "reason": "mehrdeutiger_Sonderdruck",
+      "idProduct": null,
+      "candidateIds": [
+        904772
+      ],
+      "hasCardmarketAverageAlternative": false,
+      "hasCardmarketListingLow": false,
+      "avg7": null,
+      "avg30": null,
+      "avg": null
+    },
+    {
+      "key": "set1-promos:007",
+      "reason": "mehrdeutiger_Sonderdruck",
+      "idProduct": null,
+      "candidateIds": [
+        904772
+      ],
+      "hasCardmarketAverageAlternative": false,
+      "hasCardmarketListingLow": false,
+      "avg7": null,
+      "avg30": null,
+      "avg": null
+    },
+    {
+      "key": "set1-promos:008",
+      "reason": "kein_trend-foil",
+      "idProduct": 905261,
+      "candidateIds": [
+        905261
+      ],
+      "hasCardmarketAverageAlternative": false,
+      "hasCardmarketListingLow": false,
+      "avg7": null,
+      "avg30": null,
+      "avg": null
+    },
+    {
+      "key": "heist-demo:001",
+      "reason": "kein_trend-foil",
+      "idProduct": 905014,
+      "candidateIds": [
+        905014
+      ],
+      "hasCardmarketAverageAlternative": false,
+      "hasCardmarketListingLow": false,
+      "avg7": null,
+      "avg30": null,
+      "avg": null
+    },
+    {
+      "key": "heist-demo:004",
+      "reason": "kein_trend",
+      "idProduct": 905017,
+      "candidateIds": [
+        905017
+      ],
+      "hasCardmarketAverageAlternative": false,
+      "hasCardmarketListingLow": true,
+      "avg7": null,
+      "avg30": null,
+      "avg": null
+    },
+    {
+      "key": "heist-demo:006",
+      "reason": "kein_trend",
+      "idProduct": 905019,
+      "candidateIds": [
+        905019
+      ],
+      "hasCardmarketAverageAlternative": false,
+      "hasCardmarketListingLow": true,
+      "avg7": null,
+      "avg30": null,
+      "avg": null
+    },
+    {
+      "key": "heist-demo:007",
+      "reason": "kein_trend-foil",
+      "idProduct": 905020,
+      "candidateIds": [
+        905020
+      ],
+      "hasCardmarketAverageAlternative": false,
+      "hasCardmarketListingLow": false,
+      "avg7": null,
+      "avg30": null,
+      "avg": null
+    },
+    {
+      "key": "heist-demo:008",
+      "reason": "kein_trend-foil",
+      "idProduct": 905021,
+      "candidateIds": [
+        905021
+      ],
+      "hasCardmarketAverageAlternative": false,
+      "hasCardmarketListingLow": false,
+      "avg7": null,
+      "avg30": null,
+      "avg": null
+    },
+    {
+      "key": "heist-demo:009",
+      "reason": "kein_trend",
+      "idProduct": 905022,
+      "candidateIds": [
+        905022
+      ],
+      "hasCardmarketAverageAlternative": false,
+      "hasCardmarketListingLow": true,
+      "avg7": null,
+      "avg30": null,
+      "avg": null
+    },
+    {
+      "key": "heist-demo:010",
+      "reason": "kein_trend",
+      "idProduct": 905023,
+      "candidateIds": [
+        905023
+      ],
+      "hasCardmarketAverageAlternative": false,
+      "hasCardmarketListingLow": true,
+      "avg7": null,
+      "avg30": null,
+      "avg": null
+    },
+    {
+      "key": "heist-demo:013",
+      "reason": "kein_trend-foil",
+      "idProduct": 905026,
+      "candidateIds": [
+        905026
+      ],
+      "hasCardmarketAverageAlternative": false,
+      "hasCardmarketListingLow": false,
+      "avg7": null,
+      "avg30": null,
+      "avg": null
+    },
+    {
+      "key": "heist-demo:015",
+      "reason": "kein_trend",
+      "idProduct": 905028,
+      "candidateIds": [
+        905028
+      ],
+      "hasCardmarketAverageAlternative": false,
+      "hasCardmarketListingLow": true,
+      "avg7": null,
+      "avg30": null,
+      "avg": null
+    },
+    {
+      "key": "embracing-demo:001",
+      "reason": "kein_trend-foil",
+      "idProduct": 905000,
+      "candidateIds": [
+        905000
+      ],
+      "hasCardmarketAverageAlternative": false,
+      "hasCardmarketListingLow": false,
+      "avg7": null,
+      "avg30": null,
+      "avg": null
+    },
+    {
+      "key": "embracing-demo:003",
+      "reason": "kein_trend",
+      "idProduct": 905002,
+      "candidateIds": [
+        905002
+      ],
+      "hasCardmarketAverageAlternative": false,
+      "hasCardmarketListingLow": true,
+      "avg7": null,
+      "avg30": null,
+      "avg": null
+    },
+    {
+      "key": "embracing-demo:007",
+      "reason": "kein_trend",
+      "idProduct": 905006,
+      "candidateIds": [
+        905006
+      ],
+      "hasCardmarketAverageAlternative": false,
+      "hasCardmarketListingLow": true,
+      "avg7": null,
+      "avg30": null,
+      "avg": null
+    },
+    {
+      "key": "embracing-demo:008",
+      "reason": "kein_trend-foil",
+      "idProduct": 905007,
+      "candidateIds": [
+        905007
+      ],
+      "hasCardmarketAverageAlternative": false,
+      "hasCardmarketListingLow": false,
+      "avg7": null,
+      "avg30": null,
+      "avg": null
+    },
+    {
+      "key": "embracing-demo:009",
+      "reason": "kein_trend-foil",
+      "idProduct": 905008,
+      "candidateIds": [
+        905008
+      ],
+      "hasCardmarketAverageAlternative": false,
+      "hasCardmarketListingLow": false,
+      "avg7": null,
+      "avg30": null,
+      "avg": null
+    },
+    {
+      "key": "embracing-demo:010",
+      "reason": "kein_trend",
+      "idProduct": 905009,
+      "candidateIds": [
+        905009
+      ],
+      "hasCardmarketAverageAlternative": false,
+      "hasCardmarketListingLow": true,
+      "avg7": null,
+      "avg30": null,
+      "avg": null
+    },
+    {
+      "key": "alpha:α001",
+      "reason": "mehrdeutiger_Sonderdruck",
+      "idProduct": null,
+      "candidateIds": [
+        904915,
+        904975
+      ],
+      "hasCardmarketAverageAlternative": false,
+      "hasCardmarketListingLow": false,
+      "avg7": null,
+      "avg30": null,
+      "avg": null
+    },
+    {
+      "key": "alpha:α002",
+      "reason": "mehrdeutiger_Sonderdruck",
+      "idProduct": null,
+      "candidateIds": [
+        904916,
+        904978
+      ],
+      "hasCardmarketAverageAlternative": false,
+      "hasCardmarketListingLow": false,
+      "avg7": null,
+      "avg30": null,
+      "avg": null
+    },
+    {
+      "key": "alpha:α003",
+      "reason": "mehrdeutiger_Sonderdruck",
+      "idProduct": null,
+      "candidateIds": [
+        904917,
+        904980
+      ],
+      "hasCardmarketAverageAlternative": false,
+      "hasCardmarketListingLow": false,
+      "avg7": null,
+      "avg30": null,
+      "avg": null
+    },
+    {
+      "key": "alpha:α004",
+      "reason": "mehrdeutiger_Sonderdruck",
+      "idProduct": null,
+      "candidateIds": [
+        904919,
+        904970
+      ],
+      "hasCardmarketAverageAlternative": false,
+      "hasCardmarketListingLow": false,
+      "avg7": null,
+      "avg30": null,
+      "avg": null
+    },
+    {
+      "key": "alpha:α005",
+      "reason": "mehrdeutiger_Sonderdruck",
+      "idProduct": null,
+      "candidateIds": [
+        904922,
+        904968
+      ],
+      "hasCardmarketAverageAlternative": false,
+      "hasCardmarketListingLow": false,
+      "avg7": null,
+      "avg30": null,
+      "avg": null
+    },
+    {
+      "key": "alpha:α006",
+      "reason": "mehrdeutiger_Sonderdruck",
+      "idProduct": null,
+      "candidateIds": [
+        904925,
+        904982
+      ],
+      "hasCardmarketAverageAlternative": false,
+      "hasCardmarketListingLow": false,
+      "avg7": null,
+      "avg30": null,
+      "avg": null
+    },
+    {
+      "key": "alpha:α007",
+      "reason": "kein_trend",
+      "idProduct": 904929,
+      "candidateIds": [
+        904929
+      ],
+      "hasCardmarketAverageAlternative": false,
+      "hasCardmarketListingLow": true,
+      "avg7": null,
+      "avg30": null,
+      "avg": null
+    },
+    {
+      "key": "alpha:α012",
+      "reason": "kein_trend",
+      "idProduct": 904937,
+      "candidateIds": [
+        904937
+      ],
+      "hasCardmarketAverageAlternative": false,
+      "hasCardmarketListingLow": true,
+      "avg7": null,
+      "avg30": null,
+      "avg": null
+    },
+    {
+      "key": "alpha:α018",
+      "reason": "kein_trend",
+      "idProduct": 904943,
+      "candidateIds": [
+        904943
+      ],
+      "hasCardmarketAverageAlternative": false,
+      "hasCardmarketListingLow": true,
+      "avg7": null,
+      "avg30": null,
+      "avg": null
+    },
+    {
+      "key": "alpha:α021",
+      "reason": "kein_trend",
+      "idProduct": 904949,
+      "candidateIds": [
+        904949
+      ],
+      "hasCardmarketAverageAlternative": false,
+      "hasCardmarketListingLow": true,
+      "avg7": null,
+      "avg30": null,
+      "avg": null
+    },
+    {
+      "key": "alpha:α024",
+      "reason": "kein_trend",
+      "idProduct": 904955,
+      "candidateIds": [
+        904955
+      ],
+      "hasCardmarketAverageAlternative": false,
+      "hasCardmarketListingLow": true,
+      "avg7": null,
+      "avg30": null,
+      "avg": null
+    },
+    {
+      "key": "alpha:α029",
+      "reason": "mehrdeutiger_Sonderdruck",
+      "idProduct": null,
+      "candidateIds": [
+        904922,
+        904968
+      ],
+      "hasCardmarketAverageAlternative": false,
+      "hasCardmarketListingLow": false,
+      "avg7": null,
+      "avg30": null,
+      "avg": null
+    },
+    {
+      "key": "alpha:α030",
+      "reason": "mehrdeutiger_Sonderdruck",
+      "idProduct": null,
+      "candidateIds": [
+        904919,
+        904970
+      ],
+      "hasCardmarketAverageAlternative": false,
+      "hasCardmarketListingLow": false,
+      "avg7": null,
+      "avg30": null,
+      "avg": null
+    },
+    {
+      "key": "alpha:α031",
+      "reason": "mehrdeutiger_Sonderdruck",
+      "idProduct": null,
+      "candidateIds": [
+        904915,
+        904975
+      ],
+      "hasCardmarketAverageAlternative": false,
+      "hasCardmarketListingLow": false,
+      "avg7": null,
+      "avg30": null,
+      "avg": null
+    },
+    {
+      "key": "alpha:α032",
+      "reason": "mehrdeutiger_Sonderdruck",
+      "idProduct": null,
+      "candidateIds": [
+        904916,
+        904978
+      ],
+      "hasCardmarketAverageAlternative": false,
+      "hasCardmarketListingLow": false,
+      "avg7": null,
+      "avg30": null,
+      "avg": null
+    },
+    {
+      "key": "alpha:α033",
+      "reason": "mehrdeutiger_Sonderdruck",
+      "idProduct": null,
+      "candidateIds": [
+        904917,
+        904980
+      ],
+      "hasCardmarketAverageAlternative": false,
+      "hasCardmarketListingLow": false,
+      "avg7": null,
+      "avg30": null,
+      "avg": null
+    },
+    {
+      "key": "alpha:α034",
+      "reason": "mehrdeutiger_Sonderdruck",
+      "idProduct": null,
+      "candidateIds": [
+        904925,
+        904982
+      ],
+      "hasCardmarketAverageAlternative": false,
+      "hasCardmarketListingLow": false,
+      "avg7": null,
+      "avg30": null,
+      "avg": null
+    },
+    {
+      "key": "edgerunner-s1:028",
+      "reason": "kein_trend-foil",
+      "idProduct": 928529,
+      "candidateIds": [
+        928529
+      ],
+      "hasCardmarketAverageAlternative": false,
+      "hasCardmarketListingLow": false,
+      "avg7": null,
+      "avg30": null,
+      "avg": null
+    },
+    {
+      "key": "edgerunner-s1:055",
+      "reason": "kein_trend-foil",
+      "idProduct": 928557,
+      "candidateIds": [
+        928557
+      ],
+      "hasCardmarketAverageAlternative": false,
+      "hasCardmarketListingLow": false,
+      "avg7": null,
+      "avg30": null,
+      "avg": null
+    },
+    {
+      "key": "set1-promos:001",
+      "reason": "mehrdeutiger_Sonderdruck",
+      "idProduct": null,
+      "candidateIds": [
+        904772
+      ],
+      "hasCardmarketAverageAlternative": false,
+      "hasCardmarketListingLow": false,
+      "avg7": null,
+      "avg30": null,
+      "avg": null
+    },
+    {
+      "key": "set1-promos:002",
+      "reason": "kein_Produkt_match",
+      "idProduct": null,
+      "candidateIds": [],
+      "hasCardmarketAverageAlternative": false,
+      "hasCardmarketListingLow": false,
+      "avg7": null,
+      "avg30": null,
+      "avg": null
+    },
+    {
+      "key": "set1-promos:003",
+      "reason": "kein_Produkt_match",
+      "idProduct": null,
+      "candidateIds": [],
+      "hasCardmarketAverageAlternative": false,
+      "hasCardmarketListingLow": false,
+      "avg7": null,
+      "avg30": null,
+      "avg": null
+    },
+    {
+      "key": "burn-bright:028",
+      "reason": "set_ohne_verifizierte_Cardmarket_Expansion",
+      "idProduct": null,
+      "candidateIds": [],
+      "hasCardmarketAverageAlternative": false,
+      "hasCardmarketListingLow": false,
+      "avg7": null,
+      "avg30": null,
+      "avg": null
+    },
+    {
+      "key": "burn-bright:057",
+      "reason": "set_ohne_verifizierte_Cardmarket_Expansion",
+      "idProduct": null,
+      "candidateIds": [],
+      "hasCardmarketAverageAlternative": false,
+      "hasCardmarketListingLow": false,
+      "avg7": null,
+      "avg30": null,
+      "avg": null
+    },
+    {
+      "key": "burn-bright:017",
+      "reason": "set_ohne_verifizierte_Cardmarket_Expansion",
+      "idProduct": null,
+      "candidateIds": [],
+      "hasCardmarketAverageAlternative": false,
+      "hasCardmarketListingLow": false,
+      "avg7": null,
+      "avg30": null,
+      "avg": null
+    },
+    {
+      "key": "burn-bright:043",
+      "reason": "set_ohne_verifizierte_Cardmarket_Expansion",
+      "idProduct": null,
+      "candidateIds": [],
+      "hasCardmarketAverageAlternative": false,
+      "hasCardmarketListingLow": false,
+      "avg7": null,
+      "avg30": null,
+      "avg": null
+    },
+    {
+      "key": "burn-bright:083",
+      "reason": "set_ohne_verifizierte_Cardmarket_Expansion",
+      "idProduct": null,
+      "candidateIds": [],
+      "hasCardmarketAverageAlternative": false,
+      "hasCardmarketListingLow": false,
+      "avg7": null,
+      "avg30": null,
+      "avg": null
+    },
+    {
+      "key": "burn-bright:126",
+      "reason": "set_ohne_verifizierte_Cardmarket_Expansion",
+      "idProduct": null,
+      "candidateIds": [],
+      "hasCardmarketAverageAlternative": false,
+      "hasCardmarketListingLow": false,
+      "avg7": null,
+      "avg30": null,
+      "avg": null
+    },
+    {
+      "key": "alpha:αN001",
+      "reason": "kein_trend",
+      "idProduct": 904914,
+      "candidateIds": [
+        904914
+      ],
+      "hasCardmarketAverageAlternative": false,
+      "hasCardmarketListingLow": false,
+      "avg7": null,
+      "avg30": null,
+      "avg": null
+    }
+  ],
+  "note": "Asking/listing prices are NOT valuations and will not be substituted for trend. Alternatives listed only for audit."
+}

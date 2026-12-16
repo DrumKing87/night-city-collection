@@ -1,6 +1,11 @@
 {
   "alreadySavedPriceRecords": 508,
   "bySet": {
+    "alpha": {
+      "kein_trend": 6,
+      "mehrdeutiger_Sonderdruck": 12,
+      "mit_preis": 17
+    },
     "boxtopper-beta": {
       "mit_preis": 6
     },
@@ -9,6 +14,10 @@
     },
     "brawl-s1": {
       "mit_preis": 37
+    },
+    "edgerunner-s1": {
+      "kein_trend-foil": 27,
+      "mehrdeutiger_Sonderdruck": 28
     },
     "embracing-beta": {
       "mit_preis": 20
@@ -44,9 +53,9 @@
       "mit_preis": 11
     },
     "set1-promos": {
-      "kein_Produkt_match": 2,
+      "kein_Produkt_match": 4,
       "kein_trend-foil": 1,
-      "mehrdeutiger_Sonderdruck": 2,
+      "mehrdeutiger_Sonderdruck": 3,
       "mit_preis": 1
     },
     "showdown-s1": {
@@ -59,11 +68,11 @@
       "mit_preis": 172
     }
   },
-  "generatedAt": "2026-12-16T14:51:50+00:00",
-  "newOrUpdatedPrices": 0,
-  "savedPriceRecordsAfterUpdate": 508,
+  "generatedAt": "2026-12-16T20:27:00+00:00",
+  "newOrUpdatedPrices": 17,
+  "savedPriceRecordsAfterUpdate": 525,
   "sourceAsOf": "2026-12-16",
-  "total": 591,
+  "total": 637,
   "unresolved": [
     {
       "candidateProductIds": [],
@@ -82,428 +91,622 @@
       "reason": "kein_Produkt_match"
     },
     {
-      "candidateProductIds": [],
+      "candidateProductIds": [
+        928501
+      ],
       "finish": "Holo",
-      "idProduct": null,
+      "idProduct": 928501,
       "key": "edgerunner-s1:001",
       "name": "Royce: Don't Call Me Simon",
-      "reason": "set_ohne_verifizierte_Cardmarket_Expansion"
+      "reason": "kein_trend-foil"
     },
     {
-      "candidateProductIds": [],
+      "candidateProductIds": [
+        928502
+      ],
       "finish": "Holo",
-      "idProduct": null,
+      "idProduct": 928502,
       "key": "edgerunner-s1:002",
       "name": "Field Operator",
-      "reason": "set_ohne_verifizierte_Cardmarket_Expansion"
+      "reason": "kein_trend-foil"
     },
     {
-      "candidateProductIds": [],
+      "candidateProductIds": [
+        928503
+      ],
       "finish": "Holo",
-      "idProduct": null,
+      "idProduct": 928503,
       "key": "edgerunner-s1:003",
       "name": "Riding Nomad",
-      "reason": "set_ohne_verifizierte_Cardmarket_Expansion"
+      "reason": "kein_trend-foil"
     },
     {
-      "candidateProductIds": [],
+      "candidateProductIds": [
+        928504,
+        928508
+      ],
       "finish": "Holo",
       "idProduct": null,
       "key": "edgerunner-s1:004",
       "name": "Industrial Assembly",
-      "reason": "set_ohne_verifizierte_Cardmarket_Expansion"
+      "reason": "mehrdeutiger_Sonderdruck"
     },
     {
-      "candidateProductIds": [],
+      "candidateProductIds": [
+        928505,
+        928509
+      ],
       "finish": "Holo",
       "idProduct": null,
       "key": "edgerunner-s1:005",
       "name": "Afterparty at Lizzie's",
-      "reason": "set_ohne_verifizierte_Cardmarket_Expansion"
+      "reason": "mehrdeutiger_Sonderdruck"
     },
     {
-      "candidateProductIds": [],
+      "candidateProductIds": [
+        928506,
+        928510
+      ],
       "finish": "Holo",
       "idProduct": null,
       "key": "edgerunner-s1:006",
       "name": "Peace Offering",
-      "reason": "set_ohne_verifizierte_Cardmarket_Expansion"
+      "reason": "mehrdeutiger_Sonderdruck"
     },
     {
-      "candidateProductIds": [],
+      "candidateProductIds": [
+        928507,
+        928511
+      ],
       "finish": "Holo",
       "idProduct": null,
       "key": "edgerunner-s1:007",
       "name": "Trust No One",
-      "reason": "set_ohne_verifizierte_Cardmarket_Expansion"
+      "reason": "mehrdeutiger_Sonderdruck"
     },
     {
-      "candidateProductIds": [],
+      "candidateProductIds": [
+        928504,
+        928508
+      ],
       "finish": "Holo",
       "idProduct": null,
       "key": "edgerunner-s1:008",
       "name": "Industrial Assembly",
-      "reason": "set_ohne_verifizierte_Cardmarket_Expansion"
+      "reason": "mehrdeutiger_Sonderdruck"
     },
     {
-      "candidateProductIds": [],
+      "candidateProductIds": [
+        928505,
+        928509
+      ],
       "finish": "Holo",
       "idProduct": null,
       "key": "edgerunner-s1:009",
       "name": "Afterparty at Lizzie's",
-      "reason": "set_ohne_verifizierte_Cardmarket_Expansion"
+      "reason": "mehrdeutiger_Sonderdruck"
     },
     {
-      "candidateProductIds": [],
+      "candidateProductIds": [
+        928506,
+        928510
+      ],
       "finish": "Holo",
       "idProduct": null,
       "key": "edgerunner-s1:010",
       "name": "Peace Offering",
-      "reason": "set_ohne_verifizierte_Cardmarket_Expansion"
+      "reason": "mehrdeutiger_Sonderdruck"
     },
     {
-      "candidateProductIds": [],
+      "candidateProductIds": [
+        928507,
+        928511
+      ],
       "finish": "Holo",
       "idProduct": null,
       "key": "edgerunner-s1:011",
       "name": "Trust No One",
-      "reason": "set_ohne_verifizierte_Cardmarket_Expansion"
+      "reason": "mehrdeutiger_Sonderdruck"
     },
     {
-      "candidateProductIds": [],
+      "candidateProductIds": [
+        928512,
+        928516,
+        928521,
+        928525,
+        928531
+      ],
       "finish": "Holo",
       "idProduct": null,
       "key": "edgerunner-s1:012",
       "name": "Dexter DeShawn: Off the Grid",
-      "reason": "set_ohne_verifizierte_Cardmarket_Expansion"
+      "reason": "mehrdeutiger_Sonderdruck"
     },
     {
-      "candidateProductIds": [],
+      "candidateProductIds": [
+        928513,
+        928517,
+        928522,
+        928526,
+        928534
+      ],
       "finish": "Holo",
       "idProduct": null,
       "key": "edgerunner-s1:013",
       "name": "V: Streetkid",
-      "reason": "set_ohne_verifizierte_Cardmarket_Expansion"
+      "reason": "mehrdeutiger_Sonderdruck"
     },
     {
-      "candidateProductIds": [],
+      "candidateProductIds": [
+        928514,
+        928518,
+        928523,
+        928527,
+        928539
+      ],
       "finish": "Holo",
       "idProduct": null,
       "key": "edgerunner-s1:014",
       "name": "Muamar Reyes: El Capitán",
-      "reason": "set_ohne_verifizierte_Cardmarket_Expansion"
+      "reason": "mehrdeutiger_Sonderdruck"
     },
     {
-      "candidateProductIds": [],
+      "candidateProductIds": [
+        928515,
+        928519,
+        928524,
+        928528,
+        928553
+      ],
       "finish": "Holo",
       "idProduct": null,
       "key": "edgerunner-s1:015",
       "name": "Judy Álvarez: Braindance Maestro",
-      "reason": "set_ohne_verifizierte_Cardmarket_Expansion"
+      "reason": "mehrdeutiger_Sonderdruck"
     },
     {
-      "candidateProductIds": [],
+      "candidateProductIds": [
+        928512,
+        928516,
+        928521,
+        928525,
+        928531
+      ],
       "finish": "Holo",
       "idProduct": null,
       "key": "edgerunner-s1:016",
       "name": "Dexter DeShawn: Off the Grid",
-      "reason": "set_ohne_verifizierte_Cardmarket_Expansion"
+      "reason": "mehrdeutiger_Sonderdruck"
     },
     {
-      "candidateProductIds": [],
+      "candidateProductIds": [
+        928513,
+        928517,
+        928522,
+        928526,
+        928534
+      ],
       "finish": "Holo",
       "idProduct": null,
       "key": "edgerunner-s1:017",
       "name": "V: Streetkid",
-      "reason": "set_ohne_verifizierte_Cardmarket_Expansion"
+      "reason": "mehrdeutiger_Sonderdruck"
     },
     {
-      "candidateProductIds": [],
+      "candidateProductIds": [
+        928514,
+        928518,
+        928523,
+        928527,
+        928539
+      ],
       "finish": "Holo",
       "idProduct": null,
       "key": "edgerunner-s1:018",
       "name": "Muamar Reyes: El Capitán",
-      "reason": "set_ohne_verifizierte_Cardmarket_Expansion"
+      "reason": "mehrdeutiger_Sonderdruck"
     },
     {
-      "candidateProductIds": [],
+      "candidateProductIds": [
+        928515,
+        928519,
+        928524,
+        928528,
+        928553
+      ],
       "finish": "Holo",
       "idProduct": null,
       "key": "edgerunner-s1:019",
       "name": "Judy Álvarez: Braindance Maestro",
-      "reason": "set_ohne_verifizierte_Cardmarket_Expansion"
+      "reason": "mehrdeutiger_Sonderdruck"
     },
     {
-      "candidateProductIds": [],
+      "candidateProductIds": [
+        928512,
+        928516,
+        928521,
+        928525,
+        928531
+      ],
       "finish": "Holo",
       "idProduct": null,
       "key": "edgerunner-s1:020",
       "name": "Dexter DeShawn: Off the Grid",
-      "reason": "set_ohne_verifizierte_Cardmarket_Expansion"
+      "reason": "mehrdeutiger_Sonderdruck"
     },
     {
-      "candidateProductIds": [],
+      "candidateProductIds": [
+        928513,
+        928517,
+        928522,
+        928526,
+        928534
+      ],
       "finish": "Holo",
       "idProduct": null,
       "key": "edgerunner-s1:021",
       "name": "V: Streetkid",
-      "reason": "set_ohne_verifizierte_Cardmarket_Expansion"
+      "reason": "mehrdeutiger_Sonderdruck"
     },
     {
-      "candidateProductIds": [],
+      "candidateProductIds": [
+        928514,
+        928518,
+        928523,
+        928527,
+        928539
+      ],
       "finish": "Holo",
       "idProduct": null,
       "key": "edgerunner-s1:022",
       "name": "Muamar Reyes: El Capitán",
-      "reason": "set_ohne_verifizierte_Cardmarket_Expansion"
+      "reason": "mehrdeutiger_Sonderdruck"
     },
     {
-      "candidateProductIds": [],
+      "candidateProductIds": [
+        928515,
+        928519,
+        928524,
+        928528,
+        928553
+      ],
       "finish": "Holo",
       "idProduct": null,
       "key": "edgerunner-s1:023",
       "name": "Judy Álvarez: Braindance Maestro",
-      "reason": "set_ohne_verifizierte_Cardmarket_Expansion"
+      "reason": "mehrdeutiger_Sonderdruck"
     },
     {
-      "candidateProductIds": [],
+      "candidateProductIds": [
+        928512,
+        928516,
+        928521,
+        928525,
+        928531
+      ],
       "finish": "Holo",
       "idProduct": null,
       "key": "edgerunner-s1:024",
       "name": "Dexter DeShawn: Off the Grid",
-      "reason": "set_ohne_verifizierte_Cardmarket_Expansion"
+      "reason": "mehrdeutiger_Sonderdruck"
     },
     {
-      "candidateProductIds": [],
+      "candidateProductIds": [
+        928513,
+        928517,
+        928522,
+        928526,
+        928534
+      ],
       "finish": "Holo",
       "idProduct": null,
       "key": "edgerunner-s1:025",
       "name": "V: Streetkid",
-      "reason": "set_ohne_verifizierte_Cardmarket_Expansion"
+      "reason": "mehrdeutiger_Sonderdruck"
     },
     {
-      "candidateProductIds": [],
+      "candidateProductIds": [
+        928514,
+        928518,
+        928523,
+        928527,
+        928539
+      ],
       "finish": "Holo",
       "idProduct": null,
       "key": "edgerunner-s1:026",
       "name": "Muamar Reyes: El Capitán",
-      "reason": "set_ohne_verifizierte_Cardmarket_Expansion"
+      "reason": "mehrdeutiger_Sonderdruck"
     },
     {
-      "candidateProductIds": [],
+      "candidateProductIds": [
+        928515,
+        928519,
+        928524,
+        928528,
+        928553
+      ],
       "finish": "Holo",
       "idProduct": null,
       "key": "edgerunner-s1:027",
       "name": "Judy Álvarez: Braindance Maestro",
-      "reason": "set_ohne_verifizierte_Cardmarket_Expansion"
+      "reason": "mehrdeutiger_Sonderdruck"
     },
     {
-      "candidateProductIds": [],
+      "candidateProductIds": [
+        928530
+      ],
       "finish": "Holo",
-      "idProduct": null,
+      "idProduct": 928530,
       "key": "edgerunner-s1:029",
       "name": "Adam Smasher: Ender of Legends",
-      "reason": "set_ohne_verifizierte_Cardmarket_Expansion"
+      "reason": "kein_trend-foil"
     },
     {
-      "candidateProductIds": [],
+      "candidateProductIds": [
+        928512,
+        928516,
+        928521,
+        928525,
+        928531
+      ],
       "finish": "Holo",
       "idProduct": null,
       "key": "edgerunner-s1:030",
       "name": "Dexter DeShawn: Off the Grid",
-      "reason": "set_ohne_verifizierte_Cardmarket_Expansion"
+      "reason": "mehrdeutiger_Sonderdruck"
     },
     {
-      "candidateProductIds": [],
+      "candidateProductIds": [
+        928532
+      ],
       "finish": "Holo",
-      "idProduct": null,
+      "idProduct": 928532,
       "key": "edgerunner-s1:031",
       "name": "Johnny Silverhand: Rocking Renegade",
-      "reason": "set_ohne_verifizierte_Cardmarket_Expansion"
+      "reason": "kein_trend-foil"
     },
     {
-      "candidateProductIds": [],
+      "candidateProductIds": [
+        928533
+      ],
       "finish": "Holo",
-      "idProduct": null,
+      "idProduct": 928533,
       "key": "edgerunner-s1:032",
       "name": "Royce: Psycho on the Edge",
-      "reason": "set_ohne_verifizierte_Cardmarket_Expansion"
+      "reason": "kein_trend-foil"
     },
     {
-      "candidateProductIds": [],
+      "candidateProductIds": [
+        928513,
+        928517,
+        928522,
+        928526,
+        928534
+      ],
       "finish": "Holo",
       "idProduct": null,
       "key": "edgerunner-s1:033",
       "name": "V: Streetkid",
-      "reason": "set_ohne_verifizierte_Cardmarket_Expansion"
+      "reason": "mehrdeutiger_Sonderdruck"
     },
     {
-      "candidateProductIds": [],
+      "candidateProductIds": [
+        928536
+      ],
       "finish": "Holo",
-      "idProduct": null,
+      "idProduct": 928536,
       "key": "edgerunner-s1:034",
       "name": "Yorinobu Arasaka: Embracing Destruction",
-      "reason": "set_ohne_verifizierte_Cardmarket_Expansion"
+      "reason": "kein_trend-foil"
     },
     {
-      "candidateProductIds": [],
+      "candidateProductIds": [
+        928537
+      ],
       "finish": "Holo",
-      "idProduct": null,
+      "idProduct": 928537,
       "key": "edgerunner-s1:035",
       "name": "Dum Dum: Maelstrom Triggerman",
-      "reason": "set_ohne_verifizierte_Cardmarket_Expansion"
+      "reason": "kein_trend-foil"
     },
     {
-      "candidateProductIds": [],
+      "candidateProductIds": [
+        928538
+      ],
       "finish": "Holo",
-      "idProduct": null,
+      "idProduct": 928538,
       "key": "edgerunner-s1:036",
       "name": "Kerry Eurodyne: Axe, Attitude, Audience",
-      "reason": "set_ohne_verifizierte_Cardmarket_Expansion"
+      "reason": "kein_trend-foil"
     },
     {
-      "candidateProductIds": [],
+      "candidateProductIds": [
+        928514,
+        928518,
+        928523,
+        928527,
+        928539
+      ],
       "finish": "Holo",
       "idProduct": null,
       "key": "edgerunner-s1:037",
       "name": "Muamar Reyes: El Capitán",
-      "reason": "set_ohne_verifizierte_Cardmarket_Expansion"
+      "reason": "mehrdeutiger_Sonderdruck"
     },
     {
-      "candidateProductIds": [],
+      "candidateProductIds": [
+        928540
+      ],
       "finish": "Holo",
-      "idProduct": null,
+      "idProduct": 928540,
       "key": "edgerunner-s1:038",
       "name": "River Ward: Detective on the Hunt",
-      "reason": "set_ohne_verifizierte_Cardmarket_Expansion"
+      "reason": "kein_trend-foil"
     },
     {
-      "candidateProductIds": [],
+      "candidateProductIds": [
+        928541
+      ],
       "finish": "Holo",
-      "idProduct": null,
+      "idProduct": 928541,
       "key": "edgerunner-s1:039",
       "name": "Rogue Amendiares: Preem Solo",
-      "reason": "set_ohne_verifizierte_Cardmarket_Expansion"
+      "reason": "kein_trend-foil"
     },
     {
-      "candidateProductIds": [],
+      "candidateProductIds": [
+        928542
+      ],
       "finish": "Holo",
-      "idProduct": null,
+      "idProduct": 928542,
       "key": "edgerunner-s1:040",
       "name": "Viktor Vektor: Sit Down and Relax",
-      "reason": "set_ohne_verifizierte_Cardmarket_Expansion"
+      "reason": "kein_trend-foil"
     },
     {
-      "candidateProductIds": [],
+      "candidateProductIds": [
+        928543
+      ],
       "finish": "Holo",
-      "idProduct": null,
+      "idProduct": 928543,
       "key": "edgerunner-s1:041",
       "name": "Goro Takemura: Hands Unclean",
-      "reason": "set_ohne_verifizierte_Cardmarket_Expansion"
+      "reason": "kein_trend-foil"
     },
     {
-      "candidateProductIds": [],
+      "candidateProductIds": [
+        928544
+      ],
       "finish": "Holo",
-      "idProduct": null,
+      "idProduct": 928544,
       "key": "edgerunner-s1:042",
       "name": "Goro Takemura: Vengeful Bodyguard",
-      "reason": "set_ohne_verifizierte_Cardmarket_Expansion"
+      "reason": "kein_trend-foil"
     },
     {
-      "candidateProductIds": [],
+      "candidateProductIds": [
+        928545
+      ],
       "finish": "Holo",
-      "idProduct": null,
+      "idProduct": 928545,
       "key": "edgerunner-s1:043",
       "name": "Hanako Arasaka: Daughter of the Emperor",
-      "reason": "set_ohne_verifizierte_Cardmarket_Expansion"
+      "reason": "kein_trend-foil"
     },
     {
-      "candidateProductIds": [],
+      "candidateProductIds": [
+        928546
+      ],
       "finish": "Holo",
-      "idProduct": null,
+      "idProduct": 928546,
       "key": "edgerunner-s1:044",
       "name": "Jackie Welles: Mama's Favorite",
-      "reason": "set_ohne_verifizierte_Cardmarket_Expansion"
+      "reason": "kein_trend-foil"
     },
     {
-      "candidateProductIds": [],
+      "candidateProductIds": [
+        928547
+      ],
       "finish": "Holo",
-      "idProduct": null,
+      "idProduct": 928547,
       "key": "edgerunner-s1:045",
       "name": "Padre: Man of the Cross",
-      "reason": "set_ohne_verifizierte_Cardmarket_Expansion"
+      "reason": "kein_trend-foil"
     },
     {
-      "candidateProductIds": [],
+      "candidateProductIds": [
+        928548
+      ],
       "finish": "Holo",
-      "idProduct": null,
+      "idProduct": 928548,
       "key": "edgerunner-s1:046",
       "name": "Panam Palmer: Nomad Cavalry",
-      "reason": "set_ohne_verifizierte_Cardmarket_Expansion"
+      "reason": "kein_trend-foil"
     },
     {
-      "candidateProductIds": [],
+      "candidateProductIds": [
+        928549
+      ],
       "finish": "Holo",
-      "idProduct": null,
+      "idProduct": 928549,
       "key": "edgerunner-s1:047",
       "name": "Saburo Arasaka: Stubborn Patriarch",
-      "reason": "set_ohne_verifizierte_Cardmarket_Expansion"
+      "reason": "kein_trend-foil"
     },
     {
-      "candidateProductIds": [],
+      "candidateProductIds": [
+        928550
+      ],
       "finish": "Holo",
-      "idProduct": null,
+      "idProduct": 928550,
       "key": "edgerunner-s1:048",
       "name": "Alt Cunningham: Soulkiller Architect",
-      "reason": "set_ohne_verifizierte_Cardmarket_Expansion"
+      "reason": "kein_trend-foil"
     },
     {
-      "candidateProductIds": [],
+      "candidateProductIds": [
+        928551
+      ],
       "finish": "Holo",
-      "idProduct": null,
+      "idProduct": 928551,
       "key": "edgerunner-s1:049",
       "name": "Evelyn Parker: Beautiful Enigma",
-      "reason": "set_ohne_verifizierte_Cardmarket_Expansion"
+      "reason": "kein_trend-foil"
     },
     {
-      "candidateProductIds": [],
+      "candidateProductIds": [
+        928552
+      ],
       "finish": "Holo",
-      "idProduct": null,
+      "idProduct": 928552,
       "key": "edgerunner-s1:050",
       "name": "Jackie Welles: Pour One Out For Me",
-      "reason": "set_ohne_verifizierte_Cardmarket_Expansion"
+      "reason": "kein_trend-foil"
     },
     {
-      "candidateProductIds": [],
+      "candidateProductIds": [
+        928515,
+        928519,
+        928524,
+        928528,
+        928553
+      ],
       "finish": "Holo",
       "idProduct": null,
       "key": "edgerunner-s1:051",
       "name": "Judy Álvarez: Braindance Maestro",
-      "reason": "set_ohne_verifizierte_Cardmarket_Expansion"
+      "reason": "mehrdeutiger_Sonderdruck"
     },
     {
-      "candidateProductIds": [],
+      "candidateProductIds": [
+        928554
+      ],
       "finish": "Holo",
-      "idProduct": null,
+      "idProduct": 928554,
       "key": "edgerunner-s1:052",
       "name": "Sasha Yakovleva: Won't Let You Down",
-      "reason": "set_ohne_verifizierte_Cardmarket_Expansion"
+      "reason": "kein_trend-foil"
     },
     {
-      "candidateProductIds": [],
+      "candidateProductIds": [
+        928555
+      ],
       "finish": "Holo",
-      "idProduct": null,
+      "idProduct": 928555,
       "key": "edgerunner-s1:053",
       "name": "V: Corporate Exile",
-      "reason": "set_ohne_verifizierte_Cardmarket_Expansion"
+      "reason": "kein_trend-foil"
     },
     {
-      "candidateProductIds": [],
+      "candidateProductIds": [
+        928556
+      ],
       "finish": "Holo",
-      "idProduct": null,
+      "idProduct": 928556,
       "key": "edgerunner-s1:054",
       "name": "Wakako Okada: Peace and Harmony",
-      "reason": "set_ohne_verifizierte_Cardmarket_Expansion"
+      "reason": "kein_trend-foil"
     },
     {
       "candidateProductIds": [
@@ -788,8 +991,294 @@
       "key": "embracing-demo:010",
       "name": "Corpo Security",
       "reason": "kein_trend"
+    },
+    {
+      "candidateProductIds": [
+        904915,
+        904975
+      ],
+      "finish": "Normal",
+      "idProduct": null,
+      "key": "alpha:α001",
+      "name": "Yorinobu Arasaka: Embracing Destruction",
+      "reason": "mehrdeutiger_Sonderdruck"
+    },
+    {
+      "candidateProductIds": [
+        904916,
+        904978
+      ],
+      "finish": "Normal",
+      "idProduct": null,
+      "key": "alpha:α002",
+      "name": "Jackie Welles: Pour One Out For Me",
+      "reason": "mehrdeutiger_Sonderdruck"
+    },
+    {
+      "candidateProductIds": [
+        904917,
+        904980
+      ],
+      "finish": "Normal",
+      "idProduct": null,
+      "key": "alpha:α003",
+      "name": "V: Corporate Exile",
+      "reason": "mehrdeutiger_Sonderdruck"
+    },
+    {
+      "candidateProductIds": [
+        904919,
+        904970
+      ],
+      "finish": "Normal",
+      "idProduct": null,
+      "key": "alpha:α004",
+      "name": "Goro Takemura: Hands Unclean",
+      "reason": "mehrdeutiger_Sonderdruck"
+    },
+    {
+      "candidateProductIds": [
+        904922,
+        904968
+      ],
+      "finish": "Normal",
+      "idProduct": null,
+      "key": "alpha:α005",
+      "name": "Saburo Arasaka: Stubborn Patriarch",
+      "reason": "mehrdeutiger_Sonderdruck"
+    },
+    {
+      "candidateProductIds": [
+        904925,
+        904982
+      ],
+      "finish": "Normal",
+      "idProduct": null,
+      "key": "alpha:α006",
+      "name": "Viktor Vektor: Sit Down and Relax",
+      "reason": "mehrdeutiger_Sonderdruck"
+    },
+    {
+      "candidateProductIds": [
+        904929
+      ],
+      "finish": "Normal",
+      "idProduct": 904929,
+      "key": "alpha:α007",
+      "name": "Armored Minotaur",
+      "reason": "kein_trend"
+    },
+    {
+      "candidateProductIds": [
+        904937
+      ],
+      "finish": "Normal",
+      "idProduct": 904937,
+      "key": "alpha:α012",
+      "name": "MT0D12 Flathead",
+      "reason": "kein_trend"
+    },
+    {
+      "candidateProductIds": [
+        904943
+      ],
+      "finish": "Normal",
+      "idProduct": 904943,
+      "key": "alpha:α018",
+      "name": "Goro Takemura: Losing His Way",
+      "reason": "kein_trend"
+    },
+    {
+      "candidateProductIds": [
+        904949
+      ],
+      "finish": "Normal",
+      "idProduct": 904949,
+      "key": "alpha:α021",
+      "name": "Industrial Assembly",
+      "reason": "kein_trend"
+    },
+    {
+      "candidateProductIds": [
+        904955
+      ],
+      "finish": "Normal",
+      "idProduct": 904955,
+      "key": "alpha:α024",
+      "name": "Sandevistan",
+      "reason": "kein_trend"
+    },
+    {
+      "candidateProductIds": [
+        904922,
+        904968
+      ],
+      "finish": "Holo",
+      "idProduct": null,
+      "key": "alpha:α029",
+      "name": "Saburo Arasaka: Stubborn Patriarch",
+      "reason": "mehrdeutiger_Sonderdruck"
+    },
+    {
+      "candidateProductIds": [
+        904919,
+        904970
+      ],
+      "finish": "Holo",
+      "idProduct": null,
+      "key": "alpha:α030",
+      "name": "Goro Takemura: Hands Unclean",
+      "reason": "mehrdeutiger_Sonderdruck"
+    },
+    {
+      "candidateProductIds": [
+        904915,
+        904975
+      ],
+      "finish": "Holo",
+      "idProduct": null,
+      "key": "alpha:α031",
+      "name": "Yorinobu Arasaka: Embracing Destruction",
+      "reason": "mehrdeutiger_Sonderdruck"
+    },
+    {
+      "candidateProductIds": [
+        904916,
+        904978
+      ],
+      "finish": "Holo",
+      "idProduct": null,
+      "key": "alpha:α032",
+      "name": "Jackie Welles: Pour One Out For Me",
+      "reason": "mehrdeutiger_Sonderdruck"
+    },
+    {
+      "candidateProductIds": [
+        904917,
+        904980
+      ],
+      "finish": "Holo",
+      "idProduct": null,
+      "key": "alpha:α033",
+      "name": "V: Corporate Exile",
+      "reason": "mehrdeutiger_Sonderdruck"
+    },
+    {
+      "candidateProductIds": [
+        904925,
+        904982
+      ],
+      "finish": "Holo",
+      "idProduct": null,
+      "key": "alpha:α034",
+      "name": "Viktor Vektor: Sit Down and Relax",
+      "reason": "mehrdeutiger_Sonderdruck"
+    },
+    {
+      "candidateProductIds": [
+        928529
+      ],
+      "finish": "Holo",
+      "idProduct": 928529,
+      "key": "edgerunner-s1:028",
+      "name": "Lucyna Kushinada: Fresh Beginnings",
+      "reason": "kein_trend-foil"
+    },
+    {
+      "candidateProductIds": [
+        928557
+      ],
+      "finish": "Holo",
+      "idProduct": 928557,
+      "key": "edgerunner-s1:055",
+      "name": "Guts: Rebecca's Carnage",
+      "reason": "kein_trend-foil"
+    },
+    {
+      "candidateProductIds": [
+        904772
+      ],
+      "finish": "Holo",
+      "idProduct": null,
+      "key": "set1-promos:001",
+      "name": "Rebecca: Having a Moment",
+      "reason": "mehrdeutiger_Sonderdruck"
+    },
+    {
+      "candidateProductIds": [],
+      "finish": "Holo",
+      "idProduct": null,
+      "key": "set1-promos:002",
+      "name": "V: Streetkid",
+      "reason": "kein_Produkt_match"
+    },
+    {
+      "candidateProductIds": [],
+      "finish": "Holo",
+      "idProduct": null,
+      "key": "set1-promos:003",
+      "name": "David Martinez: Built Different",
+      "reason": "kein_Produkt_match"
+    },
+    {
+      "candidateProductIds": [],
+      "finish": "Vorschau",
+      "idProduct": null,
+      "key": "burn-bright:028",
+      "name": "Zhuo: Maine's Answer",
+      "reason": "set_ohne_verifizierte_Cardmarket_Expansion"
+    },
+    {
+      "candidateProductIds": [],
+      "finish": "Vorschau",
+      "idProduct": null,
+      "key": "burn-bright:057",
+      "name": "Wired Reaver",
+      "reason": "set_ohne_verifizierte_Cardmarket_Expansion"
+    },
+    {
+      "candidateProductIds": [],
+      "finish": "Holo",
+      "idProduct": null,
+      "key": "burn-bright:017",
+      "name": "Rebecca: Guns and Giggles",
+      "reason": "set_ohne_verifizierte_Cardmarket_Expansion"
+    },
+    {
+      "candidateProductIds": [],
+      "finish": "Vorschau",
+      "idProduct": null,
+      "key": "burn-bright:043",
+      "name": "Gloria Martinez: On the Clock",
+      "reason": "set_ohne_verifizierte_Cardmarket_Expansion"
+    },
+    {
+      "candidateProductIds": [],
+      "finish": "Holo",
+      "idProduct": null,
+      "key": "burn-bright:083",
+      "name": "Dorio Gunnarsdóttir: Cold Steel",
+      "reason": "set_ohne_verifizierte_Cardmarket_Expansion"
+    },
+    {
+      "candidateProductIds": [],
+      "finish": "Vorschau",
+      "idProduct": null,
+      "key": "burn-bright:126",
+      "name": "Lucyna Kushinada: Arasaka Prodigy",
+      "reason": "set_ohne_verifizierte_Cardmarket_Expansion"
+    },
+    {
+      "candidateProductIds": [
+        904914
+      ],
+      "finish": "Normal",
+      "idProduct": 904914,
+      "key": "alpha:αN001",
+      "name": "Lucyna Kushinada: Fresh Beginnings",
+      "reason": "kein_trend"
     }
   ],
-  "withConfirmedProductMatch": 527,
-  "withValidCardmarketPrice": 508
+  "withConfirmedProductMatch": 577,
+  "withValidCardmarketPrice": 525
 }
