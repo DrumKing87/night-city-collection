@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-14T22:54:07+00:00",
+  "checkedAt": "2026-12-16T01:20:58+00:00",
   "localPrintings": 53,
   "nearestExpansions": [
     {
@@ -74,10 +74,10 @@
     }
   ],
   "newPriceRecords": 0,
-  "officialExpansionCount": 18,
-  "officialProductCatalogCreatedAt": "2026-12-14T19:16:21+0100",
+  "officialExpansionCount": 19,
+  "officialProductCatalogCreatedAt": "2026-12-15T09:50:50+0100",
   "officialProductCatalogUrl": "https://downloads.s3.cardmarket.com/productCatalog/productList/products_singles_23.json",
-  "officialProductCount": 626,
+  "officialProductCount": 629,
   "previousSavedPrices": 508,
   "savedPricesAfter": 508,
   "schema": 1,
