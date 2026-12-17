@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-16T15:39:08+00:00",
-  "total": 591,
-  "available": 591,
+  "generatedAt": "2026-12-17T11:16:06+00:00",
+  "total": 641,
+  "available": 606,
   "images": {
     "beta:β001": "assets/cards/wnc-beta/b001.webp",
     "beta:β002": "assets/cards/wnc-beta/b002.webp",
@@ -594,6 +594,21 @@
     "embracing-demo:011": "assets/cards/embracing-demo/011.webp",
     "embracing-demo:012": "assets/cards/embracing-demo/012.webp",
     "embracing-demo:013": "assets/cards/embracing-demo/013.webp",
-    "embracing-demo:014": "assets/cards/embracing-demo/014.webp"
+    "embracing-demo:014": "assets/cards/embracing-demo/014.webp",
+    "edgerunner-s1:028": "assets/cards/edgerunner-s1/028.webp",
+    "edgerunner-s1:055": "assets/cards/edgerunner-s1/055.webp",
+    "set1-promos:001": "assets/cards/set1-promos/001.webp",
+    "set1-promos:002": "assets/cards/set1-promos/002.webp",
+    "set1-promos:003": "assets/cards/set1-promos/003.webp",
+    "burn-bright:028": "assets/cards/burn-bright/028.webp",
+    "burn-bright:057": "assets/cards/burn-bright/057.webp",
+    "burn-bright:017": "assets/cards/burn-bright/017.webp",
+    "burn-bright:043": "assets/cards/burn-bright/043.webp",
+    "burn-bright:083": "assets/cards/burn-bright/083.webp",
+    "burn-bright:126": "assets/cards/burn-bright/126.webp",
+    "set2-promos:001": "assets/cards/set2-promos/001.webp",
+    "set2-promos:002": "assets/cards/set2-promos/002.webp",
+    "set2-promos:003": "assets/cards/set2-promos/003.webp",
+    "set1-promos:N000": "assets/cards/set1-promos/n000.webp"
   }
 }
