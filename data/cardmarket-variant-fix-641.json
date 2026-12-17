@@ -1,0 +1,146 @@
+{
+  "catalogPrintings": 641,
+  "sourceAsOf": "2026-12-17",
+  "verifiedCorrections": [
+    {
+      "key": "alpha:α001",
+      "idProduct": 904915,
+      "name": "Yorinobu Arasaka: Embracing Destruction",
+      "finish": "Normal",
+      "trendPrice": null,
+      "status": "MATCHED_WITHOUT_VALID_PRICE"
+    },
+    {
+      "key": "alpha:α002",
+      "idProduct": 904916,
+      "name": "Jackie Welles: Pour One Out For Me",
+      "finish": "Normal",
+      "trendPrice": null,
+      "status": "MATCHED_WITHOUT_VALID_PRICE"
+    },
+    {
+      "key": "alpha:α003",
+      "idProduct": 904917,
+      "name": "V: Corporate Exile",
+      "finish": "Normal",
+      "trendPrice": 0.5,
+      "status": "MATCHED_WITH_TREND"
+    },
+    {
+      "key": "alpha:α004",
+      "idProduct": 904919,
+      "name": "Goro Takemura: Hands Unclean",
+      "finish": "Normal",
+      "trendPrice": null,
+      "status": "MATCHED_WITHOUT_VALID_PRICE"
+    },
+    {
+      "key": "alpha:α005",
+      "idProduct": 904922,
+      "name": "Saburo Arasaka: Stubborn Patriarch",
+      "finish": "Normal",
+      "trendPrice": null,
+      "status": "MATCHED_WITHOUT_VALID_PRICE"
+    },
+    {
+      "key": "alpha:α029",
+      "idProduct": 904968,
+      "name": "Saburo Arasaka: Stubborn Patriarch",
+      "finish": "Holo",
+      "trendPrice": 1100.0,
+      "status": "MATCHED_WITH_TREND"
+    },
+    {
+      "key": "alpha:α030",
+      "idProduct": 904970,
+      "name": "Goro Takemura: Hands Unclean",
+      "finish": "Holo",
+      "trendPrice": 900.0,
+      "status": "MATCHED_WITH_TREND"
+    },
+    {
+      "key": "alpha:α031",
+      "idProduct": 904975,
+      "name": "Yorinobu Arasaka: Embracing Destruction",
+      "finish": "Holo",
+      "trendPrice": 899.0,
+      "status": "MATCHED_WITH_TREND"
+    },
+    {
+      "key": "alpha:α032",
+      "idProduct": 904978,
+      "name": "Jackie Welles: Pour One Out For Me",
+      "finish": "Holo",
+      "trendPrice": null,
+      "status": "MATCHED_WITHOUT_VALID_PRICE"
+    },
+    {
+      "key": "alpha:α033",
+      "idProduct": 904980,
+      "name": "V: Corporate Exile",
+      "finish": "Holo",
+      "trendPrice": null,
+      "status": "MATCHED_WITHOUT_VALID_PRICE"
+    },
+    {
+      "key": "showdown-s1:001",
+      "idProduct": 922604,
+      "name": "Sandevistan",
+      "finish": "Normal",
+      "trendPrice": 1.26,
+      "status": "MATCHED_WITH_TREND"
+    },
+    {
+      "key": "showdown-s1:002",
+      "idProduct": 922605,
+      "name": "Adam Smasher: Metal Over Meat",
+      "finish": "Holo",
+      "trendPrice": 9.22,
+      "status": "MATCHED_WITH_TREND"
+    },
+    {
+      "key": "showdown-s1:003",
+      "idProduct": 922606,
+      "name": "Sandevistan",
+      "finish": "Holo",
+      "trendPrice": 9.81,
+      "status": "MATCHED_WITH_TREND"
+    },
+    {
+      "key": "showdown-s1:004",
+      "idProduct": 922608,
+      "name": "Adam Smasher: Metal Over Meat",
+      "finish": "Holo",
+      "trendPrice": 37.52,
+      "status": "MATCHED_WITH_TREND"
+    },
+    {
+      "key": "showdown-s1:005",
+      "idProduct": 922609,
+      "name": "Sandevistan",
+      "finish": "Holo",
+      "trendPrice": 10.46,
+      "status": "MATCHED_WITH_TREND"
+    }
+  ],
+  "priceCoverage": 538,
+  "confirmedProductMatches": 599,
+  "reverseSummary": {
+    "MATCHED_WITHOUT_VALID_PRICE": 61,
+    "MATCHED_WITH_TREND": 538,
+    "UNRESOLVED_VARIANT": 30
+  },
+  "unresolvedProductsWithAnyTrend": [],
+  "identityReferences": {
+    "showdown-s1:003": "https://lumatcg.com/de/cyberpunk-karte/sandevistan-003-night-city-showdown-s1-922606",
+    "showdown-s1:004": "https://lumatcg.com/de/cyberpunk-karte/adam-smasher-metal-over-meat-004-night-city-showdown-s1-922608",
+    "showdown-s1:005": "https://lumatcg.com/de/cyberpunk-karte/sandevistan-005-night-city-showdown-s1-922609",
+    "alpha:α005": "https://nakamacompanion.com/cyberpunk/cards/A005",
+    "alpha:α029": "https://cardmarket.pro/en/cyberpunk/cards/saburo-arasaka-stubborn-patriarch-301360",
+    "alpha:α030": "https://sparkl.gg/cyberpunk/alpha-kit/goro-takemura-hands-unclean-nova-rare-a030/",
+    "alpha:α031": "https://cardmarket.pro/de/cyberpunk/karten/yorinobu-arasaka-embracing-destruction-301362",
+    "alpha:α032": "https://cardmarket.pro/en/cyberpunk/cards/jackie-welles-pour-one-out-for-me-301363",
+    "alpha:α003": "https://sparkl.gg/cyberpunk/alpha-kit/v-corporate-exile-a003/"
+  },
+  "identityMethod": "Direct number/ID correspondence or exclusive name/expansion/number cross-check with independent price histories and complete pair/group elimination. Alpha groups without corroboration remain unassigned. Only official normal/foil trend used."
+}
