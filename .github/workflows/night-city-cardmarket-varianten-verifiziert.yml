@@ -1,0 +1,149 @@
+name: Cardmarket - 15 Varianten korrigieren (641 Karten)
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: night-city-price-updates
+  cancel-in-progress: false
+
+jobs:
+  fix-variants:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Repository auschecken
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Python einrichten
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Varianten prüfen und Produkt-IDs ergänzen
+        shell: bash
+        run: |
+          set -euo pipefail
+          python - <<'PY'
+          import json, re, sys
+          from pathlib import Path
+          sys.path.insert(0, 'scripts')
+          import update_prices as importer
+          data = Path('data')
+          cards = {c['key']: c for c in importer.local_cards()}
+          assert len(cards) == 641, 'Kataloggröße geändert; zuerst erneut prüfen'
+          previous = json.loads((data/'cardmarket-diagnostics.json').read_text('utf-8'))
+          products = {p['idProduct']: p for p in previous['reverseAudit']['products']}
+          overrides_path = data/'cardmarket-product-overrides.json'
+          overrides = json.loads(overrides_path.read_text('utf-8'))
+          # Product identity: exact card-number/ID links or exhaustive same-name
+          # group elimination; Alpha cross-reference with numbered price histories.
+          # Actual prices always come from the official Cardmarket export.
+          changes = {
+              'showdown-s1:001': (922604, 'Normal', 'Sandevistan'),
+              'showdown-s1:002': (922605, 'Holo', 'Adam Smasher: Metal Over Meat'),
+              'showdown-s1:003': (922606, 'Holo', 'Sandevistan'),
+              'showdown-s1:004': (922608, 'Holo', 'Adam Smasher: Metal Over Meat'),
+              'showdown-s1:005': (922609, 'Holo', 'Sandevistan'),
+              'alpha:α001': (904915, 'Normal', 'Yorinobu Arasaka: Embracing Destruction'),
+              'alpha:α031': (904975, 'Holo', 'Yorinobu Arasaka: Embracing Destruction'),
+              'alpha:α002': (904916, 'Normal', 'Jackie Welles: Pour One Out For Me'),
+              'alpha:α032': (904978, 'Holo', 'Jackie Welles: Pour One Out For Me'),
+              'alpha:α003': (904917, 'Normal', 'V: Corporate Exile'),
+              'alpha:α033': (904980, 'Holo', 'V: Corporate Exile'),
+              'alpha:α004': (904919, 'Normal', 'Goro Takemura: Hands Unclean'),
+              'alpha:α030': (904970, 'Holo', 'Goro Takemura: Hands Unclean'),
+              'alpha:α005': (904922, 'Normal', 'Saburo Arasaka: Stubborn Patriarch'),
+              'alpha:α029': (904968, 'Holo', 'Saburo Arasaka: Stubborn Patriarch'),
+          }
+          for key, (pid, finish, name) in changes.items():
+              card = cards[key]
+              product = products.get(pid)
+              assert card['key'] == key and card['no'] == key.split(':', 1)[1]
+              assert card['finish'] == finish and card['name'] == name, 'Druck geändert: '+key
+              assert product and key in product['candidateLocalKeys'], 'Kandidat fehlt: '+key
+              assert product['idExpansion'] == importer.CARD_EXPANSION[card['setId']]
+              assert importer.norm(product['name']) == importer.norm(name)
+              assert product['matchedKey'] in (None, key), 'Bereits anders zugeordnet: '+str(pid)
+              assert overrides.get(key, pid) == pid, 'Bestehender Override abweichend: '+key
+              assert not any(k != key and v == pid for k,v in overrides.items())
+              overrides[key] = pid
+          assert len(set(overrides.values())) == len(overrides), 'Doppelte Produkt-ID'
+          importer.write_json(overrides_path, overrides)
+          importer.write_json(Path('/tmp/variant-fix-expected.json'), changes)
+          PY
+      - name: Alle Karten mit aktuellem offiziellen Cardmarket-Export abgleichen
+        shell: bash
+        run: |
+          set -euo pipefail
+          python scripts/update_prices.py
+      - name: Vollständigen Ergebnisbericht verifizieren
+        shell: bash
+        run: |
+          set -euo pipefail
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          d = Path('data')
+          prices = json.loads((d/'prices.json').read_text('utf-8'))
+          report = json.loads((d/'cardmarket-diagnostics.json').read_text('utf-8'))
+          expected = json.loads(Path('/tmp/variant-fix-expected.json').read_text('utf-8'))
+          reverse = report['reverseAudit']
+          products = {p['idProduct']: p for p in reverse['products']}
+          assert prices['total'] == report['total'] == 641
+          assert len(prices['prices']) == report['withValidCardmarketPrice'] >= 500
+          assert len(set(p['idProduct'] for p in prices['prices'].values())) == len(prices['prices'])
+          assert all(p['source']=='Cardmarket (Direkt)' and p['date']==prices['sourceAsOf'] for p in prices['prices'].values())
+          assert len(reverse['products'])==reverse['productCount']==sum(reverse['summary'].values())
+          verified = []
+          for key, (pid, finish, name) in expected.items():
+              row = products[pid]
+              assert row['matchedKey'] == key, 'Mapping nicht bestätigt: '+key
+              if key in prices['prices']:
+                  p = prices['prices'][key]
+                  assert p['idProduct'] == pid and p['finish'] == ('foil' if finish == 'Holo' else 'normal')
+              verified.append({'key':key,'idProduct':pid,'name':name,'finish':finish,
+                               'trendPrice':prices['prices'].get(key,{}).get('amount'),'status':row['status']})
+          evidence = {
+              'catalogPrintings': 641,
+              'sourceAsOf': prices['sourceAsOf'],
+              'verifiedCorrections': verified,
+              'priceCoverage': len(prices['prices']),
+              'confirmedProductMatches': report['withConfirmedProductMatch'],
+              'reverseSummary': reverse['summary'],
+              'unresolvedProductsWithAnyTrend': [p for p in reverse['products'] if p['status']=='UNRESOLVED_VARIANT' and (p['trendNormal'] is not None or p['trendFoil'] is not None)],
+              'identityReferences': {
+                  'showdown-s1:003': 'https://lumatcg.com/de/cyberpunk-karte/sandevistan-003-night-city-showdown-s1-922606',
+                  'showdown-s1:004': 'https://lumatcg.com/de/cyberpunk-karte/adam-smasher-metal-over-meat-004-night-city-showdown-s1-922608',
+                  'showdown-s1:005': 'https://lumatcg.com/de/cyberpunk-karte/sandevistan-005-night-city-showdown-s1-922609',
+                  'alpha:α005': 'https://nakamacompanion.com/cyberpunk/cards/A005',
+                  'alpha:α029': 'https://cardmarket.pro/en/cyberpunk/cards/saburo-arasaka-stubborn-patriarch-301360',
+                  'alpha:α030': 'https://sparkl.gg/cyberpunk/alpha-kit/goro-takemura-hands-unclean-nova-rare-a030/',
+                  'alpha:α031': 'https://cardmarket.pro/de/cyberpunk/karten/yorinobu-arasaka-embracing-destruction-301362',
+                  'alpha:α032': 'https://cardmarket.pro/en/cyberpunk/cards/jackie-welles-pour-one-out-for-me-301363',
+                  'alpha:α003': 'https://sparkl.gg/cyberpunk/alpha-kit/v-corporate-exile-a003/'
+              },
+              'identityMethod': 'Direct number/ID correspondence or exclusive name/expansion/number cross-check with independent price histories and complete pair/group elimination. Alpha groups without corroboration remain unassigned. Only official normal/foil trend used.',
+          }
+          (d/'cardmarket-variant-fix-641.json').write_text(json.dumps(evidence,ensure_ascii=False,indent=2)+'\n','utf-8')
+          print(json.dumps(evidence,ensure_ascii=False,indent=2))
+          PY
+      - name: Ausschließlich Overrides, Preisfeed und Berichte veröffentlichen
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add data/cardmarket-product-overrides.json data/prices.json data/cardmarket-diagnostics.json data/cardmarket-variant-fix-641.json
+          git diff --cached --check
+          if git diff --cached --quiet; then
+            echo "Keine Änderungen."
+            exit 0
+          fi
+          git commit -m 'Resolve 15 Showdown and Alpha Cardmarket variants'
+          # Never overwrite concurrent changes; re-run the workflow if the
+          # remote branch changes while fetching or verifying the prices.
+          git push origin HEAD:main
