@@ -1,10 +1,10 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-17T11:16:06+00:00",
+  "generatedAt": "2026-12-18T10:49:08+00:00",
   "total": 641,
   "available": 606,
-  "cached": 591,
-  "downloaded": 15,
+  "cached": 606,
+  "downloaded": 0,
   "unresolvedCount": 35,
   "unresolved": [
     {
@@ -323,111 +323,5 @@
       "errors": []
     }
   ],
-  "newlyMirrored": [
-    {
-      "key": "edgerunner-s1:028",
-      "state": "downloaded",
-      "file": "assets/cards/edgerunner-s1/028.webp",
-      "source": "Katalogquelle",
-      "sourceUrl": "https://firebasestorage.googleapis.com/v0/b/log-pose-effce.appspot.com/o/thumbs%2Fsite%2Fcyberpunk-en%2F8534ff32b45c18dab82485f5b03c897481c919c9.webp?alt=media&token=fd1a5f3a-51f5-44ce-be6e-c01cf2836ae2"
-    },
-    {
-      "key": "edgerunner-s1:055",
-      "state": "downloaded",
-      "file": "assets/cards/edgerunner-s1/055.webp",
-      "source": "Katalogquelle",
-      "sourceUrl": "https://firebasestorage.googleapis.com/v0/b/log-pose-effce.appspot.com/o/thumbs%2Fsite%2Fcyberpunk-en%2F25d61d41a47923bd8f84f7aa7e7a91833556c8b1.webp?alt=media&token=2567e401-c3c5-434b-a054-4589347c363b"
-    },
-    {
-      "key": "set1-promos:001",
-      "state": "downloaded",
-      "file": "assets/cards/set1-promos/001.webp",
-      "source": "Katalogquelle",
-      "sourceUrl": "https://firebasestorage.googleapis.com/v0/b/log-pose-effce.appspot.com/o/thumbs%2Fsite%2Fcyberpunk-en%2F0ce8cc8a6eca9fae3ba82c742f0129e637916e65.webp?alt=media&token=bbef51a5-3ed3-462e-b651-bb6ce3913f0b"
-    },
-    {
-      "key": "set1-promos:002",
-      "state": "downloaded",
-      "file": "assets/cards/set1-promos/002.webp",
-      "source": "Katalogquelle",
-      "sourceUrl": "https://firebasestorage.googleapis.com/v0/b/log-pose-effce.appspot.com/o/thumbs%2Fsite%2Fcyberpunk-en%2F2b2d20bf49d24fec4a12abe706fad46ce7f20dc7.webp?alt=media&token=139908f4-8c90-4567-8944-9d899f7357af"
-    },
-    {
-      "key": "set1-promos:003",
-      "state": "downloaded",
-      "file": "assets/cards/set1-promos/003.webp",
-      "source": "Katalogquelle",
-      "sourceUrl": "https://firebasestorage.googleapis.com/v0/b/log-pose-effce.appspot.com/o/thumbs%2Fsite%2Fcyberpunk-en%2F568b093b33c1c9450097cfbb7e9eea5848ca5f86.webp?alt=media&token=ffe40ea3-6d24-4287-a60f-93ec28828d03"
-    },
-    {
-      "key": "burn-bright:028",
-      "state": "downloaded",
-      "file": "assets/cards/burn-bright/028.webp",
-      "source": "Katalogquelle",
-      "sourceUrl": "https://firebasestorage.googleapis.com/v0/b/log-pose-effce.appspot.com/o/thumbs%2Fsite%2Fcyberpunk-en%2Fa90272b881b1308ceb8d84c09141401d16302e01.webp?alt=media&token=b03436cc-d08b-450d-829e-e03f7aec918d"
-    },
-    {
-      "key": "burn-bright:057",
-      "state": "downloaded",
-      "file": "assets/cards/burn-bright/057.webp",
-      "source": "Katalogquelle",
-      "sourceUrl": "https://firebasestorage.googleapis.com/v0/b/log-pose-effce.appspot.com/o/thumbs%2Fsite%2Fcyberpunk-en%2F93375ededd82d71c81eafa7966fef6df8ddb8026.webp?alt=media&token=bc39e860-fbcf-45ae-a116-d1ae9aa4ea5d"
-    },
-    {
-      "key": "burn-bright:017",
-      "state": "downloaded",
-      "file": "assets/cards/burn-bright/017.webp",
-      "source": "Katalogquelle",
-      "sourceUrl": "https://firebasestorage.googleapis.com/v0/b/log-pose-effce.appspot.com/o/thumbs%2Fsite%2Fcyberpunk-en%2Fa6e8be7c6b7112684012216c3ae151c4adf4d268.webp?alt=media&token=ec82bc91-7814-46e6-a2d2-0ded92f38149"
-    },
-    {
-      "key": "burn-bright:043",
-      "state": "downloaded",
-      "file": "assets/cards/burn-bright/043.webp",
-      "source": "Katalogquelle",
-      "sourceUrl": "https://firebasestorage.googleapis.com/v0/b/log-pose-effce.appspot.com/o/thumbs%2Fsite%2Fcyberpunk-en%2Fa19b0c5dd9077db05c1a35cbd4ddfda1c09ad356.webp?alt=media&token=ba13f0a1-d149-47ab-8062-151a99522d25"
-    },
-    {
-      "key": "burn-bright:083",
-      "state": "downloaded",
-      "file": "assets/cards/burn-bright/083.webp",
-      "source": "Katalogquelle",
-      "sourceUrl": "https://firebasestorage.googleapis.com/v0/b/log-pose-effce.appspot.com/o/thumbs%2Fsite%2Fcyberpunk-en%2F9208eabb5744badd4cd80045982480faabdb52ac.webp?alt=media&token=518d00b4-ab22-4537-9f5a-da191627e66a"
-    },
-    {
-      "key": "burn-bright:126",
-      "state": "downloaded",
-      "file": "assets/cards/burn-bright/126.webp",
-      "source": "Katalogquelle",
-      "sourceUrl": "https://firebasestorage.googleapis.com/v0/b/log-pose-effce.appspot.com/o/thumbs%2Fsite%2Fcyberpunk-en%2F3561620544f601597bcbe71aad0d7ca67b4e2ba4.webp?alt=media&token=02c1a44a-80af-4193-a58f-b66ad02a8fde"
-    },
-    {
-      "key": "set2-promos:001",
-      "state": "downloaded",
-      "file": "assets/cards/set2-promos/001.webp",
-      "source": "Katalogquelle",
-      "sourceUrl": "https://images.ctfassets.net/udihssg1zwbu/4Km3W19k0htUI7zSpavzzN/635e70256f91081d8f731f2c3a09777c/REBECCA__GoodSmile_.png"
-    },
-    {
-      "key": "set2-promos:002",
-      "state": "downloaded",
-      "file": "assets/cards/set2-promos/002.webp",
-      "source": "Katalogquelle",
-      "sourceUrl": "https://images.ctfassets.net/udihssg1zwbu/7MNUnMcsOcb0C0CHlGmpyc/b1bc0fe12f392aea7479e6bcf65bf659/LUCYNA_KUSHINADA__GoodSmile_.png"
-    },
-    {
-      "key": "set2-promos:003",
-      "state": "downloaded",
-      "file": "assets/cards/set2-promos/003.webp",
-      "source": "Katalogquelle",
-      "sourceUrl": "https://images.ctfassets.net/udihssg1zwbu/XV6S7qlYRCLse6ZKDC9Nv/17700168022dc691cb518cf2693dcd1a/DAVID_MARTINEZ__GoodSmile___1_.png"
-    },
-    {
-      "key": "set1-promos:N000",
-      "state": "downloaded",
-      "file": "assets/cards/set1-promos/n000.webp",
-      "source": "Katalogquelle",
-      "sourceUrl": "https://img.nakamacompanion.com/images/cyberpunk/PROMO/N000.webp"
-    }
-  ]
+  "newlyMirrored": []
 }
