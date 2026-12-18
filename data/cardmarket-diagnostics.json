@@ -74,8 +74,8 @@
       "mit_preis": 172
     }
   },
-  "generatedAt": "2026-12-17T21:16:28+00:00",
-  "newOrUpdatedPrices": 0,
+  "generatedAt": "2026-12-18T10:02:40+00:00",
+  "newOrUpdatedPrices": 538,
   "reverseAudit": {
     "note": "No exact local match is a review candidate, not proof of a missing printing. Prices never determine printing identity.",
     "productCount": 629,
@@ -90,7 +90,7 @@
         "matchedKey": "beta:β001",
         "name": "Adam Smasher - Ender of Legends",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 0.81,
+        "trendFoil": 0.84,
         "trendNormal": null
       },
       {
@@ -103,7 +103,7 @@
         "matchedKey": "beta:β002",
         "name": "Dexter DeShawn - Off the Grid",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 0.46,
+        "trendFoil": 0.47,
         "trendNormal": null
       },
       {
@@ -116,7 +116,7 @@
         "matchedKey": "beta:β003",
         "name": "Johnny Silverhand - Rocking Renegade",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 22.04,
+        "trendFoil": 21.44,
         "trendNormal": 26.5
       },
       {
@@ -129,7 +129,7 @@
         "matchedKey": "beta:β004",
         "name": "Royce - Psycho on the Edge",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 0.29,
+        "trendFoil": 0.33,
         "trendNormal": null
       },
       {
@@ -143,7 +143,7 @@
         "matchedKey": "beta:β005a",
         "name": "V - Streetkid",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 0.29,
+        "trendFoil": 0.32,
         "trendNormal": null
       },
       {
@@ -157,7 +157,7 @@
         "matchedKey": "beta:β005b",
         "name": "V - Streetkid",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 0.59,
+        "trendFoil": 0.65,
         "trendNormal": 0.1
       },
       {
@@ -170,7 +170,7 @@
         "name": "6th Street Recruits",
         "status": "MATCHED_WITH_TREND",
         "trendFoil": null,
-        "trendNormal": 0.05
+        "trendNormal": 0.06
       },
       {
         "candidateLocalKeys": [
@@ -182,7 +182,7 @@
         "name": "Animals Wrecker",
         "status": "MATCHED_WITH_TREND",
         "trendFoil": null,
-        "trendNormal": 0.06
+        "trendNormal": 0.08
       },
       {
         "candidateLocalKeys": [
@@ -205,7 +205,7 @@
         "matchedKey": "beta:β009",
         "name": "El Sombrerón - La Venganza Lenta",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 0.06,
+        "trendFoil": 0.08,
         "trendNormal": null
       },
       {
@@ -218,7 +218,7 @@
         "name": "Japantown Jonin",
         "status": "MATCHED_WITH_TREND",
         "trendFoil": null,
-        "trendNormal": 0.04
+        "trendNormal": 0.07
       },
       {
         "candidateLocalKeys": [
@@ -230,7 +230,7 @@
         "matchedKey": "beta:β011",
         "name": "Johnny Silverhand - Never Stop Fighting",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 17.77,
+        "trendFoil": 17.39,
         "trendNormal": null
       },
       {
@@ -266,7 +266,7 @@
         "matchedKey": "beta:β014",
         "name": "Meredith Stout - Stone Cold Corpo",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 0.37,
+        "trendFoil": 0.34,
         "trendNormal": null
       },
       {
@@ -291,7 +291,7 @@
         "name": "Royce - Don't Call Me Simon",
         "status": "MATCHED_WITH_TREND",
         "trendFoil": null,
-        "trendNormal": 0.11
+        "trendNormal": 0.1
       },
       {
         "candidateLocalKeys": [
@@ -338,7 +338,7 @@
         "matchedKey": "beta:β020",
         "name": "V - Roamer of the Badlands",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 1.56,
+        "trendFoil": 1.81,
         "trendNormal": null
       },
       {
@@ -362,7 +362,7 @@
         "matchedKey": "beta:β022",
         "name": "Yorinobu Arasaka - Steel Dragon",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 0.73,
+        "trendFoil": 0.76,
         "trendNormal": null
       },
       {
@@ -447,7 +447,7 @@
         "name": "Bonnie and Clyde",
         "status": "MATCHED_WITH_TREND",
         "trendFoil": null,
-        "trendNormal": 0.09
+        "trendNormal": 0.12
       },
       {
         "candidateLocalKeys": [
@@ -459,7 +459,7 @@
         "name": "Carnage at the Colosseum",
         "status": "MATCHED_WITH_TREND",
         "trendFoil": null,
-        "trendNormal": 0.09
+        "trendNormal": 0.08
       },
       {
         "candidateLocalKeys": [
@@ -495,7 +495,7 @@
         "name": "Industrial Assembly",
         "status": "MATCHED_WITH_TREND",
         "trendFoil": null,
-        "trendNormal": 0.1
+        "trendNormal": 0.08
       },
       {
         "candidateLocalKeys": [
@@ -518,7 +518,7 @@
         "matchedKey": "beta:β035",
         "name": "Shattered Memories",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 0.12,
+        "trendFoil": 0.13,
         "trendNormal": null
       },
       {
@@ -531,7 +531,7 @@
         "matchedKey": "beta:β036",
         "name": "Dum Dum - Maelstrom Triggerman",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 0.18,
+        "trendFoil": 0.23,
         "trendNormal": null
       },
       {
@@ -544,7 +544,7 @@
         "matchedKey": "beta:β037",
         "name": "Kerry Eurodyne - Axe, Attitude, Audience",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 0.31,
+        "trendFoil": 0.34,
         "trendNormal": null
       },
       {
@@ -557,7 +557,7 @@
         "matchedKey": "beta:β038",
         "name": "Muamar Reyes - El Capitán",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 0.32,
+        "trendFoil": 0.36,
         "trendNormal": null
       },
       {
@@ -583,7 +583,7 @@
         "matchedKey": "beta:β040",
         "name": "Rogue Amendiares - Preem Solo",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 0.18,
+        "trendFoil": 0.2,
         "trendNormal": null
       },
       {
@@ -596,7 +596,7 @@
         "matchedKey": "beta:β041",
         "name": "Adam Smasher - Metal Over Meat",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 2.49,
+        "trendFoil": 2.44,
         "trendNormal": null
       },
       {
@@ -609,7 +609,7 @@
         "matchedKey": "beta:β042",
         "name": "Alt Cunningham - Mother of Daemons",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 0.09,
+        "trendFoil": 0.1,
         "trendNormal": null
       },
       {
@@ -633,7 +633,7 @@
         "matchedKey": "beta:β044",
         "name": "Caliber - Totentanz's Top Dog",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 0.18,
+        "trendFoil": 0.16,
         "trendNormal": null
       },
       {
@@ -658,7 +658,7 @@
         "matchedKey": "beta:β046",
         "name": "Hanako Arasaka - In a Gilded Cage",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 0.12,
+        "trendFoil": 0.13,
         "trendNormal": null
       },
       {
@@ -682,7 +682,7 @@
         "matchedKey": "beta:β048",
         "name": "Jackie Welles - Ride or Die Choom",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 5.3,
+        "trendFoil": 5.66,
         "trendNormal": null
       },
       {
@@ -790,7 +790,7 @@
         "matchedKey": "beta:β057",
         "name": "Viktor Vektor - Drop Your Illusions",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 1.64,
+        "trendFoil": 1.65,
         "trendNormal": null
       },
       {
@@ -851,7 +851,7 @@
         "name": "Mandibular Upgrade",
         "status": "MATCHED_WITH_TREND",
         "trendFoil": null,
-        "trendNormal": 0.03
+        "trendNormal": 0.04
       },
       {
         "candidateLocalKeys": [
@@ -863,7 +863,7 @@
         "matchedKey": "beta:β063",
         "name": "The Relic - Experimental Biochip",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 2.85,
+        "trendFoil": 2.99,
         "trendNormal": null
       },
       {
@@ -924,7 +924,7 @@
         "name": "Live with the Aftermath",
         "status": "MATCHED_WITH_TREND",
         "trendFoil": null,
-        "trendNormal": 0.05
+        "trendNormal": 0.07
       },
       {
         "candidateLocalKeys": [
@@ -960,7 +960,7 @@
         "matchedKey": "beta:β071",
         "name": "Goro Takemura - Vengeful Bodyguard",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 0.18,
+        "trendFoil": 0.21,
         "trendNormal": null
       },
       {
@@ -973,7 +973,7 @@
         "matchedKey": "beta:β072",
         "name": "Hanako Arasaka - Daughter of the Emperor",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 0.88,
+        "trendFoil": 0.92,
         "trendNormal": null
       },
       {
@@ -986,7 +986,7 @@
         "matchedKey": "beta:β073",
         "name": "Jackie Welles - Mama's Favorite",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 0.42,
+        "trendFoil": 0.45,
         "trendNormal": null
       },
       {
@@ -999,7 +999,7 @@
         "matchedKey": "beta:β074",
         "name": "Padre - Man of the Cross",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 0.31,
+        "trendFoil": 0.37,
         "trendNormal": null
       },
       {
@@ -1037,7 +1037,7 @@
         "name": "Emergency Atlus",
         "status": "MATCHED_WITH_TREND",
         "trendFoil": null,
-        "trendNormal": 0.05
+        "trendNormal": 0.04
       },
       {
         "candidateLocalKeys": [
@@ -1121,7 +1121,7 @@
         "name": "Pacifica Netrunner",
         "status": "MATCHED_WITH_TREND",
         "trendFoil": null,
-        "trendNormal": 0.06
+        "trendNormal": 0.05
       },
       {
         "candidateLocalKeys": [
@@ -1133,7 +1133,7 @@
         "matchedKey": "beta:β085",
         "name": "Panam Palmer - Strength Through Family",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 10.72,
+        "trendFoil": 10.7,
         "trendNormal": null
       },
       {
@@ -1146,7 +1146,7 @@
         "name": "Pepe Najarro - Working Doubles",
         "status": "MATCHED_WITH_TREND",
         "trendFoil": null,
-        "trendNormal": 0.21
+        "trendNormal": 0.2
       },
       {
         "candidateLocalKeys": [
@@ -1170,7 +1170,7 @@
         "matchedKey": "beta:β088",
         "name": "Sandayu Oda - Hanako's Guardian",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 0.08,
+        "trendFoil": 0.1,
         "trendNormal": null
       },
       {
@@ -1182,7 +1182,7 @@
         "matchedKey": "beta:β089",
         "name": "Saul Bright - Stormrider",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 0.14,
+        "trendFoil": 0.18,
         "trendNormal": null
       },
       {
@@ -1231,7 +1231,7 @@
         "matchedKey": "beta:β093",
         "name": "Overwatch - Panam's Gift",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 3.86,
+        "trendFoil": 4.23,
         "trendNormal": null
       },
       {
@@ -1244,7 +1244,7 @@
         "name": "Riot Shield",
         "status": "MATCHED_WITH_TREND",
         "trendFoil": null,
-        "trendNormal": 0.18
+        "trendNormal": 0.2
       },
       {
         "candidateLocalKeys": [
@@ -1256,7 +1256,7 @@
         "name": "Sandevistan",
         "status": "MATCHED_WITH_TREND",
         "trendFoil": null,
-        "trendNormal": 0.08
+        "trendNormal": 0.07
       },
       {
         "candidateLocalKeys": [
@@ -1291,7 +1291,7 @@
         "matchedKey": "beta:β098",
         "name": "(Don't Fear) The Reaper",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 0.23,
+        "trendFoil": 0.22,
         "trendNormal": null
       },
       {
@@ -1303,7 +1303,7 @@
         "matchedKey": "beta:β099",
         "name": "Fool on the Hill",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 0.14,
+        "trendFoil": 0.15,
         "trendNormal": null
       },
       {
@@ -1316,7 +1316,7 @@
         "name": "Memory Relapse",
         "status": "MATCHED_WITH_TREND",
         "trendFoil": null,
-        "trendNormal": 0.26
+        "trendNormal": 0.23
       },
       {
         "candidateLocalKeys": [
@@ -1340,7 +1340,7 @@
         "name": "Synapse Burnout",
         "status": "MATCHED_WITH_TREND",
         "trendFoil": null,
-        "trendNormal": 0.19
+        "trendNormal": 0.17
       },
       {
         "candidateLocalKeys": [
@@ -1352,7 +1352,7 @@
         "name": "Take Control",
         "status": "MATCHED_WITH_TREND",
         "trendFoil": null,
-        "trendNormal": 0.12
+        "trendNormal": 0.1
       },
       {
         "candidateLocalKeys": [
@@ -1364,7 +1364,7 @@
         "name": "We Gotta Live Together",
         "status": "MATCHED_WITH_TREND",
         "trendFoil": null,
-        "trendNormal": 0.08
+        "trendNormal": 0.07
       },
       {
         "candidateLocalKeys": [
@@ -1376,7 +1376,7 @@
         "name": "Wild in the Streets",
         "status": "MATCHED_WITH_TREND",
         "trendFoil": null,
-        "trendNormal": 0.05
+        "trendNormal": 0.1
       },
       {
         "candidateLocalKeys": [
@@ -1388,7 +1388,7 @@
         "matchedKey": "beta:β106",
         "name": "Alt Cunningham - Soulkiller Architect",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 0.65,
+        "trendFoil": 0.66,
         "trendNormal": null
       },
       {
@@ -1414,7 +1414,7 @@
         "matchedKey": "beta:β108",
         "name": "Judy Álvarez - Braindance Maestro",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 1.07,
+        "trendFoil": 1.21,
         "trendNormal": null
       },
       {
@@ -1427,7 +1427,7 @@
         "matchedKey": "beta:β109",
         "name": "Sasha Yakovleva - Won't Let You Down",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 18.12,
+        "trendFoil": 18.24,
         "trendNormal": null
       },
       {
@@ -1440,7 +1440,7 @@
         "matchedKey": "beta:β110",
         "name": "Wakako Okada - Peace and Harmony",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 0.26,
+        "trendFoil": 0.27,
         "trendNormal": null
       },
       {
@@ -1513,7 +1513,7 @@
         "matchedKey": "beta:β116",
         "name": "Judy Álvarez - Nothing to Doubt",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 8.66,
+        "trendFoil": 8.62,
         "trendNormal": null
       },
       {
@@ -1525,7 +1525,7 @@
         "matchedKey": "beta:β117",
         "name": "Lizzy Wizzy - Delicate Weapon",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 0.1,
+        "trendFoil": 0.18,
         "trendNormal": null
       },
       {
@@ -1549,7 +1549,7 @@
         "matchedKey": "beta:β119",
         "name": "Misty Olszewski - Mender of Broken Spirits",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 0.04,
+        "trendFoil": 0.06,
         "trendNormal": null
       },
       {
@@ -1574,7 +1574,7 @@
         "name": "Modded Muramasa",
         "status": "MATCHED_WITH_TREND",
         "trendFoil": null,
-        "trendNormal": 0.02
+        "trendNormal": 0.07
       },
       {
         "candidateLocalKeys": [
@@ -1597,7 +1597,7 @@
         "matchedKey": "beta:β123",
         "name": "Placide - Voodoo Sentinel",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 0.25,
+        "trendFoil": 0.24,
         "trendNormal": null
       },
       {
@@ -1634,7 +1634,7 @@
         "matchedKey": "beta:β126",
         "name": "Rogue Amendiares - Queen of the Afterlife",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 1.22,
+        "trendFoil": 1.23,
         "trendNormal": null
       },
       {
@@ -1658,7 +1658,7 @@
         "matchedKey": "beta:β128",
         "name": "Dying Night - V's Pistol",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 0.1,
+        "trendFoil": 0.11,
         "trendNormal": null
       },
       {
@@ -1742,7 +1742,7 @@
         "matchedKey": "beta:β135",
         "name": "Pyramid Song",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 0.3,
+        "trendFoil": 0.32,
         "trendNormal": null
       },
       {
@@ -1755,7 +1755,7 @@
         "name": "Reboot Optics",
         "status": "MATCHED_WITH_TREND",
         "trendFoil": null,
-        "trendNormal": 0.03
+        "trendNormal": 0.02
       },
       {
         "candidateLocalKeys": [
@@ -1779,7 +1779,7 @@
         "matchedKey": "beta:β138",
         "name": "Towerfall",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 10.25,
+        "trendFoil": 9.9,
         "trendNormal": 9.99
       },
       {
@@ -1829,7 +1829,7 @@
         "matchedKey": "beta:β142",
         "name": "Dexter DeShawn - Off the Grid",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 44.43,
+        "trendFoil": 43.72,
         "trendNormal": null
       },
       {
@@ -1842,7 +1842,7 @@
         "matchedKey": "beta:β143",
         "name": "Royce - Psycho on the Edge",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 52.92,
+        "trendFoil": 51.78,
         "trendNormal": null
       },
       {
@@ -1856,7 +1856,7 @@
         "matchedKey": "beta:β144",
         "name": "V - Streetkid",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 111.36,
+        "trendFoil": 110.88,
         "trendNormal": null
       },
       {
@@ -1882,7 +1882,7 @@
         "matchedKey": "beta:β146",
         "name": "Kerry Eurodyne - Axe, Attitude, Audience",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 58.9,
+        "trendFoil": 57.71,
         "trendNormal": null
       },
       {
@@ -1921,7 +1921,7 @@
         "matchedKey": "beta:β149",
         "name": "Rogue Amendiares - Preem Solo",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 61.83,
+        "trendFoil": 63.74,
         "trendNormal": null
       },
       {
@@ -1947,7 +1947,7 @@
         "matchedKey": "beta:β151",
         "name": "Hanako Arasaka - Daughter of the Emperor",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 167.17,
+        "trendFoil": 165.12,
         "trendNormal": null
       },
       {
@@ -1960,7 +1960,7 @@
         "matchedKey": "beta:β152",
         "name": "Jackie Welles - Mama's Favorite",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 71.85,
+        "trendFoil": 72.41,
         "trendNormal": null
       },
       {
@@ -1973,7 +1973,7 @@
         "matchedKey": "beta:β153",
         "name": "Padre - Man of the Cross",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 54.92,
+        "trendFoil": 55.03,
         "trendNormal": null
       },
       {
@@ -1986,7 +1986,7 @@
         "matchedKey": "beta:β154",
         "name": "Panam Palmer - Nomad Cavalry",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 88.59,
+        "trendFoil": 88.15,
         "trendNormal": null
       },
       {
@@ -1999,7 +1999,7 @@
         "matchedKey": "beta:β155",
         "name": "Alt Cunningham - Soulkiller Architect",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 170.58,
+        "trendFoil": 172.25,
         "trendNormal": null
       },
       {
@@ -2012,7 +2012,7 @@
         "matchedKey": "beta:β156",
         "name": "Evelyn Parker - Beautiful Enigma",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 63.72,
+        "trendFoil": 63.73,
         "trendNormal": null
       },
       {
@@ -2038,7 +2038,7 @@
         "matchedKey": "beta:β158",
         "name": "Wakako Okada - Peace and Harmony",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 53.76,
+        "trendFoil": 53.41,
         "trendNormal": null
       },
       {
@@ -2051,7 +2051,7 @@
         "matchedKey": "beta:β159",
         "name": "Johnny Silverhand - Never Stop Fighting",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 61.11,
+        "trendFoil": 61.98,
         "trendNormal": null
       },
       {
@@ -2064,7 +2064,7 @@
         "matchedKey": "beta:β160",
         "name": "Adam Smasher - Metal Over Meat",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 39.67,
+        "trendFoil": 39.81,
         "trendNormal": null
       },
       {
@@ -2103,7 +2103,7 @@
         "matchedKey": "beta:β163",
         "name": "The Relic - Experimental Biochip",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 16.31,
+        "trendFoil": 16.5,
         "trendNormal": null
       },
       {
@@ -2116,7 +2116,7 @@
         "matchedKey": "beta:β164",
         "name": "Sandayu Oda - Hanako's Guardian",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 12.73,
+        "trendFoil": 12.92,
         "trendNormal": null
       },
       {
@@ -2142,7 +2142,7 @@
         "matchedKey": "beta:β166",
         "name": "Rogue Amendiares - Queen of the Afterlife",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 11.97,
+        "trendFoil": 11.92,
         "trendNormal": null
       },
       {
@@ -2155,7 +2155,7 @@
         "matchedKey": "beta:β167",
         "name": "Towerfall",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 23.15,
+        "trendFoil": 22.99,
         "trendNormal": null
       },
       {
@@ -2232,7 +2232,7 @@
         "name": "Dexter DeShawn - One Last Chance",
         "status": "MATCHED_WITH_TREND",
         "trendFoil": null,
-        "trendNormal": 12.25
+        "trendNormal": 12.45
       },
       {
         "candidateLocalKeys": [
@@ -2316,7 +2316,7 @@
         "name": "Zetatech Faceplate",
         "status": "MATCHED_WITH_TREND",
         "trendFoil": null,
-        "trendNormal": 0.09
+        "trendNormal": 0.1
       },
       {
         "candidateLocalKeys": [
@@ -2351,7 +2351,7 @@
         "matchedKey": "heist-beta:β012",
         "name": "V - Corporate Exile",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 2.83,
+        "trendFoil": 2.82,
         "trendNormal": null
       },
       {
@@ -2388,7 +2388,7 @@
         "name": "MT0D12 Flathead",
         "status": "MATCHED_WITH_TREND",
         "trendFoil": null,
-        "trendNormal": 7.12
+        "trendNormal": 6.94
       },
       {
         "candidateLocalKeys": [
@@ -2459,7 +2459,7 @@
         "matchedKey": "embracing-beta:β001",
         "name": "Yorinobu Arasaka - Embracing Destruction",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 3.12,
+        "trendFoil": 3.25,
         "trendNormal": null
       },
       {
@@ -2532,7 +2532,7 @@
         "name": "Mantis Blades",
         "status": "MATCHED_WITH_TREND",
         "trendFoil": null,
-        "trendNormal": 0.2
+        "trendNormal": 0.19
       },
       {
         "candidateLocalKeys": [
@@ -2652,7 +2652,7 @@
         "name": "Goro Takemura - Losing His Way",
         "status": "MATCHED_WITH_TREND",
         "trendFoil": null,
-        "trendNormal": 6.63
+        "trendNormal": 6.62
       },
       {
         "candidateLocalKeys": [
@@ -2664,7 +2664,7 @@
         "name": "MaxTac AV",
         "status": "MATCHED_WITH_TREND",
         "trendFoil": null,
-        "trendNormal": 0.15
+        "trendNormal": 0.14
       },
       {
         "candidateLocalKeys": [
@@ -2676,7 +2676,7 @@
         "name": "Sandevistan",
         "status": "MATCHED_WITH_TREND",
         "trendFoil": null,
-        "trendNormal": 0.12
+        "trendNormal": 0.13
       },
       {
         "candidateLocalKeys": [
@@ -2699,7 +2699,7 @@
         "matchedKey": "boxtopper-beta:β001",
         "name": "Yorinobu Arasaka - Embracing Destruction",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 9.2,
+        "trendFoil": 9.39,
         "trendNormal": 15.68
       },
       {
@@ -2711,7 +2711,7 @@
         "matchedKey": "boxtopper-beta:β002",
         "name": "Viktor Vektor - Sit Down and Relax",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 15.8,
+        "trendFoil": 15.42,
         "trendNormal": 17.4
       },
       {
@@ -2723,7 +2723,7 @@
         "matchedKey": "boxtopper-beta:β003",
         "name": "Goro Takemura - Hands Unclean",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 12.76,
+        "trendFoil": 12.95,
         "trendNormal": null
       },
       {
@@ -2735,7 +2735,7 @@
         "matchedKey": "boxtopper-beta:β004",
         "name": "Saburo Arasaka - Stubborn Patriarch",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 18.63,
+        "trendFoil": 18.58,
         "trendNormal": null
       },
       {
@@ -2759,7 +2759,7 @@
         "matchedKey": "boxtopper-beta:β006",
         "name": "V - Corporate Exile",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 16.62,
+        "trendFoil": 17.31,
         "trendNormal": null
       },
       {
@@ -2795,7 +2795,7 @@
         "matchedKey": "prerelease-beta:003",
         "name": "Dum Dum - Maelstrom Triggerman",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 8.34,
+        "trendFoil": 8.87,
         "trendNormal": null
       },
       {
@@ -2843,7 +2843,7 @@
         "matchedKey": "prerelease-beta:007",
         "name": "Jackie Welles - Mama's Favorite",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 6.22,
+        "trendFoil": 6.07,
         "trendNormal": null
       },
       {
@@ -2855,7 +2855,7 @@
         "matchedKey": "prerelease-beta:008",
         "name": "Panam Palmer - Nomad Cavalry",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 9.47,
+        "trendFoil": 9.48,
         "trendNormal": null
       },
       {
@@ -2867,7 +2867,7 @@
         "matchedKey": "prerelease-beta:009",
         "name": "Alt Cunningham - Soulkiller Architect",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 8.68,
+        "trendFoil": 8.32,
         "trendNormal": null
       },
       {
@@ -2879,7 +2879,7 @@
         "matchedKey": "prerelease-beta:010",
         "name": "Judy Álvarez - Braindance Maestro",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 8.81,
+        "trendFoil": 8.61,
         "trendNormal": null
       },
       {
@@ -2891,7 +2891,7 @@
         "matchedKey": "prerelease-beta:011",
         "name": "Mantis Blades",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 11.59,
+        "trendFoil": 11.88,
         "trendNormal": null
       },
       {
@@ -2905,7 +2905,7 @@
         "matchedKey": "set1-promos:005",
         "name": "Rebecca - Having a Moment",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 147.84,
+        "trendFoil": 144.1,
         "trendNormal": null
       },
       {
@@ -2966,7 +2966,7 @@
         "name": "Dexter DeShawn - One Last Chance",
         "status": "MATCHED_WITH_TREND",
         "trendFoil": null,
-        "trendNormal": 11.13
+        "trendNormal": 10.93
       },
       {
         "candidateLocalKeys": [
@@ -3074,7 +3074,7 @@
         "name": "MT0D12 Flathead",
         "status": "MATCHED_WITH_TREND",
         "trendFoil": null,
-        "trendNormal": 6.22
+        "trendNormal": 6.21
       },
       {
         "candidateLocalKeys": [
@@ -3218,7 +3218,7 @@
         "name": "Goro Takemura - Hands Unclean",
         "status": "MATCHED_WITHOUT_VALID_PRICE",
         "trendFoil": null,
-        "trendNormal": 1.17
+        "trendNormal": 1.08
       },
       {
         "candidateLocalKeys": [
@@ -3734,7 +3734,7 @@
         "matchedKey": "retail:001",
         "name": "Adam Smasher - Ender of Legends",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 1.06,
+        "trendFoil": 1.01,
         "trendNormal": null
       },
       {
@@ -3747,7 +3747,7 @@
         "matchedKey": "retail:002",
         "name": "Dexter DeShawn - Off the Grid",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 0.2,
+        "trendFoil": 0.19,
         "trendNormal": null
       },
       {
@@ -3760,7 +3760,7 @@
         "matchedKey": "retail:003",
         "name": "Johnny Silverhand - Rocking Renegade",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 16.62,
+        "trendFoil": 16.78,
         "trendNormal": null
       },
       {
@@ -3787,7 +3787,7 @@
         "matchedKey": "retail:005a",
         "name": "V - Streetkid",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 0.24,
+        "trendFoil": 0.26,
         "trendNormal": null
       },
       {
@@ -3801,7 +3801,7 @@
         "matchedKey": "retail:005b",
         "name": "V - Streetkid",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 0.17,
+        "trendFoil": 0.18,
         "trendNormal": null
       },
       {
@@ -3826,7 +3826,7 @@
         "name": "Animals Wrecker",
         "status": "MATCHED_WITH_TREND",
         "trendFoil": null,
-        "trendNormal": 0.04
+        "trendNormal": 0.06
       },
       {
         "candidateLocalKeys": [
@@ -3838,7 +3838,7 @@
         "name": "Chrome Fang",
         "status": "MATCHED_WITH_TREND",
         "trendFoil": null,
-        "trendNormal": 0.04
+        "trendNormal": 0.07
       },
       {
         "candidateLocalKeys": [
@@ -3849,7 +3849,7 @@
         "matchedKey": "retail:009",
         "name": "El Sombrerón - La Venganza Lenta",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 0.08,
+        "trendFoil": 0.09,
         "trendNormal": null
       },
       {
@@ -3874,7 +3874,7 @@
         "matchedKey": "retail:011",
         "name": "Johnny Silverhand - Never Stop Fighting",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 18.37,
+        "trendFoil": 18.28,
         "trendNormal": null
       },
       {
@@ -3899,7 +3899,7 @@
         "name": "La Llorona - Ghost of the Past",
         "status": "MATCHED_WITH_TREND",
         "trendFoil": null,
-        "trendNormal": 0.05
+        "trendNormal": 0.07
       },
       {
         "candidateLocalKeys": [
@@ -3910,7 +3910,7 @@
         "matchedKey": "retail:014",
         "name": "Meredith Stout - Stone Cold Corpo",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 0.19,
+        "trendFoil": 0.21,
         "trendNormal": null
       },
       {
@@ -3923,7 +3923,7 @@
         "name": "Octant",
         "status": "MATCHED_WITH_TREND",
         "trendFoil": null,
-        "trendNormal": 0.06
+        "trendNormal": 0.07
       },
       {
         "candidateLocalKeys": [
@@ -3947,7 +3947,7 @@
         "name": "Ruthless Lowlife",
         "status": "MATCHED_WITH_TREND",
         "trendFoil": null,
-        "trendNormal": 0.05
+        "trendNormal": 0.07
       },
       {
         "candidateLocalKeys": [
@@ -3959,7 +3959,7 @@
         "name": "Screw - Lovelorn Fool",
         "status": "MATCHED_WITH_TREND",
         "trendFoil": null,
-        "trendNormal": 0.06
+        "trendNormal": 0.08
       },
       {
         "candidateLocalKeys": [
@@ -3971,7 +3971,7 @@
         "name": "Swordwise Huscle",
         "status": "MATCHED_WITH_TREND",
         "trendFoil": null,
-        "trendNormal": 0.04
+        "trendNormal": 0.05
       },
       {
         "candidateLocalKeys": [
@@ -3982,7 +3982,7 @@
         "matchedKey": "retail:020",
         "name": "V - Roamer of the Badlands",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 1.22,
+        "trendFoil": 1.17,
         "trendNormal": null
       },
       {
@@ -3995,7 +3995,7 @@
         "name": "Valentino Guerrera",
         "status": "MATCHED_WITH_TREND",
         "trendFoil": null,
-        "trendNormal": 0.05
+        "trendNormal": 0.06
       },
       {
         "candidateLocalKeys": [
@@ -4006,7 +4006,7 @@
         "matchedKey": "retail:022",
         "name": "Yorinobu Arasaka - Steel Dragon",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 0.39,
+        "trendFoil": 0.41,
         "trendNormal": null
       },
       {
@@ -4019,7 +4019,7 @@
         "name": "Arasaka Emergency Radioport",
         "status": "MATCHED_WITH_TREND",
         "trendFoil": null,
-        "trendNormal": 0.05
+        "trendNormal": 0.06
       },
       {
         "candidateLocalKeys": [
@@ -4043,7 +4043,7 @@
         "name": "Mantis Blades",
         "status": "MATCHED_WITH_TREND",
         "trendFoil": null,
-        "trendNormal": 0.05
+        "trendNormal": 0.04
       },
       {
         "candidateLocalKeys": [
@@ -4067,7 +4067,7 @@
         "name": "All is Lost",
         "status": "MATCHED_WITH_TREND",
         "trendFoil": null,
-        "trendNormal": 0.03
+        "trendNormal": 0.02
       },
       {
         "candidateLocalKeys": [
@@ -4091,7 +4091,7 @@
         "name": "Bonnie and Clyde",
         "status": "MATCHED_WITH_TREND",
         "trendFoil": null,
-        "trendNormal": 0.06
+        "trendNormal": 0.07
       },
       {
         "candidateLocalKeys": [
@@ -4103,7 +4103,7 @@
         "name": "Carnage at the Colosseum",
         "status": "MATCHED_WITH_TREND",
         "trendFoil": null,
-        "trendNormal": 0.04
+        "trendNormal": 0.06
       },
       {
         "candidateLocalKeys": [
@@ -4115,7 +4115,7 @@
         "name": "Detonate",
         "status": "MATCHED_WITH_TREND",
         "trendFoil": null,
-        "trendNormal": 0.06
+        "trendNormal": 0.07
       },
       {
         "candidateLocalKeys": [
@@ -4127,7 +4127,7 @@
         "name": "Gunpoint Diplomacy",
         "status": "MATCHED_WITH_TREND",
         "trendFoil": null,
-        "trendNormal": 0.04
+        "trendNormal": 0.05
       },
       {
         "candidateLocalKeys": [
@@ -4139,7 +4139,7 @@
         "name": "Industrial Assembly",
         "status": "MATCHED_WITH_TREND",
         "trendFoil": null,
-        "trendNormal": 0.04
+        "trendNormal": 0.06
       },
       {
         "candidateLocalKeys": [
@@ -4151,7 +4151,7 @@
         "name": "Over the Edge",
         "status": "MATCHED_WITH_TREND",
         "trendFoil": null,
-        "trendNormal": 0.03
+        "trendNormal": 0.04
       },
       {
         "candidateLocalKeys": [
@@ -4175,7 +4175,7 @@
         "matchedKey": "retail:036",
         "name": "Dum Dum - Maelstrom Triggerman",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 0.23,
+        "trendFoil": 0.22,
         "trendNormal": null
       },
       {
@@ -4188,7 +4188,7 @@
         "matchedKey": "retail:037",
         "name": "Kerry Eurodyne - Axe, Attitude, Audience",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 0.19,
+        "trendFoil": 0.18,
         "trendNormal": null
       },
       {
@@ -4227,7 +4227,7 @@
         "matchedKey": "retail:040",
         "name": "Rogue Amendiares - Preem Solo",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 0.23,
+        "trendFoil": 0.22,
         "trendNormal": null
       },
       {
@@ -4240,7 +4240,7 @@
         "matchedKey": "retail:041",
         "name": "Adam Smasher - Metal Over Meat",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 2.01,
+        "trendFoil": 2.06,
         "trendNormal": null
       },
       {
@@ -4253,7 +4253,7 @@
         "matchedKey": "retail:042",
         "name": "Alt Cunningham - Mother of Daemons",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 0.06,
+        "trendFoil": 0.08,
         "trendNormal": null
       },
       {
@@ -4277,7 +4277,7 @@
         "matchedKey": "retail:044",
         "name": "Caliber - Totentanz's Top Dog",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 0.13,
+        "trendFoil": 0.14,
         "trendNormal": null
       },
       {
@@ -4290,7 +4290,7 @@
         "name": "Gilded Matón",
         "status": "MATCHED_WITH_TREND",
         "trendFoil": null,
-        "trendNormal": 0.06
+        "trendNormal": 0.07
       },
       {
         "candidateLocalKeys": [
@@ -4302,7 +4302,7 @@
         "matchedKey": "retail:046",
         "name": "Hanako Arasaka - In a Gilded Cage",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 0.07,
+        "trendFoil": 0.09,
         "trendNormal": null
       },
       {
@@ -4315,7 +4315,7 @@
         "name": "Heywood Ripperdoc",
         "status": "MATCHED_WITH_TREND",
         "trendFoil": null,
-        "trendNormal": 0.1
+        "trendNormal": 0.09
       },
       {
         "candidateLocalKeys": [
@@ -4326,7 +4326,7 @@
         "matchedKey": "retail:048",
         "name": "Jackie Welles - Ride or Die Choom",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 3.98,
+        "trendFoil": 3.97,
         "trendNormal": null
       },
       {
@@ -4387,7 +4387,7 @@
         "name": "Secondhand Bombus",
         "status": "MATCHED_WITH_TREND",
         "trendFoil": null,
-        "trendNormal": 0.05
+        "trendNormal": 0.06
       },
       {
         "candidateLocalKeys": [
@@ -4423,7 +4423,7 @@
         "name": "Trauma Team Operatives",
         "status": "MATCHED_WITH_TREND",
         "trendFoil": null,
-        "trendNormal": 0.04
+        "trendNormal": 0.05
       },
       {
         "candidateLocalKeys": [
@@ -4507,7 +4507,7 @@
         "matchedKey": "retail:063",
         "name": "The Relic - Experimental Biochip",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 2.65,
+        "trendFoil": 2.64,
         "trendNormal": null
       },
       {
@@ -4520,7 +4520,7 @@
         "name": "Zetatech Faceplate",
         "status": "MATCHED_WITH_TREND",
         "trendFoil": null,
-        "trendNormal": 0.11
+        "trendNormal": 0.12
       },
       {
         "candidateLocalKeys": [
@@ -4617,7 +4617,7 @@
         "matchedKey": "retail:072",
         "name": "Hanako Arasaka - Daughter of the Emperor",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 0.47,
+        "trendFoil": 0.46,
         "trendNormal": null
       },
       {
@@ -4630,7 +4630,7 @@
         "matchedKey": "retail:073",
         "name": "Jackie Welles - Mama's Favorite",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 0.24,
+        "trendFoil": 0.25,
         "trendNormal": null
       },
       {
@@ -4643,7 +4643,7 @@
         "matchedKey": "retail:074",
         "name": "Padre - Man of the Cross",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 0.22,
+        "trendFoil": 0.21,
         "trendNormal": null
       },
       {
@@ -4656,7 +4656,7 @@
         "matchedKey": "retail:075",
         "name": "Panam Palmer - Nomad Cavalry",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 0.42,
+        "trendFoil": 0.4,
         "trendNormal": null
       },
       {
@@ -4705,7 +4705,7 @@
         "name": "Maelstrom Zealots",
         "status": "MATCHED_WITH_TREND",
         "trendFoil": null,
-        "trendNormal": 0.07
+        "trendNormal": 0.08
       },
       {
         "candidateLocalKeys": [
@@ -4741,7 +4741,7 @@
         "name": "MaxTac Squadron",
         "status": "MATCHED_WITH_TREND",
         "trendFoil": null,
-        "trendNormal": 0.04
+        "trendNormal": 0.06
       },
       {
         "candidateLocalKeys": [
@@ -4753,7 +4753,7 @@
         "name": "Nadia - Fighting Through Grief",
         "status": "MATCHED_WITH_TREND",
         "trendFoil": null,
-        "trendNormal": 0.05
+        "trendNormal": 0.06
       },
       {
         "candidateLocalKeys": [
@@ -4777,7 +4777,7 @@
         "matchedKey": "retail:085",
         "name": "Panam Palmer - Strength Through Family",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 8.86,
+        "trendFoil": 9.17,
         "trendNormal": null
       },
       {
@@ -4790,7 +4790,7 @@
         "name": "Pepe Najarro - Working Doubles",
         "status": "MATCHED_WITH_TREND",
         "trendFoil": null,
-        "trendNormal": 0.14
+        "trendNormal": 0.16
       },
       {
         "candidateLocalKeys": [
@@ -4802,7 +4802,7 @@
         "name": "Riding Nomad",
         "status": "MATCHED_WITH_TREND",
         "trendFoil": null,
-        "trendNormal": 0.04
+        "trendNormal": 0.06
       },
       {
         "candidateLocalKeys": [
@@ -4826,7 +4826,7 @@
         "matchedKey": "retail:089",
         "name": "Saul Bright - Stormrider",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 0.08,
+        "trendFoil": 0.1,
         "trendNormal": null
       },
       {
@@ -4839,7 +4839,7 @@
         "name": "Tyger's Whisper",
         "status": "MATCHED_WITH_TREND",
         "trendFoil": null,
-        "trendNormal": 0.07
+        "trendNormal": 0.08
       },
       {
         "candidateLocalKeys": [
@@ -4875,7 +4875,7 @@
         "matchedKey": "retail:093",
         "name": "Overwatch - Panam's Gift",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 4.57,
+        "trendFoil": 4.8,
         "trendNormal": null
       },
       {
@@ -4888,7 +4888,7 @@
         "name": "Riot Shield",
         "status": "MATCHED_WITH_TREND",
         "trendFoil": null,
-        "trendNormal": 0.1
+        "trendNormal": 0.11
       },
       {
         "candidateLocalKeys": [
@@ -4900,7 +4900,7 @@
         "name": "Sandevistan",
         "status": "MATCHED_WITH_TREND",
         "trendFoil": null,
-        "trendNormal": 0.06
+        "trendNormal": 0.07
       },
       {
         "candidateLocalKeys": [
@@ -4935,7 +4935,7 @@
         "matchedKey": "retail:098",
         "name": "(Don't Fear) The Reaper",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 0.15,
+        "trendFoil": 0.16,
         "trendNormal": null
       },
       {
@@ -4947,7 +4947,7 @@
         "matchedKey": "retail:099",
         "name": "Fool on the Hill",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 0.12,
+        "trendFoil": 0.13,
         "trendNormal": null
       },
       {
@@ -4960,7 +4960,7 @@
         "name": "Memory Relapse",
         "status": "MATCHED_WITH_TREND",
         "trendFoil": null,
-        "trendNormal": 0.08
+        "trendNormal": 0.09
       },
       {
         "candidateLocalKeys": [
@@ -4984,7 +4984,7 @@
         "name": "Synapse Burnout",
         "status": "MATCHED_WITH_TREND",
         "trendFoil": null,
-        "trendNormal": 0.08
+        "trendNormal": 0.09
       },
       {
         "candidateLocalKeys": [
@@ -4996,7 +4996,7 @@
         "name": "Take Control",
         "status": "MATCHED_WITH_TREND",
         "trendFoil": null,
-        "trendNormal": 0.07
+        "trendNormal": 0.08
       },
       {
         "candidateLocalKeys": [
@@ -5020,7 +5020,7 @@
         "name": "Wild in the Streets",
         "status": "MATCHED_WITH_TREND",
         "trendFoil": null,
-        "trendNormal": 0.05
+        "trendNormal": 0.06
       },
       {
         "candidateLocalKeys": [
@@ -5032,7 +5032,7 @@
         "matchedKey": "retail:106",
         "name": "Alt Cunningham - Soulkiller Architect",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 0.32,
+        "trendFoil": 0.31,
         "trendNormal": null
       },
       {
@@ -5045,7 +5045,7 @@
         "matchedKey": "retail:107",
         "name": "Evelyn Parker - Beautiful Enigma",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 0.14,
+        "trendFoil": 0.15,
         "trendNormal": null
       },
       {
@@ -5058,7 +5058,7 @@
         "matchedKey": "retail:108",
         "name": "Judy Álvarez - Braindance Maestro",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 0.37,
+        "trendFoil": 0.38,
         "trendNormal": null
       },
       {
@@ -5071,7 +5071,7 @@
         "matchedKey": "retail:109",
         "name": "Sasha Yakovleva - Won't Let You Down",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 12.83,
+        "trendFoil": 13.08,
         "trendNormal": null
       },
       {
@@ -5097,7 +5097,7 @@
         "name": "Delamain - Rideshare AI",
         "status": "MATCHED_WITH_TREND",
         "trendFoil": null,
-        "trendNormal": 0.05
+        "trendNormal": 0.06
       },
       {
         "candidateLocalKeys": [
@@ -5109,7 +5109,7 @@
         "name": "Delamain Cab",
         "status": "MATCHED_WITH_TREND",
         "trendFoil": null,
-        "trendNormal": 0.03
+        "trendNormal": 0.07
       },
       {
         "candidateLocalKeys": [
@@ -5121,7 +5121,7 @@
         "name": "Evelyn Parker - Scheming Siren",
         "status": "MATCHED_WITH_TREND",
         "trendFoil": null,
-        "trendNormal": 0.05
+        "trendNormal": 0.06
       },
       {
         "candidateLocalKeys": [
@@ -5157,7 +5157,7 @@
         "matchedKey": "retail:116",
         "name": "Judy Álvarez - Nothing to Doubt",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 6.41,
+        "trendFoil": 6.5,
         "trendNormal": null
       },
       {
@@ -5182,7 +5182,7 @@
         "name": "Maman Brigitte - Spirit of Death",
         "status": "MATCHED_WITH_TREND",
         "trendFoil": null,
-        "trendNormal": 0.04
+        "trendNormal": 0.05
       },
       {
         "candidateLocalKeys": [
@@ -5193,7 +5193,7 @@
         "matchedKey": "retail:119",
         "name": "Misty Olszewski - Mender of Broken Spirits",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 0.05,
+        "trendFoil": 0.06,
         "trendNormal": null
       },
       {
@@ -5206,7 +5206,7 @@
         "name": "Modded Kusanagi",
         "status": "MATCHED_WITH_TREND",
         "trendFoil": null,
-        "trendNormal": 0.03
+        "trendNormal": 0.04
       },
       {
         "candidateLocalKeys": [
@@ -5218,7 +5218,7 @@
         "name": "Modded Muramasa",
         "status": "MATCHED_WITH_TREND",
         "trendFoil": null,
-        "trendNormal": 0.04
+        "trendNormal": 0.06
       },
       {
         "candidateLocalKeys": [
@@ -5230,7 +5230,7 @@
         "name": "Mox Inciters",
         "status": "MATCHED_WITH_TREND",
         "trendFoil": null,
-        "trendNormal": 0.05
+        "trendNormal": 0.06
       },
       {
         "candidateLocalKeys": [
@@ -5241,7 +5241,7 @@
         "matchedKey": "retail:123",
         "name": "Placide - Voodoo Sentinel",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 0.16,
+        "trendFoil": 0.15,
         "trendNormal": null
       },
       {
@@ -5254,7 +5254,7 @@
         "name": "Psycho Squad",
         "status": "MATCHED_WITH_TREND",
         "trendFoil": null,
-        "trendNormal": 0.07
+        "trendNormal": 0.06
       },
       {
         "candidateLocalKeys": [
@@ -5278,7 +5278,7 @@
         "matchedKey": "retail:126",
         "name": "Rogue Amendiares - Queen of the Afterlife",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 1.16,
+        "trendFoil": 1.14,
         "trendNormal": null
       },
       {
@@ -5291,7 +5291,7 @@
         "name": "Westbrook Netrunner",
         "status": "MATCHED_WITH_TREND",
         "trendFoil": null,
-        "trendNormal": 0.03
+        "trendNormal": 0.04
       },
       {
         "candidateLocalKeys": [
@@ -5302,7 +5302,7 @@
         "matchedKey": "retail:128",
         "name": "Dying Night - V's Pistol",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 0.08,
+        "trendFoil": 0.09,
         "trendNormal": null
       },
       {
@@ -5315,7 +5315,7 @@
         "name": "NetWatch Netdriver",
         "status": "MATCHED_WITH_TREND",
         "trendFoil": null,
-        "trendNormal": 0.07
+        "trendNormal": 0.08
       },
       {
         "candidateLocalKeys": [
@@ -5363,7 +5363,7 @@
         "name": "Les Élémens",
         "status": "MATCHED_WITH_TREND",
         "trendFoil": null,
-        "trendNormal": 0.05
+        "trendNormal": 0.06
       },
       {
         "candidateLocalKeys": [
@@ -5399,7 +5399,7 @@
         "name": "Reboot Optics",
         "status": "MATCHED_WITH_TREND",
         "trendFoil": null,
-        "trendNormal": 0.04
+        "trendNormal": 0.07
       },
       {
         "candidateLocalKeys": [
@@ -5423,7 +5423,7 @@
         "matchedKey": "retail:138",
         "name": "Towerfall",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 10.95,
+        "trendFoil": 10.99,
         "trendNormal": null
       },
       {
@@ -5460,7 +5460,7 @@
         "matchedKey": "retail:141",
         "name": "Adam Smasher - Ender of Legends",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 66.2,
+        "trendFoil": 66.13,
         "trendNormal": null
       },
       {
@@ -5473,7 +5473,7 @@
         "matchedKey": "retail:142",
         "name": "Dexter DeShawn - Off the Grid",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 26.06,
+        "trendFoil": 26.75,
         "trendNormal": null
       },
       {
@@ -5486,7 +5486,7 @@
         "matchedKey": "retail:143",
         "name": "Royce - Psycho on the Edge",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 25.27,
+        "trendFoil": 26.6,
         "trendNormal": null
       },
       {
@@ -5500,7 +5500,7 @@
         "matchedKey": "retail:144",
         "name": "V - Streetkid",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 71.48,
+        "trendFoil": 71.91,
         "trendNormal": null
       },
       {
@@ -5513,7 +5513,7 @@
         "matchedKey": "retail:145",
         "name": "Dum Dum - Maelstrom Triggerman",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 27.8,
+        "trendFoil": 26.38,
         "trendNormal": null
       },
       {
@@ -5526,7 +5526,7 @@
         "matchedKey": "retail:146",
         "name": "Kerry Eurodyne - Axe, Attitude, Audience",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 21.71,
+        "trendFoil": 22.13,
         "trendNormal": null
       },
       {
@@ -5539,7 +5539,7 @@
         "matchedKey": "retail:147",
         "name": "Muamar Reyes - El Capitán",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 27.08,
+        "trendFoil": 27.62,
         "trendNormal": null
       },
       {
@@ -5552,7 +5552,7 @@
         "matchedKey": "retail:148",
         "name": "River Ward - Detective on the Hunt",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 44.07,
+        "trendFoil": 44.42,
         "trendNormal": null
       },
       {
@@ -5565,7 +5565,7 @@
         "matchedKey": "retail:149",
         "name": "Rogue Amendiares - Preem Solo",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 39.92,
+        "trendFoil": 40.49,
         "trendNormal": null
       },
       {
@@ -5578,7 +5578,7 @@
         "matchedKey": "retail:150",
         "name": "Goro Takemura - Vengeful Bodyguard",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 24.21,
+        "trendFoil": 23.86,
         "trendNormal": null
       },
       {
@@ -5591,7 +5591,7 @@
         "matchedKey": "retail:151",
         "name": "Hanako Arasaka - Daughter of the Emperor",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 59.47,
+        "trendFoil": 61.96,
         "trendNormal": null
       },
       {
@@ -5617,7 +5617,7 @@
         "matchedKey": "retail:153",
         "name": "Padre - Man of the Cross",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 37.87,
+        "trendFoil": 37.56,
         "trendNormal": null
       },
       {
@@ -5630,7 +5630,7 @@
         "matchedKey": "retail:154",
         "name": "Panam Palmer - Nomad Cavalry",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 47.99,
+        "trendFoil": 48.01,
         "trendNormal": null
       },
       {
@@ -5643,7 +5643,7 @@
         "matchedKey": "retail:155",
         "name": "Alt Cunningham - Soulkiller Architect",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 79.85,
+        "trendFoil": 81.93,
         "trendNormal": null
       },
       {
@@ -5656,7 +5656,7 @@
         "matchedKey": "retail:156",
         "name": "Evelyn Parker - Beautiful Enigma",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 42.31,
+        "trendFoil": 41.68,
         "trendNormal": null
       },
       {
@@ -5669,7 +5669,7 @@
         "matchedKey": "retail:157",
         "name": "Judy Álvarez - Braindance Maestro",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 61.59,
+        "trendFoil": 61.8,
         "trendNormal": null
       },
       {
@@ -5682,7 +5682,7 @@
         "matchedKey": "retail:158",
         "name": "Wakako Okada - Peace and Harmony",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 22.99,
+        "trendFoil": 22.96,
         "trendNormal": null
       },
       {
@@ -5695,7 +5695,7 @@
         "matchedKey": "retail:159",
         "name": "Johnny Silverhand - Never Stop Fighting",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 28.23,
+        "trendFoil": 28.38,
         "trendNormal": null
       },
       {
@@ -5708,7 +5708,7 @@
         "matchedKey": "retail:160",
         "name": "Adam Smasher - Metal Over Meat",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 12.89,
+        "trendFoil": 13.13,
         "trendNormal": null
       },
       {
@@ -5721,7 +5721,7 @@
         "matchedKey": "retail:161",
         "name": "Alt Cunningham - Mother of Daemons",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 11.34,
+        "trendFoil": 11.36,
         "trendNormal": null
       },
       {
@@ -5734,7 +5734,7 @@
         "matchedKey": "retail:162",
         "name": "Hanako Arasaka - In a Gilded Cage",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 15.06,
+        "trendFoil": 15.29,
         "trendNormal": null
       },
       {
@@ -5747,7 +5747,7 @@
         "matchedKey": "retail:163",
         "name": "The Relic - Experimental Biochip",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 14.64,
+        "trendFoil": 14.79,
         "trendNormal": null
       },
       {
@@ -5760,7 +5760,7 @@
         "matchedKey": "retail:164",
         "name": "Sandayu Oda - Hanako's Guardian",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 8.25,
+        "trendFoil": 8.13,
         "trendNormal": null
       },
       {
@@ -5773,7 +5773,7 @@
         "matchedKey": "retail:165",
         "name": "Overwatch - Panam's Gift",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 13.0,
+        "trendFoil": 13.32,
         "trendNormal": null
       },
       {
@@ -5786,7 +5786,7 @@
         "matchedKey": "retail:166",
         "name": "Rogue Amendiares - Queen of the Afterlife",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 8.75,
+        "trendFoil": 8.73,
         "trendNormal": null
       },
       {
@@ -5799,7 +5799,7 @@
         "matchedKey": "retail:167",
         "name": "Towerfall",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 18.79,
+        "trendFoil": 18.91,
         "trendNormal": null
       },
       {
@@ -5838,7 +5838,7 @@
         "matchedKey": "retail:170",
         "name": "Panam Palmer - Strength Through Family",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 100.22,
+        "trendFoil": 101.62,
         "trendNormal": null
       },
       {
@@ -5876,7 +5876,7 @@
         "name": "Dexter DeShawn - One Last Chance",
         "status": "MATCHED_WITH_TREND",
         "trendFoil": null,
-        "trendNormal": 11.7
+        "trendNormal": 11.3
       },
       {
         "candidateLocalKeys": [
@@ -5972,7 +5972,7 @@
         "name": "Afterparty at Lizzie's",
         "status": "MATCHED_WITH_TREND",
         "trendFoil": null,
-        "trendNormal": 0.2
+        "trendNormal": 0.09
       },
       {
         "candidateLocalKeys": [
@@ -6032,7 +6032,7 @@
         "name": "MT0D12 Flathead",
         "status": "MATCHED_WITH_TREND",
         "trendFoil": null,
-        "trendNormal": 5.77
+        "trendNormal": 6.01
       },
       {
         "candidateLocalKeys": [
@@ -6128,7 +6128,7 @@
         "name": "Minotaur",
         "status": "MATCHED_WITH_TREND",
         "trendFoil": null,
-        "trendNormal": 4.97
+        "trendNormal": 5.69
       },
       {
         "candidateLocalKeys": [
@@ -6343,7 +6343,7 @@
         "matchedKey": "boxtopper-retail:001",
         "name": "Yorinobu Arasaka - Embracing Destruction",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 4.78,
+        "trendFoil": 4.9,
         "trendNormal": null
       },
       {
@@ -6355,7 +6355,7 @@
         "matchedKey": "boxtopper-retail:002",
         "name": "Viktor Vektor - Sit Down and Relax",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 8.98,
+        "trendFoil": 9.11,
         "trendNormal": null
       },
       {
@@ -6367,7 +6367,7 @@
         "matchedKey": "boxtopper-retail:003",
         "name": "Goro Takemura - Hands Unclean",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 6.05,
+        "trendFoil": 6.26,
         "trendNormal": null
       },
       {
@@ -6379,7 +6379,7 @@
         "matchedKey": "boxtopper-retail:004",
         "name": "Saburo Arasaka - Stubborn Patriarch",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 6.88,
+        "trendFoil": 6.84,
         "trendNormal": null
       },
       {
@@ -6391,7 +6391,7 @@
         "matchedKey": "boxtopper-retail:005",
         "name": "Jackie Welles - Pour One Out For Me",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 10.68,
+        "trendFoil": 10.91,
         "trendNormal": null
       },
       {
@@ -6403,7 +6403,7 @@
         "matchedKey": "boxtopper-retail:006",
         "name": "V - Corporate Exile",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 10.77,
+        "trendFoil": 10.92,
         "trendNormal": null
       },
       {
@@ -6427,7 +6427,7 @@
         "matchedKey": "prerelease-retail:002",
         "name": "Dexter DeShawn - Off the Grid",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 5.66,
+        "trendFoil": 5.62,
         "trendNormal": null
       },
       {
@@ -6439,7 +6439,7 @@
         "matchedKey": "prerelease-retail:003",
         "name": "Royce - Psycho on the Edge",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 2.99,
+        "trendFoil": 2.93,
         "trendNormal": null
       },
       {
@@ -6451,7 +6451,7 @@
         "matchedKey": "prerelease-retail:004",
         "name": "Dum Dum - Maelstrom Triggerman",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 1.8,
+        "trendFoil": 1.81,
         "trendNormal": null
       },
       {
@@ -6463,7 +6463,7 @@
         "matchedKey": "prerelease-retail:005",
         "name": "Muamar Reyes - El Capitán",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 2.19,
+        "trendFoil": 2.31,
         "trendNormal": null
       },
       {
@@ -6511,7 +6511,7 @@
         "matchedKey": "prerelease-retail:009",
         "name": "Alt Cunningham - Soulkiller Architect",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 3.74,
+        "trendFoil": 3.94,
         "trendNormal": null
       },
       {
@@ -6535,7 +6535,7 @@
         "matchedKey": "prerelease-retail:011",
         "name": "Gorilla Arms",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 1.92,
+        "trendFoil": 2.26,
         "trendNormal": null
       },
       {
@@ -6584,7 +6584,7 @@
         "matchedKey": "brawl-s1:001",
         "name": "Kerry Eurodyne - The Last Rockerboy",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 1.46,
+        "trendFoil": 1.45,
         "trendNormal": null
       },
       {
@@ -6597,7 +6597,7 @@
         "matchedKey": "brawl-s1:002",
         "name": "Minotaur",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 2.48,
+        "trendFoil": 2.77,
         "trendNormal": null
       },
       {
@@ -6610,7 +6610,7 @@
         "matchedKey": "brawl-s1:003",
         "name": "Satori - Sword of Saburo",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 5.92,
+        "trendFoil": 6.11,
         "trendNormal": null
       },
       {
@@ -6623,7 +6623,7 @@
         "matchedKey": "brawl-s1:004",
         "name": "Jackie Welles - Ride or Die Choom",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 3.39,
+        "trendFoil": 3.77,
         "trendNormal": null
       },
       {
@@ -6636,7 +6636,7 @@
         "matchedKey": "brawl-s1:005",
         "name": "Secondhand Bombus",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 6.29,
+        "trendFoil": 6.57,
         "trendNormal": null
       },
       {
@@ -6649,7 +6649,7 @@
         "matchedKey": "brawl-s1:006",
         "name": "Mandibular Upgrade",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 4.14,
+        "trendFoil": 4.26,
         "trendNormal": null
       },
       {
@@ -6662,7 +6662,7 @@
         "matchedKey": "brawl-s1:007",
         "name": "Bootleg Black Sapphire Show",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 7.22,
+        "trendFoil": 7.25,
         "trendNormal": null
       },
       {
@@ -6675,7 +6675,7 @@
         "matchedKey": "brawl-s1:008",
         "name": "Cyberpsychosis",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 1.55,
+        "trendFoil": 1.49,
         "trendNormal": null
       },
       {
@@ -6688,7 +6688,7 @@
         "matchedKey": "brawl-s1:009",
         "name": "Corpo Security",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 3.94,
+        "trendFoil": 4.21,
         "trendNormal": null
       },
       {
@@ -6701,7 +6701,7 @@
         "matchedKey": "brawl-s1:010",
         "name": "MaxTac Squadron",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 3.29,
+        "trendFoil": 3.69,
         "trendNormal": null
       },
       {
@@ -6714,7 +6714,7 @@
         "matchedKey": "brawl-s1:011",
         "name": "Wraith Marauders",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 0.49,
+        "trendFoil": 0.57,
         "trendNormal": null
       },
       {
@@ -6727,7 +6727,7 @@
         "matchedKey": "brawl-s1:012",
         "name": "(Don't Fear) The Reaper",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 6.46,
+        "trendFoil": 6.71,
         "trendNormal": null
       },
       {
@@ -6740,7 +6740,7 @@
         "matchedKey": "brawl-s1:013",
         "name": "We Gotta Live Together",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 1.62,
+        "trendFoil": 1.78,
         "trendNormal": null
       },
       {
@@ -6753,7 +6753,7 @@
         "matchedKey": "brawl-s1:014",
         "name": "Delamain Cab",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 0.9,
+        "trendFoil": 1.19,
         "trendNormal": null
       },
       {
@@ -6767,7 +6767,7 @@
         "matchedKey": "brawl-s1:015",
         "name": "Maman Brigitte - Spirit of Death",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 2.21,
+        "trendFoil": 2.35,
         "trendNormal": null
       },
       {
@@ -6780,7 +6780,7 @@
         "matchedKey": "brawl-s1:016",
         "name": "Dying Night - V's Pistol",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 1.95,
+        "trendFoil": 2.05,
         "trendNormal": null
       },
       {
@@ -6793,7 +6793,7 @@
         "matchedKey": "brawl-s1:017",
         "name": "NetWatch Netdriver",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 1.86,
+        "trendFoil": 1.74,
         "trendNormal": null
       },
       {
@@ -6806,7 +6806,7 @@
         "matchedKey": "brawl-s1:018",
         "name": "Floor It",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 3.51,
+        "trendFoil": 3.67,
         "trendNormal": null
       },
       {
@@ -6819,7 +6819,7 @@
         "matchedKey": "brawl-s1:019",
         "name": "Kerry Eurodyne - The Last Rockerboy",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 19.87,
+        "trendFoil": 17.23,
         "trendNormal": null
       },
       {
@@ -6832,7 +6832,7 @@
         "matchedKey": "brawl-s1:020",
         "name": "Minotaur",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 37.27,
+        "trendFoil": 33.37,
         "trendNormal": null
       },
       {
@@ -6858,7 +6858,7 @@
         "matchedKey": "brawl-s1:022",
         "name": "Jackie Welles - Ride or Die Choom",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 29.26,
+        "trendFoil": 30.67,
         "trendNormal": null
       },
       {
@@ -6923,7 +6923,7 @@
         "matchedKey": "brawl-s1:027",
         "name": "Corpo Security",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 20.54,
+        "trendFoil": 19.6,
         "trendNormal": null
       },
       {
@@ -6949,7 +6949,7 @@
         "matchedKey": "brawl-s1:029",
         "name": "Wraith Marauders",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 12.06,
+        "trendFoil": 11.7,
         "trendNormal": null
       },
       {
@@ -7055,7 +7055,7 @@
         "matchedKey": "brawl-s1:037",
         "name": "Maman Brigitte - Spirit of Death",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 2.22,
+        "trendFoil": 2.65,
         "trendNormal": null
       },
       {
@@ -7070,7 +7070,7 @@
         "name": "Sandevistan",
         "status": "MATCHED_WITH_TREND",
         "trendFoil": null,
-        "trendNormal": 1.26
+        "trendNormal": 1.63
       },
       {
         "candidateLocalKeys": [
@@ -7082,7 +7082,7 @@
         "matchedKey": "showdown-s1:002",
         "name": "Adam Smasher - Metal Over Meat",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 9.22,
+        "trendFoil": 9.64,
         "trendNormal": null
       },
       {
@@ -7096,7 +7096,7 @@
         "matchedKey": "showdown-s1:003",
         "name": "Sandevistan",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 9.81,
+        "trendFoil": 9.94,
         "trendNormal": null
       },
       {
@@ -7109,7 +7109,7 @@
         "matchedKey": "showdown-s1:004",
         "name": "Adam Smasher - Metal Over Meat",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 37.52,
+        "trendFoil": 39.71,
         "trendNormal": null
       },
       {
@@ -7123,7 +7123,7 @@
         "matchedKey": "showdown-s1:005",
         "name": "Sandevistan",
         "status": "MATCHED_WITH_TREND",
-        "trendFoil": 10.46,
+        "trendFoil": 10.25,
         "trendNormal": null
       },
       {
@@ -7921,7 +7921,7 @@
     }
   },
   "savedPriceRecordsAfterUpdate": 538,
-  "sourceAsOf": "2026-12-17",
+  "sourceAsOf": "2026-12-18",
   "total": 641,
   "unresolved": [
     {
