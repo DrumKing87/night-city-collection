@@ -1,5 +1,5 @@
 {
-  "alreadySavedPriceRecords": 541,
+  "alreadySavedPriceRecords": 542,
   "bySet": {
     "alpha": {
       "kein_trend": 9,
@@ -75,8 +75,8 @@
       "mit_preis": 172
     }
   },
-  "generatedAt": "2026-12-28T12:26:51+00:00",
-  "newOrUpdatedPrices": 542,
+  "generatedAt": "2026-12-29T01:07:43+00:00",
+  "newOrUpdatedPrices": 0,
   "reverseAudit": {
     "note": "No exact local match is a review candidate, not proof of a missing printing. Prices never determine printing identity.",
     "productCount": 629,
