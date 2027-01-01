@@ -24,8 +24,6 @@ Inoffizieller Sammelkatalog für das Cyberpunk TCG: alle bekannten Kartendrucke 
 | `night-city-cardmarket-only-v2.yml` | Preise, zweiter Abgleich am Abend |
 | `fetch-artworks.yml` | Fehlende Bilder laden, Vorschaubilder erzeugen |
 
-Alle anderen Workflows waren einmalige Umbauten oder Prüfungen und laufen nicht nach Zeitplan.
-
 ## Regeln
 
 - Preise kommen nur aus dem offiziellen Cardmarket-Export, und nur als Trendpreis.
