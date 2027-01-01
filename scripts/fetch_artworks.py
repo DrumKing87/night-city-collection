@@ -14,6 +14,7 @@ from __future__ import annotations
 import argparse
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime, timezone
+import hashlib
 import html as html_module
 import io
 import json
@@ -34,6 +35,12 @@ INDEX = ROOT / 'index.html'
 ASSETS = ROOT / 'assets' / 'cards'
 MANIFEST = ROOT / 'data' / 'artwork-manifest.json'
 REPORT = ROOT / 'data' / 'artwork-report.json'
+# Small previews for the card grid. They live below assets/cards so that the
+# existing workflow step "git add -A assets/cards" publishes them unchanged.
+THUMBS = ASSETS / 'thumbs'
+THUMB_INDEX = THUMBS / 'index.json'
+THUMB_WIDTH = 400
+THUMB_QUALITY = 80
 USER_AGENT = 'Mozilla/5.0 (compatible; NightCityCollection-ArtworkMirror/2.0)'
 MAX_BYTES = 10_000_000
 TIMEOUT = 17
@@ -250,6 +257,57 @@ def mirror(card):
             'no':card['no'], 'attempted':len(tried), 'errors':errors[-5:]}
 
 
+def sync_thumbs(files):
+    """Create missing previews and renew those whose original image changed.
+
+    Returns the originals (repository paths) that have no usable preview; the
+    website shows the full image for them.
+    """
+    try:
+        known = json.loads(THUMB_INDEX.read_text(encoding='utf-8'))
+    except (OSError, ValueError):
+        known = {}
+    if not isinstance(known, dict):
+        known = {}
+    current, failed, created = {}, set(), 0
+    for rel in sorted(set(files)):
+        source = ROOT / rel
+        target = THUMBS / source.relative_to(ASSETS)
+        try:
+            digest = hashlib.sha256(source.read_bytes()).hexdigest()[:16]
+            if known.get(rel) != digest or not target.is_file():
+                with Image.open(source) as image:
+                    width = min(THUMB_WIDTH, image.width)
+                    height = round(image.height * width / image.width)
+                    small = image.convert('RGB').resize((width, height), Image.Resampling.LANCZOS)
+                target.parent.mkdir(parents=True, exist_ok=True)
+                temp = target.with_suffix('.tmp')
+                small.save(temp, 'WEBP', quality=THUMB_QUALITY, method=5)
+                os.replace(temp, target)
+                created += 1
+            current[rel] = digest
+        except Exception as ex:
+            failed.add(rel)
+            print(f'Vorschaubild fehlgeschlagen: {rel}: {str(ex)[:140]}', file=sys.stderr)
+    if current and current != known:
+        THUMB_INDEX.write_text(json.dumps(current, indent=1, sort_keys=True) + '\n', encoding='utf-8')
+    print(f'Vorschaubilder: {len(current)} vorhanden, {created} neu, {len(failed)} fehlgeschlagen', flush=True)
+    return failed
+
+
+def write_if_changed(path, document):
+    """Skip files that differ only in their timestamp: no daily empty commit."""
+    try:
+        old = json.loads(path.read_text(encoding='utf-8'))
+    except (OSError, ValueError):
+        old = None
+    if isinstance(old, dict) and {**old, 'generatedAt': None} == {**document, 'generatedAt': None}:
+        return False
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(json.dumps(document, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
+    return True
+
+
 def main():
     parser=argparse.ArgumentParser()
     parser.add_argument('--workers',type=int,default=WORKERS,help='Parallel downloads (1-12)')
@@ -271,17 +329,19 @@ def main():
                 print(f"{len(results):3d}/{len(cards)} {r['state']:10s} {c['key']}",flush=True)
     complete=[results[c['key']] for c in cards if results[c['key']]['state'] != 'unresolved']
     unresolved=[results[c['key']] for c in cards if results[c['key']]['state'] == 'unresolved']
+    without_thumb=sync_thumbs([r['file'] for r in complete])
     now=datetime.now(timezone.utc).isoformat(timespec='seconds')
     manifest={'schema':1,'generatedAt':now,'total':len(cards),'available':len(complete),
+              'thumbDir':THUMBS.relative_to(ROOT).as_posix(),
+              'thumbsMissing':[r['key'] for r in complete if r['file'] in without_thumb],
               'images':{item['key']:item['file'] for item in complete}}
     report={'schema':2,'generatedAt':now,'total':len(cards),'available':len(complete),
             'cached':sum(r['state']=='cached' for r in complete),
             'downloaded':sum(r['state']=='downloaded' for r in complete),
             'unresolvedCount':len(unresolved),
             'unresolved':unresolved,'newlyMirrored':[r for r in complete if r['state']=='downloaded']}
-    MANIFEST.parent.mkdir(parents=True,exist_ok=True)
-    MANIFEST.write_text(json.dumps(manifest,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
-    REPORT.write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+    write_if_changed(MANIFEST,manifest)
+    write_if_changed(REPORT,report)
     print(f"Artwork-Abgleich abgeschlossen: {len(complete)}/{len(cards)} lokal, "
           f"{report['downloaded']} neu, {len(unresolved)} fehlen",flush=True)
     # GitHub Actions prints a readable overview of remaining failures.
