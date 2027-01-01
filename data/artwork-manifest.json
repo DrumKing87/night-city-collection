@@ -1,8 +1,10 @@
 {
   "schema": 1,
-  "generatedAt": "2027-01-01T13:13:26+00:00",
+  "generatedAt": "2027-01-01T14:21:08+00:00",
   "total": 641,
   "available": 606,
+  "thumbDir": "assets/cards/thumbs",
+  "thumbsMissing": [],
   "images": {
     "beta:β001": "assets/cards/wnc-beta/b001.webp",
     "beta:β002": "assets/cards/wnc-beta/b002.webp",
